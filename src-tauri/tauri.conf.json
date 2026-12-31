@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "TRS Launcher",
+  "productName": "CraftCity Client",
   "version": "0.38.0",
   "identifier": "dev.theredstonee.trslauncher",
   "build": {
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "TRS Launcher",
+        "title": "CraftCity Client",
         "width": 1180,
         "height": 720,
         "minWidth": 940,
@@ -58,12 +58,12 @@
     "targets": [
       "nsis"
     ],
-    "publisher": "Theredstonee",
-    "copyright": "© 2026 Theredstonee",
+    "publisher": "CraftCity",
+    "copyright": "© 2026 CraftCity; Original TRS Launcher by Ohev Tamerin (theredstonee)",
     "shortDescription": "Minecraft-Launcher",
     "longDescription": "Minecraft launcher for every version and mod loader (Fabric, Quilt, Forge, NeoForge) with Modrinth, modpacks and the TRS Client.",
     "category": "Game",
-    "homepage": "https://github.com/theredstonee/TRS-Launcher",
+    "homepage": "https://github.com/craftcityorg/CraftCity-launcher",
     "license": "GPL-3.0-only",
     "icon": [
       "icons/32x32.png",
@@ -100,13 +100,19 @@
       },
       "deb": {
         "section": "games",
-        "recommends": ["x11-xserver-utils", "xdg-utils"]
+        "recommends": [
+          "x11-xserver-utils",
+          "xdg-utils"
+        ]
       },
       "rpm": {
-        "recommends": ["xrandr", "xdg-utils"]
+        "recommends": [
+          "xrandr",
+          "xdg-utils"
+        ]
       }
     },
-    "createUpdaterArtifacts": true,
+    "createUpdaterArtifacts": false,
     "resources": {
       "resources/client-mod/": "client-mod/"
     }
@@ -114,23 +120,18 @@
   "plugins": {
     "deep-link": {
       "desktop": {
-        "schemes": ["trs-launcher"]
+        "schemes": [
+          "trs-launcher"
+        ]
       },
       "mobile": [
         {
-          "scheme": ["trs-launcher"],
+          "scheme": [
+            "trs-launcher"
+          ],
           "appLink": false
         }
       ]
-    },
-    "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQxOEQ3OUEwNjk2NTQxRjkKUldUNVFXVnBvSG1OUVRQZk5iYnpLcVdXbndGbVhxbDZaa1F2VnYrNm1rUzVzTG1NTmcyQWpiYVkK",
-      "endpoints": [
-        "https://github.com/theredstonee/TRS-Launcher/releases/download/updater/latest.json"
-      ],
-      "windows": {
-        "installMode": "quiet"
-      }
     }
   }
 }
