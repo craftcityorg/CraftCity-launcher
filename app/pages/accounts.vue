@@ -107,6 +107,8 @@ async function confirmRemove() {
       </template>
     </PageHeader>
 
+    <LocalAccountLogin class="card mb-4 px-4 py-3" />
+
     <div v-if="error" role="alert" class="card mb-4 px-4 py-3 text-sm" :class="notApproved ? 'border-warn/40 text-warn' : 'border-redstone-600/50 text-redstone-300'">
       {{ error }}
       <p v-if="notApproved" class="mt-1 text-xs text-base-400">{{ t('accounts.login.notApprovedHint') }}</p>
