@@ -110,7 +110,7 @@ jobs:
 
   ios:
     name: iOS IPA (unsigned)
-    runs-on: macos-latest
+    runs-on: macos-15
     env:
       IPHONEOS_DEPLOYMENT_TARGET: '15.0'
     steps:
