@@ -5,7 +5,7 @@ CraftCity war hier
 
 <img src="docs/logo.png" alt="CraftCity Launcher" width="96" height="96" />
 
-# TRS Launcher
+# CraftCity Launcher
 
 **A fast, modern Minecraft: Java Edition launcher for Windows and Linux, with a built-in client for FPS, HUD and PvP features.**
 
