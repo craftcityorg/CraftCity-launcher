@@ -1,0 +1,54 @@
+name: Temp Apply Local Account Launch Fix
+"on":
+  push:
+    paths:
+      - ".github/workflows/apply-local-account-launch-fix.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: apply-local-account-launch-fix
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: ZIP einspielen und Hilfsdateien entfernen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, subprocess, sys, zipfile
+          zip_path = pathlib.Path("craftcity-local-account-launch-fix.zip")
+          wf_path = pathlib.Path(".github/workflows/apply-local-account-launch-fix.yml")
+          if not zip_path.is_file():
+              sys.exit("ZIP fehlt: " + str(zip_path))
+          with zipfile.ZipFile(zip_path) as z:
+              names = [n for n in z.namelist() if not n.endswith("/")]
+              print("Dateien in ZIP:", len(names))
+              for n in names:
+                  print(n)
+              if len(names) != 159:
+                  sys.exit("Unerwartete Dateianzahl in ZIP: " + str(len(names)))
+              bad = [n for n in names if n.startswith("/") or ".." in pathlib.PurePosixPath(n).parts]
+              if bad:
+                  sys.exit("Unsichere Pfade in ZIP: " + repr(bad))
+              z.extractall(".")
+          zip_path.unlink()
+          wf_path.unlink(missing_ok=True)
+          subprocess.run(["git", "add", "-A"], check=True)
+          existing = [n for n in names if pathlib.Path(n).is_file()]
+          for i in range(0, len(existing), 50):
+              subprocess.run(["git", "add", "-f", "--"] + existing[i:i+50], check=True)
+          PY
+          git status --short
+          echo "--- staged stat ---"
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "CraftCity Client: Local Account spielen und Branding überall"
+          git push origin HEAD:main
