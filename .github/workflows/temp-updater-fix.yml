@@ -1,0 +1,41 @@
+name: Temp Updater-Fix einspielen
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: ZIP einspielen und Hilfsdateien entfernen
+        run: |
+          set -euo pipefail
+          unzip -l craftcity-updater-fix.zip
+          rm -rf /tmp/fix && mkdir -p /tmp/fix
+          unzip -o craftcity-updater-fix.zip -d /tmp/fix
+          rm -rf /tmp/fix/__MACOSX
+          find /tmp/fix -name .DS_Store -delete
+          src=/tmp/fix
+          known=" .dev .github .vscode app client-mod data docs packaging pitch public relay scripts server-plugin src-tauri tests "
+          entries=$(find /tmp/fix -mindepth 1 -maxdepth 1 -printf '%f\n')
+          count=$(printf '%s\n' "$entries" | grep -c .)
+          first=$(printf '%s\n' "$entries" | head -n1)
+          if [ "$count" -eq 1 ] && [ -d "/tmp/fix/$first" ] && ! printf '%s' "$known" | grep -q " $first "; then
+            src="/tmp/fix/$first"
+            echo "Wrapper-Ordner erkannt: $first"
+          fi
+          echo "Quelle: $src"
+          find "$src" -type f | sort
+          cp -a "$src"/. ./
+          rm -f craftcity-updater-fix.zip
+          rm -f .github/workflows/temp-updater-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git diff --cached --stat
+          git commit -m "CraftCity Client: Updater-Startfehler fixen"
+          git push origin HEAD:main
