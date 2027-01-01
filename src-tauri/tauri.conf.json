@@ -132,6 +132,9 @@
           "appLink": false
         }
       ]
+    },
+    "updater": {
+      "endpoints": []
     }
   }
 }
