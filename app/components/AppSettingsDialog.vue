@@ -374,7 +374,7 @@ async function allowFirewall() {
 <template>
   <SettingsShell v-model="active" :title="t('settings.title')" :sections="sections" :status="statusView" @close="close">
     <template #nav-footer>
-      <p v-if="info" class="flex items-center gap-1.5">TRS Launcher v{{ info.version }}<HalloweenPumpkin v-if="events.halloween" id="launcher-settings" :size="12" /></p>
+      <p v-if="info" class="flex items-center gap-1.5">CraftCity Client v{{ info.version }}<HalloweenPumpkin v-if="events.halloween" id="launcher-settings" :size="12" /></p>
       <p v-if="info">{{ info.os }}</p>
       <p v-if="clientModLine">{{ clientModLine }}</p>
       <p v-if="updatesLine">{{ updatesLine }}</p>

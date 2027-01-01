@@ -50,7 +50,7 @@ async function toggleMaximize() {
       <img :src="events.lookChristmas ? logoUrl() : '/icon.png'" alt="" class="pointer-events-none size-4 [image-rendering:pixelated]" />
       <PixelSnowflake v-if="design === 'winter' && !events.lookChristmas" />
       <PixelFoxMark v-else-if="design === 'fox'" />
-      <span data-tauri-drag-region class="display text-[13px] leading-none">TRS Launcher</span>
+      <span data-tauri-drag-region class="display text-[13px] leading-none">CraftCity Client</span>
     </div>
 
     <div class="ml-2 flex items-center gap-0.5">
