@@ -18,6 +18,8 @@ import android.view.InputDevice
 import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.Surface
+import android.view.SurfaceHolder
+import android.view.SurfaceView
 import android.view.TextureView
 import android.view.View
 import android.view.WindowInsets
@@ -48,7 +50,7 @@ class GameActivity : Activity() {
     private lateinit var config: LaunchConfig
     private lateinit var input: EngineGameInput
     private lateinit var overlay: OverlayProvider
-    private lateinit var surfaceView: TextureView
+    private lateinit var surfaceView: View
     private lateinit var root: FrameLayout
     private lateinit var keyboardSink: KeyboardSink
     private var overlayView: View? = null
@@ -87,7 +89,7 @@ class GameActivity : Activity() {
         overlay = OverlayProviders.load(this)
 
         root = FrameLayout(this)
-        surfaceView = TextureView(this).apply { isOpaque = true }
+        surfaceView = if (config.sdl) SurfaceView(this) else TextureView(this).apply { isOpaque = true }
         root.addView(surfaceView, FrameLayout.LayoutParams(-1, -1))
         keyboardSink = KeyboardSink(this, input)
         root.addView(keyboardSink, FrameLayout.LayoutParams(1, 1))
@@ -119,14 +121,29 @@ class GameActivity : Activity() {
                     SdlHost.enable()
         })
 
-        surfaceView.surfaceTextureListener = object : TextureView.SurfaceTextureListener {
+        if (surfaceView is SurfaceView) {
+            (surfaceView as SurfaceView).holder.addCallback(object : SurfaceHolder.Callback {
+                override fun surfaceCreated(holder: SurfaceHolder) {}
+                override fun surfaceChanged(holder: SurfaceHolder, format: Int, width: Int, height: Int) {
+                    val s = holder.surface
+                    surface = s
+                    val (w, h) = resize(null, width, height)
+                    holder.setFixedSize(w, h)
+                    JREUtils.setupBridgeWindow(s)
+                    SdlHost.prepare(this@GameActivity, root, s, w, h)
+                    startJvm(w, h)
+                }
+                override fun surfaceDestroyed(holder: SurfaceHolder) {}
+            })
+        } else {
+            (surfaceView as TextureView).surfaceTextureListener = object : TextureView.SurfaceTextureListener {
             override fun onSurfaceTextureAvailable(st: SurfaceTexture, width: Int, height: Int) {
                 val s = Surface(st)
                 surface = s
                 val (w, h) = resize(st, width, height)
                 JREUtils.setupBridgeWindow(s)
                 // Minecraft 26.3+: Fläche auch für SDL bereithalten.
-                if (config.sdl) SdlHost.prepare(this@GameActivity, root, s, w, h)
+                
                 startJvm(w, h)
             }
 
@@ -138,6 +155,7 @@ class GameActivity : Activity() {
             override fun onSurfaceTextureDestroyed(st: SurfaceTexture): Boolean = false
 
             override fun onSurfaceTextureUpdated(st: SurfaceTexture) {}
+            }
         }
     }
 
@@ -164,12 +182,12 @@ class GameActivity : Activity() {
      * Spielauflösung = View-Größe × Skalierung (`TRS_RESOLUTION_SCALE` in `extraEnv`,
      * 0.25–1.0; schwache Geräte rendern kleiner, die Fläche skaliert hoch).
      */
-    private fun resize(st: SurfaceTexture, width: Int, height: Int): Pair<Int, Int> {
+    private fun resize(st: SurfaceTexture?, width: Int, height: Int): Pair<Int, Int> {
         if (width < 1 || height < 1) return width to height
         val scale = config.extraEnv["TRS_RESOLUTION_SCALE"]?.toFloatOrNull()?.coerceIn(0.25f, 1f) ?: 1f
         val w = maxOf(1, (width * scale).toInt())
         val h = maxOf(1, (height * scale).toInt())
-        st.setDefaultBufferSize(w, h)
+        st?.setDefaultBufferSize(w, h)
         CallbackBridge.windowWidth = w
         CallbackBridge.windowHeight = h
         CallbackBridge.physicalWidth = width
