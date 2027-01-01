@@ -74,3 +74,10 @@ pub async fn remove_account(launcher: State<'_, LauncherState>, id: String) -> C
     launcher.link_accounts_changed();
     Ok(())
 }
+
+#[tauri::command]
+pub async fn create_local_account(launcher: State<'_, LauncherState>, name: String) -> CommandResult<Account> {
+    let account = launcher.accounts().create_local(&name).await?;
+    launcher.link_accounts_changed();
+    Ok(account)
+}

@@ -239,6 +239,9 @@ impl Launcher {
                 None => crate::demo_session()?,
             },
         };
+        if session.demo && join_request.is_some() {
+            return Err(Error::launch(crate::msg!("launcher.localOfflineOnly", "Mit dem Local Account geht nur Offline/Singleplayer – für Server brauchst du ein Microsoft-Konto.")));
+        }
         let settings = self.settings().await;
 
         // TRS Client: Am Handy gibt es kein Launcher-Paket, nur den Update-Kanal (signiertes

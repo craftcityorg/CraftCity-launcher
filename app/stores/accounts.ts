@@ -24,6 +24,11 @@ export const useAccountsStore = defineStore('accounts', () => {
     loaded.value = true
   }
 
+  async function createLocal(name: string) {
+    await backend.createLocalAccount(name)
+    await load()
+  }
+
   async function loginBrowser() {
     await backend.loginBrowser()
     await load()
@@ -44,5 +49,5 @@ export const useAccountsStore = defineStore('accounts', () => {
     await load()
   }
 
-  return { items, loaded, active, load, loginBrowser, loginDeviceCode, setActive, remove }
+  return { items, loaded, active, load, createLocal, loginBrowser, loginDeviceCode, setActive, remove }
 })

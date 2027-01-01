@@ -21,8 +21,11 @@ const REFRESH_MARGIN_SECS: i64 = 10 * 60;
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 struct StoredAccount {
-    /// Minecraft-UUID ohne Bindestriche.
+    /// Minecraft-UUID ohne Bindestriche, bei Local Accounts `local-<name>`.
     id: String,
+    /// `microsoft` oder `local` (Offline/Demo, ohne Token).
+    #[serde(default = "default_kind")]
+    kind: String,
     name: String,
     skin_url: Option<String>,
     xuid: String,
@@ -46,6 +49,7 @@ struct AccountsFile {
 pub struct Account {
     pub id: String,
     pub name: String,
+    pub kind: String,
     pub skin_url: Option<String>,
     pub active: bool,
     pub added_at: DateTime<Utc>,
@@ -88,6 +92,7 @@ impl AccountStore {
             .map(|a| Account {
                 id: a.id.clone(),
                 name: a.name.clone(),
+                kind: a.kind.clone(),
                 skin_url: a.skin_url.clone(),
                 active: file.active.as_deref() == Some(a.id.as_str()),
                 added_at: a.added_at,
@@ -126,6 +131,29 @@ impl AccountStore {
             file.active = file.accounts.first().map(|a| a.id.clone());
         }
         self.write(&file).await
+    }
+
+    /// Local Account: nur lokaler Name, kein Passwort/Token. Startet Minecraft im
+    /// offiziellen Demo-Modus (offline/Singleplayer), nie als Online-Account.
+    pub async fn create_local(&self, name: &str) -> Result<Account> {
+        let name = name.trim();
+        if !(3..=16).contains(&name.len()) || !name.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_') {
+            return Err(Error::auth(crate::msg!("auth.localNameInvalid", "Name: 3-16 Zeichen, nur Buchstaben, Zahlen und _.")));
+        }
+        let _guard = self.file_lock.lock().await;
+        let mut file = self.read().await?;
+        let id = format!("local-{}", name.to_ascii_lowercase());
+        let added_at = file.accounts.iter().find(|a| a.id == id).map_or_else(Utc::now, |a| a.added_at);
+        file.accounts.retain(|a| a.kind != "local");
+        let stored = StoredAccount {
+            id: id.clone(), kind: "local".into(), name: name.into(), skin_url: None,
+            xuid: String::new(), refresh_token: String::new(), access_token: String::new(),
+            access_expires_at: Utc::now(), added_at,
+        };
+        file.accounts.push(stored.clone());
+        file.active = Some(id);
+        self.write(&file).await?;
+        Ok(Account { id: stored.id, name: stored.name, kind: stored.kind, skin_url: None, active: true, added_at })
     }
 
     /// Login im Browser (Auth-Code + PKCE über Loopback); der neue Account wird aktiv.
@@ -191,7 +219,7 @@ impl AccountStore {
         })
         .await?;
         let (stored, active) = self.upsert_as(&tokens, &session, make_active).await?;
-        Ok(Account { id: stored.id, name: stored.name, skin_url: stored.skin_url, active, added_at: stored.added_at })
+        Ok(Account { id: stored.id, name: stored.name, kind: stored.kind, skin_url: stored.skin_url, active, added_at: stored.added_at })
     }
 
     async fn set_refresh_token(&self, id: &str, refresh_token: &str) -> Result<()> {
@@ -220,6 +248,7 @@ impl AccountStore {
 
         let stored = StoredAccount {
             id: session.uuid.clone(),
+            kind: "microsoft".into(),
             name: session.name.clone(),
             skin_url: session.skin_url.clone(),
             xuid: session.xuid.clone(),
@@ -260,6 +289,12 @@ impl AccountStore {
         let Some(account) = file.accounts.iter().find(|a| a.id == id) else {
             return Ok(None);
         };
+        if account.kind == "local" {
+            return Ok(Some(Session {
+                player_name: account.name.clone(), uuid: "0".repeat(32),
+                access_token: "0".into(), xuid: String::new(), demo: true,
+            }));
+        }
 
         let fresh = account.access_expires_at - Utc::now() > chrono::Duration::seconds(REFRESH_MARGIN_SECS);
         if fresh && !force_refresh {
@@ -317,6 +352,8 @@ impl AccountStore {
 }
 
 /// Ausdrücklich abgelehnt (Refresh-Token ungültig, Xbox/XSTS, kein Spielbesitz) – alles andere ist vorübergehend.
+fn default_kind() -> String { "microsoft".into() }
+
 fn is_rejection(e: &Error) -> bool {
     matches!(e, Error::Auth(_) | Error::AuthNotApproved)
 }
@@ -378,6 +415,16 @@ mod tests {
         // Tokens stehen nicht im Klartext auf der Platte.
         let raw = tokio::fs::read_to_string(dir.path().join("accounts.json")).await.unwrap();
         assert!(!raw.contains("mc-token") && !raw.contains("refresh-Steve"));
+    }
+
+    #[tokio::test]
+    async fn local_account_is_active_demo_session() {
+        let (_dir, store) = store().await;
+        let a = store.create_local("Test").await.unwrap();
+        assert_eq!((a.kind.as_str(), a.active), ("local", true));
+        let s = store.active_session().await.unwrap().unwrap();
+        assert_eq!((s.player_name.as_str(), s.demo), ("Test", true));
+        assert!(store.create_local("x").await.is_err());
     }
 
     #[tokio::test]

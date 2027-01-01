@@ -173,20 +173,20 @@
       "socialToasts": "Powiadomienia: czas od 3 do 10 sekund, róg u góry/na dole po lewej/prawej."
     },
     "trs": {
-      "offline": "Serwer TRS jest w tej chwili nieosiągalny.",
-      "disabled": "Usługi TRS są wyłączone (Ustawienia → Prywatność).",
+      "offline": "Serwer CraftCity jest w tej chwili nieosiągalny.",
+      "disabled": "Usługi CraftCity są wyłączone (Ustawienia → Prywatność).",
       "noAccount": "Najpierw zaloguj się kontem Minecraft w sekcji „Konta”.",
-      "badResponse": "API TRS zwróciło nieoczekiwaną odpowiedź.",
-      "banned": "Twoje konto ma blokadę w usługach TRS.",
+      "badResponse": "API CraftCity zwróciło nieoczekiwaną odpowiedź.",
+      "banned": "Twoje konto ma blokadę w usługach CraftCity.",
       "rateLimited": "Za dużo zapytań – spróbuj ponownie za {seconds} s.",
       "notJoined": "Mojang nie potwierdził logowania – spróbuj ponownie później.",
       "challengeExpired": "Logowanie trwało zbyt długo – spróbuj ponownie.",
-      "sessionExpired": "Twoja sesja TRS wygasła – spróbuj ponownie.",
+      "sessionExpired": "Twoja sesja CraftCity wygasła – spróbuj ponownie.",
       "forbidden": "Nie masz uprawnień, aby to zrobić.",
-      "loginRejected": "Logowanie do TRS zostało odrzucone – spróbuj ponownie później.",
-      "badChallenge": "API TRS wysłało nieprawidłowe wyzwanie logowania.",
-      "badToken": "API TRS wysłało nieprawidłowy token.",
-      "wrongAccount": "Logowanie do TRS należy do innego konta.",
+      "loginRejected": "Logowanie do CraftCity zostało odrzucone – spróbuj ponownie później.",
+      "badChallenge": "API CraftCity wysłało nieprawidłowe wyzwanie logowania.",
+      "badToken": "API CraftCity wysłało nieprawidłowy token.",
+      "wrongAccount": "Logowanie do CraftCity należy do innego konta.",
       "mojangRejected": "Mojang odrzucił logowanie – zaloguj się ponownie do konta w sekcji „Konta”.",
       "mojangRateLimited": "Mojang ogranicza teraz logowania – spróbuj ponownie za minutę.",
       "mojangFailed": "Logowanie przez Mojang nie powiodło się – spróbuj ponownie później.",
@@ -198,7 +198,7 @@
       "invalid_code": "Ten kod jest nieprawidłowy.",
       "code_expired": "Ten kod wygasł.",
       "code_used_up": "Ten kod został już wykorzystany zbyt wiele razy.",
-      "player_not_found": "Nie znaleziono gracza – musi co najmniej raz użyć TRS Launchera.",
+      "player_not_found": "Nie znaleziono gracza – musi co najmniej raz użyć CraftCity Clienta.",
       "cannot_target_self": "To ty.",
       "blocked": "Zablokowałeś tego gracza – najpierw go odblokuj.",
       "already_friends": "Już jesteście znajomymi.",
@@ -219,7 +219,7 @@
       "duplicate_cape": "Ta peleryna została już przez ciebie przesłana.",
       "payload_too_large": "Plik jest za duży.",
       "unsupported_media_type": "Ten format pliku nie jest obsługiwany.",
-      "user_not_found": "Ten gracz nigdy nie korzystał z usług TRS.",
+      "user_not_found": "Ten gracz nigdy nie korzystał z usług CraftCity.",
       "builtin_cape": "Domyślnych peleryn nie można usunąć.",
       "cape_is_free": "Darmowe peleryny nie wymagają kodu.",
       "grant_not_found": "Ten gracz nie ma tej peleryny.",
@@ -227,7 +227,7 @@
       "not_banned": "Ten gracz nie jest zbanowany.",
       "invalid_request": "Żądanie było nieprawidłowe.",
       "not_found": "Nie znaleziono.",
-      "rejected": "API TRS odrzuciło żądanie.",
+      "rejected": "API CraftCity odrzuciło żądanie.",
       "frame_time_required": "Animowane peleryny potrzebują tempa.",
       "cape_not_approved": "Pelerynę możesz udostępnić, gdy zespół ją zatwierdzi.",
       "cape_not_shareable": "Udostępniać można tylko własne przesłane peleryny.",
@@ -263,7 +263,7 @@
       "invalid_image": "Zdjęcie jest uszkodzone.",
       "too_many_pending_attachments": "Zbyt wiele zdjęć czeka na wysłanie – najpierw wyślij wcześniejsze.",
       "storage_quota": "Twoje miejsce na zdjęcia z czatu jest pełne – usuń kilka starych zdjęć.",
-      "storage_full": "Serwer TRS nie przyjmuje teraz zdjęć – spróbuj ponownie później.",
+      "storage_full": "Serwer CraftCity nie przyjmuje teraz zdjęć – spróbuj ponownie później.",
       "already_reported": "Już to zgłoszono – zajmujemy się tym.",
       "too_many_open_reports": "Masz już wiele otwartych zgłoszeń – poczekaj, aż zostaną sprawdzone.",
       "not_reportable": "Tego nie można zgłosić.",
@@ -282,7 +282,7 @@
       "room_full": "Ten świat jest pełny.",
       "cannot_join_own_world": "To twój własny świat.",
       "not_accepted": "Gospodarz (jeszcze) cię nie wpuścił.",
-      "hosting_unavailable": "Udostępnianie światów jest teraz niedostępne na serwerze TRS.",
+      "hosting_unavailable": "Udostępnianie światów jest teraz niedostępne na serwerze CraftCity.",
       "world_too_many_requests": "Na ten świat czeka zbyt wiele próśb – spróbuj później.",
       "sanctioned": "To jest zablokowane dla twojego konta z powodu kary.",
       "sanction_not_found": "Ta kara nie istnieje (już).",
@@ -307,7 +307,7 @@
       "application_closed": "To zgłoszenie jest już zamknięte.",
       "application_not_found": "To zgłoszenie nie istnieje (już).",
       "event_inactive": "To wydarzenie nie jest teraz dla ciebie włączone.",
-      "push_unavailable": "Serwer TRS nie może teraz wysyłać powiadomień push.",
+      "push_unavailable": "Serwer CraftCity nie może teraz wysyłać powiadomień push.",
       "too_many_devices": "Twoje konto ma już 10 urządzeń z powiadomieniami – najpierw usuń jedno.",
       "endpoint_not_allowed": "Adres twojej aplikacji push nie jest akceptowany – wybierz w niej publiczny serwer.",
       "invalid_keys": "Klucze powiadomień są nieprawidłowe – włącz powiadomienia ponownie.",
@@ -316,7 +316,7 @@
       "project_not_found": "Ten projekt nie istnieje na Modrinth ani CurseForge.",
       "not_a_modpack": "Ten projekt nie jest modpackiem.",
       "already_featured": "Ten modpack jest już polecany.",
-      "curseforge_unavailable": "CurseForge jest teraz niedostępny na serwerze TRS.",
+      "curseforge_unavailable": "CurseForge jest teraz niedostępny na serwerze CraftCity.",
       "upstream_failed": "Modrinth lub CurseForge teraz nie odpowiada – spróbuj później.",
       "invalid_window": "Nieprawidłowy okres: koniec musi być po początku.",
       "invalid_order": "Kolejność się nie zgadza – wczytaj listę ponownie.",
@@ -328,7 +328,7 @@
       "code_not_found": "Ten kod nie istnieje (już).",
       "creator_not_found": "Ten twórca nie istnieje (już).",
       "creator_team_forbidden": "Może to zrobić tylko twórca – nawet w trybie zespołu nie.",
-      "craftinghosting_unavailable": "Darmowe serwery są teraz niedostępne na serwerze TRS.",
+      "craftinghosting_unavailable": "Darmowe serwery są teraz niedostępne na serwerze CraftCity.",
       "craftinghosting_maintenance": "CraftingHosting jest w trakcie konserwacji – spróbuj później.",
       "craftinghosting_upstream": "CraftingHosting teraz nie odpowiada – spróbuj za chwilę.",
       "craftinghosting_full": "Wszystkie miejsca na darmowe serwery są teraz zajęte.",
@@ -351,14 +351,14 @@
       "invalid_subdomain": "Ten adres nie działa – od 3 do 24 znaków z a–z, 0–9 i -.",
       "subdomain_taken": "Ten adres jest już zajęty – wybierz inny.",
       "subdomain_reserved": "Ten adres jest zarezerwowany – wybierz inny.",
-      "dns_unavailable": "Własne adresy są teraz niedostępne na serwerze TRS.",
+      "dns_unavailable": "Własne adresy są teraz niedostępne na serwerze CraftCity.",
       "file_not_text": "To nie jest plik tekstowy – nie można go tu edytować.",
       "file_too_large": "Plik jest za duży dla edytora (maks. 1 MB).",
-      "file_protected": "Tym plikiem zarządza TRS – nie można go zmienić ani usunąć.",
+      "file_protected": "Tym plikiem zarządza CraftCity – nie można go zmienić ani usunąć.",
       "property_locked": "To ustawienie jest stałe i nie można go zmienić.",
       "feature_unavailable": "To jeszcze nie jest dostępne – pojawi się wkrótce.",
       "hosting_maintenance": "Hosting jest w konserwacji – spróbuj później.",
-      "server_blocked": "Twój serwer został zablokowany przez zespół TRS.",
+      "server_blocked": "Twój serwer został zablokowany przez zespół CraftCity.",
       "feature_disabled": "Ta funkcja jest teraz wyłączona.",
       "partner_code_used": "Ten jednorazowy kod został już wykorzystany lub zablokowany.",
       "partner_not_found": "Ten partner nie istnieje (już).",
@@ -402,10 +402,10 @@
       "xboxRegionBlocked": "Xbox Live nie jest dostępny w twoim kraju."
     },
     "clientModUpdate": {
-      "invalidVersion": "Nieprawidłowa wersja TRS Client",
-      "manifestUnreadable": "Nie można odczytać manifestu TRS Client",
-      "manifestWithoutVersion": "Manifest TRS Client nie zawiera prawidłowej wersji",
-      "missingChecksum": "Build TRS Client bez sumy kontrolnej",
+      "invalidVersion": "Nieprawidłowa wersja CraftCity Client",
+      "manifestUnreadable": "Nie można odczytać manifestu CraftCity Client",
+      "manifestWithoutVersion": "Manifest CraftCity Client nie zawiera prawidłowej wersji",
+      "missingChecksum": "Build CraftCity Client bez sumy kontrolnej",
       "signatureBadFormat": "Nieprawidłowy podpis (format)",
       "signatureBadKey": "Nieprawidłowy podpis (klucz)",
       "signatureMismatch": "Nieprawidłowy podpis (weryfikacja)",
@@ -743,7 +743,7 @@
       "invalidProject": "Nieprawidłowy projekt w presecie.",
       "tooManyItems": "Preset może mieć najwyżej {max} pozycji.",
       "notFound": "Ten preset już nie istnieje.",
-      "builtinReadOnly": "Presetów TRS nie można zmieniać ani usuwać.",
+      "builtinReadOnly": "Presetów CraftCity nie można zmieniać ani usuwać.",
       "tooMany": "Więcej niż {max} własnych presetów nie jest obsługiwane.",
       "invalidOrder": "Kolejność nie pasuje do listy presetów.",
       "invalidFile": "To nie jest prawidłowy plik presetu.",
@@ -769,13 +769,13 @@
       "clipboardFailed": "Nie udało się skopiować klipu do schowka."
     },
     "trsCapeImport": {
-      "unsupported": "„{name}” nie jest obsługiwanym obrazem (PNG, APNG, JPEG, WebP, GIF lub JSON z TRS Studio).",
+      "unsupported": "„{name}” nie jest obsługiwanym obrazem (PNG, APNG, JPEG, WebP, GIF lub JSON z CraftCity Studio).",
       "imageTooLarge": "„{name}” jest za duży. Obrazy mogą mieć maks. 4096×4096 pikseli, GIF/APNG maks. 2048×2048; gotowe paski peleryn (do 1024×512 na klatkę, 32 klatki) do 1024×16384.",
       "broken": "Nie udało się odczytać „{name}”.",
       "tooManyFiles": "Wybierz maksymalnie {max} plików naraz.",
       "fileTooLarge": "„{name}” jest za duży (maks. 20 MB na plik).",
       "totalTooLarge": "Pliki są razem za duże (maks. 64 MB).",
-      "studioInvalid": "„{name}” nie jest eksportem peleryny z TRS Studio.",
+      "studioInvalid": "„{name}” nie jest eksportem peleryny z CraftCity Studio.",
       "gifTooLong": "„{name}” ma za dużo klatek (maks. {max})."
     },
     "files": {
@@ -816,9 +816,9 @@
     "hosting": {
       "invalidRoom": "Nieprawidłowy świat.",
       "invalidCode": "Kod dołączenia ma 6 znaków, np. K7Q-M2X.",
-      "needsClient": "Ta instancja uruchamia się bez TRS Client – do udostępnionych światów może dołączyć tylko gra z TRS Client.",
+      "needsClient": "Ta instancja uruchamia się bez CraftCity Client – do udostępnionych światów może dołączyć tylko gra z CraftCity Client.",
       "gameNotLinked": "Ta gra nie jest połączona z launcherem – zamknij ją i uruchom ponownie z launchera.",
-      "clientTooOld": "TRS Client tej instancji jest za stary na udostępnione światy – uruchom ją raz normalnie, aby się zaktualizował.",
+      "clientTooOld": "CraftCity Client tej instancji jest za stary na udostępnione światy – uruchom ją raz normalnie, aby się zaktualizował.",
       "wrongInstance": "Ten świat działa na Minecraft {version} ({loader}) – wybierz pasującą instancję.",
       "trustRequired": "Te mody pochodzą bezpośrednio od hosta i nie zostały sprawdzone. Mod to wykonywalny kod – instaluj je tylko, jeśli ufasz hostowi. Najpierw zaznacz „Ufam temu hostowi”.",
       "hostFilesTooLarge": "Pliki od hosta są za duże (maks. 512 MB).",
@@ -886,7 +886,7 @@
     "shareLink": {
       "limit": "Masz już 50 udostępnionych obrazów – najpierw usuń stary w „Moje udostępnione obrazy”.",
       "dailyLimit": "Dziś udostępniono już 20 obrazów – spróbuj jutro.",
-      "storageFull": "Serwer TRS nie ma teraz miejsca – spróbuj później.",
+      "storageFull": "Serwer CraftCity nie ma teraz miejsca – spróbuj później.",
       "notFound": "Ten udostępniony obraz nie istnieje (już).",
       "invalidId": "Nieprawidłowy link."
     },
@@ -898,10 +898,10 @@
       "tooLarge": "Modpack ma ponad 1 GB – wybierz mniej folderów (np. bez resource packów).",
       "changed": "Modpack właśnie się zmienił – spróbuj ponownie.",
       "notFound": "Ten modpack nie istnieje (już).",
-      "invalidCode": "To nie jest prawidłowy kod modpacka (np. TRS-XXXX-XXXX).",
+      "invalidCode": "To nie jest prawidłowy kod modpacka (np. CraftCity-XXXX-XXXX).",
       "limit": "Udostępniasz już 10 modpacków – najpierw usuń jeden w „Moje modpacki”.",
       "dailyLimit": "Dziś przesłano już 30 modpacków – spróbuj jutro.",
-      "storageFull": "Serwer TRS nie ma teraz miejsca – spróbuj później.",
+      "storageFull": "Serwer CraftCity nie ma teraz miejsca – spróbuj później.",
       "unchanged": "Od ostatniej wersji nic się nie zmieniło.",
       "invalidPack": "Serwer odrzucił modpack – to nie jest prawidłowy pack Modrinth.",
       "invalidPackReason": "Serwer odrzucił modpack: {reason}",
@@ -918,7 +918,7 @@
       "startFailed": "Nie udało się uruchomić Minecraft Bedrock."
     },
     "bisect": {
-      "tooFewMods": "Szukanie wymaga co najmniej dwóch włączonych modów (poza TRS Client i bibliotekami).",
+      "tooFewMods": "Szukanie wymaga co najmniej dwóch włączonych modów (poza CraftCity Client i bibliotekami).",
       "notRunning": "Dla tej instancji nie trwa żadne szukanie.",
       "staleRound": "Ta runda ma już odpowiedź – odśwież.",
       "applyFailed": "Nie udało się przełączyć {count} modów. Czy gra nadal działa?",
@@ -968,9 +968,9 @@
       "installerFailed": "Instalator mod loadera nie powiódł się. Sprawdź połączenie z internetem i spróbuj ponownie."
     },
     "serverRules": {
-      "manifestUnreadable": "Manifest TRS Server Rules jest nieczytelny.",
-      "unavailable": "TRS Server Rules nie jest dostępne dla tego serwera (Minecraft {version}) – odznacz tę opcję.",
-      "channelUnavailable": "Nie udało się teraz wczytać TRS Server Rules – spróbuj później lub odznacz tę opcję."
+      "manifestUnreadable": "Manifest CraftCity Server Rules jest nieczytelny.",
+      "unavailable": "CraftCity Server Rules nie jest dostępne dla tego serwera (Minecraft {version}) – odznacz tę opcję.",
+      "channelUnavailable": "Nie udało się teraz wczytać CraftCity Server Rules – spróbuj później lub odznacz tę opcję."
     },
     "localServer": {
       "notFound": "Ten serwer (już) nie istnieje.",
@@ -981,7 +981,7 @@
       "notRunning": "Serwer nie działa.",
       "stopTimeout": "Serwer nie zatrzymał się na czas.",
       "stillRunning": "Najpierw zatrzymaj serwer.",
-      "relayOff": "Najpierw włącz „Przez TRS Relay”."
+      "relayOff": "Najpierw włącz „Przez CraftCity Relay”."
     },
     "game": {
       "engineFailed": "Nie udało się uruchomić silnika gry.",
@@ -1013,7 +1013,7 @@
       "invalidCode": "To nie jest prawidłowy kod parowania (format: XXX-XXX).",
       "invalidCommand": "To polecenie jest nieprawidłowe.",
       "deviceInvalid": "To urządzenie nie jest już zarejestrowane do sterowania zdalnego – sparuj je ponownie.",
-      "wrongAccount": "Komputer jest zalogowany na inne konto TRS – użyj tego samego konta na obu urządzeniach.",
+      "wrongAccount": "Komputer jest zalogowany na inne konto CraftCity – użyj tego samego konta na obu urządzeniach.",
       "codeExpired": "Ten kod parowania nie istnieje (już) – wyświetl nowy na komputerze.",
       "pairingLimit": "Z tym komputerem sparowano już 10 telefonów – najpierw usuń jeden.",
       "peerNotFound": "To urządzenie nie jest (już) sparowane.",
@@ -1257,7 +1257,7 @@
       "noInstance": "Brak instancji",
       "installed": "Zainstalowano {version}",
       "updateTo": "Aktualizuj do {version}",
-      "modsBlocked": "Ta instancja vanilla ma wyłączoną optymalizację TRS i nie wczytuje modów – włącz ją w ustawieniach instancji lub wybierz instancję z mod loaderem.",
+      "modsBlocked": "Ta instancja vanilla ma wyłączoną optymalizację CraftCity i nie wczytuje modów – włącz ją w ustawieniach instancji lub wybierz instancję z mod loaderem.",
       "noVersion": "Brak wersji dla {version} ({loader}).",
       "switchVersion": "Zmień wersję",
       "otherVersion": "Wybierz inną wersję"
@@ -1379,8 +1379,8 @@
       "updates": "Najpierw aktualizacje",
       "kind": "Według typu"
     },
-    "boostOff": "Optymalizacja TRS jest wyłączona – ta instancja uruchamia się jako czysta vanilla i nie wczytuje modów.",
-    "boostOn": "Optymalizacja TRS: instancja uruchamia się z Fabric, TRS Client i modami wydajnościowymi.",
+    "boostOff": "Optymalizacja CraftCity jest wyłączona – ta instancja uruchamia się jako czysta vanilla i nie wczytuje modów.",
+    "boostOn": "Optymalizacja CraftCity: instancja uruchamia się z Fabric, CraftCity Client i modami wydajnościowymi.",
     "selection": {
       "selectAll": "Zaznacz wszystko",
       "selected": "Zaznaczono {n} | Zaznaczono {n} | Zaznaczono {n}",
@@ -1482,7 +1482,7 @@
       "unreachable": "Nieosiągalny",
       "join": "Dołącz",
       "fastConnect": "Rozwiązano wcześniej · {family} · {ms} ms",
-      "fastConnectHint": "Szybkie łączenie: launcher już rozwiązał adres tego serwera i zmierzył najszybsze połączenie (znane adresy: {n}). TRS Client korzysta z tego przy dołączaniu."
+      "fastConnectHint": "Szybkie łączenie: launcher już rozwiązał adres tego serwera i zmierzył najszybsze połączenie (znane adresy: {n}). CraftCity Client korzysta z tego przy dołączaniu."
     },
     "ping": {
       "test": "Test pingu",
@@ -1644,8 +1644,8 @@
       "latestStable": "Najnowsza stabilna",
       "currently": "(obecnie {version})",
       "changeHint": "Światy i ustawienia zostają zachowane przy zmianie; mody zainstalowane z Modrinth lub CurseForge można potem zaktualizować do zgodnych wersji. Światy są konwertowane przy pierwszym uruchomieniu – dla bezpieczeństwa najpierw zduplikuj instancję.",
-      "boostTitle": "Optymalizacja TRS",
-      "boostDescription": "Uruchamia instancję z Fabric, TRS Client i modami wydajnościowymi, takimi jak Sodium, pod maską – znacznie więcej FPS. Wył. = czysta vanilla.",
+      "boostTitle": "Optymalizacja CraftCity",
+      "boostDescription": "Uruchamia instancję z Fabric, CraftCity Client i modami wydajnościowymi, takimi jak Sodium, pod maską – znacznie więcej FPS. Wył. = czysta vanilla.",
       "clientDescription": "HUD z FPS, CPS, naciśnięciami klawiszy i pingiem, zoom (V) i fullbright. Menu w grze otwierasz prawym Shiftem.",
       "maintenance": "Konserwacja",
       "repairTitle": "Napraw",
@@ -1660,7 +1660,7 @@
       "tuningOn": "Wł.",
       "tuningOff": "Wył.",
       "fpsModeTitle": "Tryb grafiki",
-      "fpsModeDescription": "Jak TRS Client ustawia opcje grafiki i mody wydajności. Ładna zachowuje wygląd i używa tylko przełączników wydajności; Max FPS wyłącza chmury, gładkie oświetlenie i ozdobne liście. Działa od następnego uruchomienia; twoje własne zmiany zostają.",
+      "fpsModeDescription": "Jak CraftCity Client ustawia opcje grafiki i mody wydajności. Ładna zachowuje wygląd i używa tylko przełączników wydajności; Max FPS wyłącza chmury, gładkie oświetlenie i ozdobne liście. Działa od następnego uruchomienia; twoje własne zmiany zostają.",
       "fpsModePretty": "Ładna",
       "fpsModeMax": "Max FPS",
       "fpsModeUnset": "Wybierz w grze"
@@ -1763,7 +1763,7 @@
     "tabs": {
       "pixel": "Edytor pikseli",
       "mc": "Przedmioty i bloki",
-      "trs": "Ikony TRS",
+      "trs": "Ikony CraftCity",
       "upload": "Własny obraz"
     },
     "preview": {
@@ -1804,7 +1804,7 @@
       "exported": "Zapisano PNG.",
       "palette": {
         "custom": "Własny kolor",
-        "trs": "Kolory TRS",
+        "trs": "Kolory CraftCity",
         "mc": "Kolory w stylu Minecrafta",
         "recent": "Ostatnio używane"
       },
@@ -1829,7 +1829,7 @@
       "more": "Pokaż więcej ({n})"
     },
     "trs": {
-      "search": "Szukaj ikon TRS …",
+      "search": "Szukaj ikon CraftCity …",
       "names": {
         "rocket": "Rakieta",
         "castle": "Zamek",
@@ -1884,7 +1884,7 @@
       "palette": {
         "auto16": "Automatycznie (16 kolorów)",
         "auto8": "Automatycznie (8 kolorów)",
-        "trs": "Kolory TRS",
+        "trs": "Kolory CraftCity",
         "mc": "Kolory w stylu Minecrafta"
       },
       "apply": "Użyj jako motywu"
@@ -2146,7 +2146,7 @@
       "lowerMemory": "Ustaw RAM na {to}",
       "useJava": "Użyj Javy {major}",
       "autoJava": "Wybieraj Javę automatycznie",
-      "updateTrsClient": "Zaktualizuj TRS Client"
+      "updateTrsClient": "Zaktualizuj CraftCity Client"
     },
     "confirm": {
       "disable": "{name} zostanie wyłączony (plik dostanie końcówkę .disabled). Możesz to w każdej chwili cofnąć tutaj lub w karcie Zawartość.",
@@ -2155,7 +2155,7 @@
       "memory": "Pamięć tej instancji zmieni się z {from} na {to}.",
       "java": "Java {major} zostanie w razie potrzeby pobrana i ustawiona dla tej instancji.",
       "autoJava": "Własna ścieżka Javy tej instancji zostanie usunięta – launcher sam wybierze właściwą wersję Javy.",
-      "updateTrsClient": "Launcher pobierze najnowszy TRS Client z kanału aktualizacji i umieści go w tej instancji.",
+      "updateTrsClient": "Launcher pobierze najnowszy CraftCity Client z kanału aktualizacji i umieści go w tej instancji.",
       "fixConflict": "Launcher poszuka pasującej wersji {name} i ją podmieni.",
       "repair": "Launcher sprawdzi wszystkie pliki gry i ponownie pobierze uszkodzone."
     },
@@ -2165,8 +2165,8 @@
       "memory": "Ustawiono pamięć na {to}",
       "java": "Java {major} jest teraz ustawiona dla tej instancji",
       "autoJava": "Java jest teraz wybierana automatycznie",
-      "trsClient": "TRS Client {version} jest zainstalowany – uruchom ponownie.",
-      "trsClientNone": "Nie ma jeszcze nowszego TRS Client. Na razie wyłącz Essential."
+      "trsClient": "CraftCity Client {version} jest zainstalowany – uruchom ponownie.",
+      "trsClientNone": "Nie ma jeszcze nowszego CraftCity Client. Na razie wyłącz Essential."
     },
     "progress": {
       "java": "Konfiguruję Javę {major} …"
@@ -2178,8 +2178,8 @@
           "text": "Ta kombinacja modów znana jest z awarii."
         },
         "trsclient_essential": {
-          "title": "TRS Client {version} koliduje z Essential",
-          "text": "TRS Client {version} i Essential (z MixinExtras 0.5) zmieniają tę samą część gry – serwer jednoosobowy – i gra ulega awarii przy otwieraniu świata. TRS Client {fixed} to naprawia: zaktualizuj go albo na razie wyłącz Essential."
+          "title": "CraftCity Client {version} koliduje z Essential",
+          "text": "CraftCity Client {version} i Essential (z MixinExtras 0.5) zmieniają tę samą część gry – serwer jednoosobowy – i gra ulega awarii przy otwieraniu świata. CraftCity Client {fixed} to naprawia: zaktualizuj go albo na razie wyłącz Essential."
         },
         "sodium_optifine": {
           "title": "{name} i OptiFine nie działają razem",
@@ -2416,9 +2416,9 @@
       "never": "Nigdy nie kopiujemy: danych logowania, pamięci podręcznej, logów i plików samego launchera."
     },
     "notes": {
-      "clientModsSkipped": "Wbudowane mody klienta nie są wolne i zostają – ich miejsce zajmuje TRS Client. Twoje światy, paczki, ustawienia i własne mody zostaną skopiowane.",
+      "clientModsSkipped": "Wbudowane mody klienta nie są wolne i zostają – ich miejsce zajmuje CraftCity Client. Twoje światy, paczki, ustawienia i własne mody zostaną skopiowane.",
       "sharedGameDir": "Ten profil dzieli folder gry z innymi profilami – skopiowane zostaną wszystkie światy, paczki i ustawienia z tego folderu.",
-      "loaderMapped": "Tego mod loadera nie ma w TRS, więc instancja używa Fabric. Niektóre mody mogą wymagać zamiennika.",
+      "loaderMapped": "Tego mod loadera nie ma w CraftCity, więc instancja używa Fabric. Niektóre mody mogą wymagać zamiennika.",
       "curseForgeDownloads": "Pliki, które autor udostępnia tylko w CurseForge, trzeba będzie potem pobrać ręcznie."
     }
   },
@@ -2442,8 +2442,8 @@
   "settings": {
     "title": "Ustawienia",
     "footer": {
-      "clientModUpdate": "TRS Client: pobrano aktualizację do {version}",
-      "clientModCurrent": "TRS Client: wersja {version} (aktualna)",
+      "clientModUpdate": "CraftCity Client: pobrano aktualizację do {version}",
+      "clientModCurrent": "CraftCity Client: wersja {version} (aktualna)",
       "updatesPackage": "Aktualizacje przychodzą przez menedżer pakietów",
       "updatesFlatpak": "Aktualizacje przychodzą przez Flatpak",
       "updatesPortable": "Wersja przenośna – aktualizacje są na stronie pobierania"
@@ -2550,9 +2550,9 @@
       "logUploadTitle": "Zezwalaj na udostępnianie logów",
       "logUploadDescription": "„Udostępnij log” przesyła log gry na mclo.gs – dane logowania i nazwa użytkownika są wcześniej usuwane. Po wyłączeniu przycisk nie działa.",
       "discordTitle": "Pokazuj status w Discordzie",
-      "discordDescription": "Twój profil Discord pokazuje „Gra w TRS Launcher” – podczas gry także wersję Minecrafta, mod loader i czas gry. Nigdy adresów serwerów, nazw instancji ani graczy. Launcher komunikuje się tylko z aplikacją Discord na tym komputerze.",
+      "discordDescription": "Twój profil Discord pokazuje „Gra w CraftCity Client” – podczas gry także wersję Minecrafta, mod loader i czas gry. Nigdy adresów serwerów, nazw instancji ani graczy. Launcher komunikuje się tylko z aplikacją Discord na tym komputerze.",
       "telemetryTitle": "Telemetria",
-      "telemetryDescription": "TRS Launcher nie zbiera żadnych danych o użyciu ani awariach. Nie ma czego włączać."
+      "telemetryDescription": "CraftCity Client nie zbiera żadnych danych o użyciu ani awariach. Nie ma czego włączać."
     },
     "defaults": {
       "title": "Domyślne dla wszystkich instancji",
@@ -2713,8 +2713,8 @@
       "folderReset": "Użyj domyślnego",
       "limitTitle": "Limit miejsca",
       "limitDescription": "Powyżej tej wielkości najstarsze klipy trafiają do kosza.",
-      "keysTitle": "Klawisze w grze (TRS Client)",
-      "keysText": "F9 zapisuje klip, F10 rozpoczyna i zatrzymuje nagrywanie. Zmienisz je w sterowaniu Minecrafta w sekcji „TRS Client”.",
+      "keysTitle": "Klawisze w grze (CraftCity Client)",
+      "keysText": "F9 zapisuje klip, F10 rozpoczyna i zatrzymuje nagrywanie. Zmienisz je w sterowaniu Minecrafta w sekcji „CraftCity Client”.",
       "privacy": "Nic nie opuszcza Twojego komputera: bez wysyłania, bez konta; nagrywanie działa tylko, gdy otwarta jest gra z tego launchera."
     },
     "notifications": {
@@ -2752,7 +2752,7 @@
         "achievements": "Odblokowane osiągnięcia"
       },
       "preview": "Pokaż powiadomienie testowe",
-      "previewTitle": "TRS Launcher",
+      "previewTitle": "CraftCity Client",
       "previewBody": "Tak wyglądają powiadomienia."
     },
     "bigPicture": {
@@ -2776,7 +2776,7 @@
       "enabled": "Powiadomienia na tym telefonie",
       "enabledHint": "Gdy aplikacja jest otwarta, widzisz wszystko bezpośrednio w niej.",
       "allow": "Zezwól na powiadomienia",
-      "permissionHint": "Jeśli nie pojawi się pytanie, zezwól na powiadomienia TRS Launchera w ustawieniach systemu.",
+      "permissionHint": "Jeśli nie pojawi się pytanie, zezwól na powiadomienia CraftCity Clienta w ustawieniach systemu.",
       "ntfyFdroid": "Pobierz ntfy z F-Droid",
       "ntfyPlay": "Pobierz ntfy z Google Play",
       "afterInstall": "Po instalacji otwórz tę stronę ponownie – aplikacja sama połączy się z ntfy.",
@@ -2786,10 +2786,10 @@
       "useDistributor": "Użyj {name}",
       "state": {
         "off": "Powiadomienia są wyłączone na tym telefonie.",
-        "signedOut": "Zaloguj się kontem Minecraft i włącz usługi TRS, aby dostawać powiadomienia.",
-        "permission": "TRS Launcher nie może jeszcze wyświetlać powiadomień.",
+        "signedOut": "Zaloguj się kontem Minecraft i włącz usługi CraftCity, aby dostawać powiadomienia.",
+        "permission": "CraftCity Client nie może jeszcze wyświetlać powiadomień.",
         "noDistributor": "Bez usług Google Android dostarcza powiadomienia push przez aplikację UnifiedPush, np. ntfy. Zainstaluj ją – zajmie to minutę i pomoże też innym aplikacjom.",
-        "chooseDistributor": "Masz kilka aplikacji push. Wybierz tę, która ma dostarczać powiadomienia TRS:",
+        "chooseDistributor": "Masz kilka aplikacji push. Wybierz tę, która ma dostarczać powiadomienia CraftCity:",
         "waiting": "Czekam na aplikację push …",
         "waitingFor": "Czekam na {name} …",
         "registered": "Aktywne – dostarczane przez {name}.",
@@ -2814,7 +2814,7 @@
       "previewTitle": "Pokazuj treść wiadomości",
       "previewHint": "Powiadomienia z czatu pokazują początek wiadomości i nazwę grupy. Wyłączone: tylko nadawca i „Nowa wiadomość”.",
       "whilePlayingTitle": "Także podczas gry na PC",
-      "whilePlayingHint": "Wyłączone: brak powiadomień na telefonie, gdy grasz z TRS Clientem na PC – tam pokazuje je gra.",
+      "whilePlayingHint": "Wyłączone: brak powiadomień na telefonie, gdy grasz z CraftCity Clientem na PC – tam pokazuje je gra.",
       "devicesTitle": "Urządzenia z powiadomieniami",
       "thisDevice": "Ten telefon",
       "kindUnifiedpush": "Push przez {host}",
@@ -2926,7 +2926,7 @@
     "previewLabel": "Podgląd i szkic",
     "previewHint": "Przeciągnij, aby obrócić · Przewiń, aby przybliżyć",
     "unapplied": "Niezastosowane",
-    "endTrsPreview": "Zakończ podgląd TRS",
+    "endTrsPreview": "Zakończ podgląd CraftCity",
     "endHeadPreview": "Zakończ podgląd kosmetyku",
     "animation": {
       "walk": "Chód",
@@ -2992,7 +2992,7 @@
       "showBody": "Pokaż całe ciało",
       "resetCamera": "Resetuj kamerę"
     },
-    "trsCape": "Peleryna TRS",
+    "trsCape": "Peleryna CraftCity",
     "headCosmetic": "Kosmetyk na głowę",
     "import": {
       "fromFiles": "Wybierz pliki",
@@ -3074,7 +3074,7 @@
     "defaultsFrom": "Z Minecrafta {version}",
     "defaultsMissing": "Zainstaluj dowolną wersję Minecrafta, aby wybierać spośród wszystkich domyślnych skinów.",
     "packsSource": "Darmowe skiny z minecraft.net",
-    "redeemNeedsTrs": "Realizacja kodów wymaga usług TRS – włącz je w Ustawienia → Prywatność."
+    "redeemNeedsTrs": "Realizacja kodów wymaga usług CraftCity – włącz je w Ustawienia → Prywatność."
   },
   "validation": {
     "invalidCharacters": "Zawiera nieprawidłowe znaki",
@@ -3337,10 +3337,10 @@
     "restartToUpdate": "Uruchom ponownie, aby zaktualizować",
     "installing": "Aktualizowanie …",
     "retry": "Ponów aktualizację",
-    "downloading": "Pobieranie TRS Launcher {version} … {percent}%",
+    "downloading": "Pobieranie CraftCity Client {version} … {percent}%",
     "failed": "Aktualizacja nie powiodła się: {reason}",
-    "ready": "TRS Launcher {version} jest gotowy.",
-    "readyRunning": "TRS Launcher {version} jest gotowy. Uruchomione gry działają dalej.",
+    "ready": "CraftCity Client {version} jest gotowy.",
+    "readyRunning": "CraftCity Client {version} jest gotowy. Uruchomione gry działają dalej.",
     "downloadInstaller": "Pobierz instalator",
     "splash": "Aktualizowanie – za chwilę ponowne uruchomienie …",
     "availableExternal": "Dostępna aktualizacja {version}",
@@ -3367,7 +3367,7 @@
       "noAccounts": "Brak kont – tryb demo",
       "sameAccount": "To konto już gra. Serwery zwykle nie przyjmują tego samego konta dwa razy.",
       "worldHint": "Obie gry używają tego samego folderu zapisów. Nie otwieraj tego samego świata jednoosobowego w obu – może to go uszkodzić.",
-      "noLink": "Druga gra działa bez funkcji TRS Link (zmiana konta, klipy, status online) – zostają przy pierwszej.",
+      "noLink": "Druga gra działa bez funkcji CraftCity Link (zmiana konta, klipy, status online) – zostają przy pierwszej.",
       "start": "Uruchom",
       "unknownAccount": "Nieznane konto"
     },
@@ -3451,8 +3451,8 @@
     "readPatchNotes": "Czytaj informacje o aktualizacji",
     "openInBrowser": "Otwórz w przeglądarce",
     "launcherReleased": "Wydano {title}",
-    "sourceTrs": "Wiadomości TRS",
-    "trsTeam": "Zespół TRS",
+    "sourceTrs": "Wiadomości CraftCity",
+    "trsTeam": "Zespół CraftCity",
     "onlyEnglish": "Ten wpis jest dostępny tylko po angielsku."
   },
   "game": {
@@ -3492,7 +3492,7 @@
     }
   },
   "trs": {
-    "invalidData": "Dane TRS są nieprawidłowe.",
+    "invalidData": "Dane CraftCity są nieprawidłowe.",
     "validation": {
       "playerName": "Nazwy w Minecrafcie mają 1–16 znaków (A–Z, 0–9, _).",
       "target": "Wpisz nazwę gracza Minecraft (1–16 znaków: A–Z, 0–9, _).",
@@ -3534,15 +3534,15 @@
   },
   "trsGate": {
     "consent": {
-      "title": "Usługi TRS są wyłączone",
-      "friends": "Aby wyświetlić listę znajomych, launcher loguje się do serwera TRS. Dzieje się to dopiero po twojej zgodzie.",
-      "capes": "Aby wyświetlić peleryny TRS, launcher loguje się do serwera TRS. Dzieje się to dopiero po twojej zgodzie.",
+      "title": "Usługi CraftCity są wyłączone",
+      "friends": "Aby wyświetlić listę znajomych, launcher loguje się do serwera CraftCity. Dzieje się to dopiero po twojej zgodzie.",
+      "capes": "Aby wyświetlić peleryny CraftCity, launcher loguje się do serwera CraftCity. Dzieje się to dopiero po twojej zgodzie.",
       "button": "Dowiedz się więcej i włącz",
-      "shares": "Aby udostępniać zrzuty ekranu jako link, launcher loguje się na serwerze TRS. Dzieje się to dopiero po Twojej zgodzie.",
-      "achievements": "Aby pokazać twoje osiągnięcia, launcher loguje się na serwer TRS. Dzieje się to dopiero po twojej zgodzie.",
-      "cosmetics": "Aby wyświetlić kosmetyki na głowę TRS, launcher loguje się do serwera TRS. Dzieje się to dopiero po twojej zgodzie.",
-      "remote": "Aby sterować komputerem z tego telefonu, launcher loguje się na serwerze TRS. Dzieje się to dopiero po Twojej zgodzie.",
-      "hosting": "Twój darmowy serwer w CraftingHosting działa przez konto TRS. Do tego potrzebne są usługi TRS."
+      "shares": "Aby udostępniać zrzuty ekranu jako link, launcher loguje się na serwerze CraftCity. Dzieje się to dopiero po Twojej zgodzie.",
+      "achievements": "Aby pokazać twoje osiągnięcia, launcher loguje się na serwer CraftCity. Dzieje się to dopiero po twojej zgodzie.",
+      "cosmetics": "Aby wyświetlić kosmetyki na głowę CraftCity, launcher loguje się do serwera CraftCity. Dzieje się to dopiero po twojej zgodzie.",
+      "remote": "Aby sterować komputerem z tego telefonu, launcher loguje się na serwerze CraftCity. Dzieje się to dopiero po Twojej zgodzie.",
+      "hosting": "Twój darmowy serwer w CraftingHosting działa przez konto CraftCity. Do tego potrzebne są usługi CraftCity."
     },
     "account": {
       "title": "Brak zalogowanego konta",
@@ -3550,14 +3550,14 @@
       "button": "Przejdź do kont"
     },
     "banned": {
-      "title": "Twoje konto ma blokadę w usługach TRS",
+      "title": "Twoje konto ma blokadę w usługach CraftCity",
       "text": "Dlatego peleryny i znajomi są niedostępni."
     }
   },
   "trsConsent": {
-    "title": "Korzystać z usług TRS?",
-    "intro": "Dzięki usługom TRS dostajesz {capes} i {friendsList} ze statusem online, a do tego możesz dołączać do znajomych na ich serwerze. W tym celu launcher loguje się do serwera TRS ({host}) twoim kontem Minecraft – tak samo jak przy dołączaniu do serwera Minecraft. Serwer nigdy nie otrzymuje twojego hasła ani tokenu Minecraft.",
-    "capes": "peleryny TRS",
+    "title": "Korzystać z usług CraftCity?",
+    "intro": "Dzięki usługom CraftCity dostajesz {capes} i {friendsList} ze statusem online, a do tego możesz dołączać do znajomych na ich serwerze. W tym celu launcher loguje się do serwera CraftCity ({host}) twoim kontem Minecraft – tak samo jak przy dołączaniu do serwera Minecraft. Serwer nigdy nie otrzymuje twojego hasła ani tokenu Minecraft.",
+    "capes": "peleryny CraftCity",
     "friendsList": "listę znajomych",
     "storedTitle": "Co jest przechowywane",
     "stored": {
@@ -3566,42 +3566,42 @@
       "friends": "znajomi, zaproszenia i blokady",
       "chat": "wiadomości czatu, wysyłane zdjęcia i zgłoszenia – przechowywane na serwerze w postaci zaszyfrowanej, dopóki nie zostaną usunięte; zgłoszone treści są zachowywane na potrzeby moderacji",
       "settings": "twoje ustawienia prywatności i znaczniki czasu (logowanie, utworzenie)",
-      "sync": "przy włączonej synchronizacji: twoje własne skiny (obrazy i nazwy), własne presety oraz motyw, kolor akcentu i język – aby były takie same na wszystkich twoich komputerach; TRS Client synchronizuje tak samo swoje moduły, układy HUD i klawisze (przełącznik w menu TRS)",
+      "sync": "przy włączonej synchronizacji: twoje własne skiny (obrazy i nazwy), własne presety oraz motyw, kolor akcentu i język – aby były takie same na wszystkich twoich komputerach; CraftCity Client synchronizuje tak samo swoje moduły, układy HUD i klawisze (przełącznik w menu CraftCity)",
       "presence": "twój status online (launcher otwarty / w grze, wersja oraz serwer, jeśli tak wybierzesz) – tylko w pamięci, wygasa po 3 minutach",
       "shares": "zrzuty ekranu udostępnione jako link – publiczne dla każdego z linkiem, usuwane automatycznie po 30 dniach"
     },
-    "footer": "Możesz w każdej chwili wyłączyć usługi w {path} i tam usunąć wszystkie swoje dane TRS. Bez twojej zgody launcher nie wysyła niczego do serwera TRS.",
+    "footer": "Możesz w każdej chwili wyłączyć usługi w {path} i tam usunąć wszystkie swoje dane CraftCity. Bez twojej zgody launcher nie wysyła niczego do serwera CraftCity.",
     "settingsPath": "Ustawienia → Prywatność",
     "readPolicy": "Przeczytaj politykę prywatności",
     "decline": "Nie, dziękuję",
     "wait": "Chwileczkę …",
-    "accept": "Korzystaj z usług TRS",
-    "enabled": "Usługi TRS są włączone."
+    "accept": "Korzystaj z usług CraftCity",
+    "enabled": "Usługi CraftCity są włączone."
   },
   "trsPrivacy": {
-    "heading": "Usługi TRS",
-    "intro": "Peleryny, znajomi i status online przez serwer TRS.",
+    "heading": "Usługi CraftCity",
+    "intro": "Peleryny, znajomi i status online przez serwer CraftCity.",
     "whatStored": "Co jest przechowywane?",
     "services": {
-      "title": "Korzystaj z usług TRS",
-      "description": "Wył. = launcher nie wysyła niczego do serwera TRS i cię tam wylogowuje. TRS Client również nie będzie korzystać z usług w grze."
+      "title": "Korzystaj z usług CraftCity",
+      "description": "Wył. = launcher nie wysyła niczego do serwera CraftCity i cię tam wylogowuje. CraftCity Client również nie będzie korzystać z usług w grze."
     },
     "sync": {
-      "title": "Synchronizuj z kontem TRS",
-      "description": "Utrzymuje twoje własne skiny („Moje skiny”), własne presety, motyw, kolor akcentu i język takie same na wszystkich komputerach, na których używasz tego konta Minecraft. Ustawienia Javy i pamięci pozostają na tym komputerze. TRS Client synchronizuje własne ustawienia (moduły, HUD, klawisze) własnym przełącznikiem w menu TRS."
+      "title": "Synchronizuj z kontem CraftCity",
+      "description": "Utrzymuje twoje własne skiny („Moje skiny”), własne presety, motyw, kolor akcentu i język takie same na wszystkich komputerach, na których używasz tego konta Minecraft. Ustawienia Javy i pamięci pozostają na tym komputerze. CraftCity Client synchronizuje własne ustawienia (moduły, HUD, klawisze) własnym przełącznikiem w menu CraftCity."
     },
-    "turnedOff": "Usługi TRS wyłączone – launcher nie wysyła już niczego do serwera TRS.",
+    "turnedOff": "Usługi CraftCity wyłączone – launcher nie wysyła już niczego do serwera CraftCity.",
     "noAccount": "Zaloguj się kontem Minecraft, aby zmienić te ustawienia.",
-    "offline": "Serwer TRS jest w tej chwili nieosiągalny.",
+    "offline": "Serwer CraftCity jest w tej chwili nieosiągalny.",
     "loading": "Wczytywanie ustawień …",
     "perAccount": "Dotyczy {name} – każde konto ma własne ustawienia.",
     "badge": {
-      "title": "Pokazuj odznakę TRS",
-      "description": "Gdy grasz z TRS, inni gracze TRS w tej samej grze widzą odznakę obok twojej nazwy."
+      "title": "Pokazuj odznakę CraftCity",
+      "description": "Gdy grasz z CraftCity, inni gracze CraftCity w tej samej grze widzą odznakę obok twojej nazwy."
     },
     "cape": {
       "title": "Peleryna widoczna dla innych",
-      "description": "Wył. = tylko ty widzisz swoją pelerynę TRS."
+      "description": "Wył. = tylko ty widzisz swoją pelerynę CraftCity."
     },
     "presence": {
       "title": "Status online",
@@ -3615,13 +3615,13 @@
       "description": "Znajomi widzą, na którym serwerze grasz, i mogą do ciebie dołączyć."
     },
     "delete": {
-      "title": "Usuń wszystkie dane TRS",
-      "description": "Natychmiast usuwa z serwera twoje konto TRS wraz z pelerynami, przesłanymi plikami, kodami, znajomymi, statusem online oraz zsynchronizowanymi skinami, presetami i ustawieniami. Następnie usługi TRS zostaną wyłączone. Skiny i presety na tym komputerze pozostają.",
-      "button": "Usuń wszystkie dane TRS …",
+      "title": "Usuń wszystkie dane CraftCity",
+      "description": "Natychmiast usuwa z serwera twoje konto CraftCity wraz z pelerynami, przesłanymi plikami, kodami, znajomymi, statusem online oraz zsynchronizowanymi skinami, presetami i ustawieniami. Następnie usługi CraftCity zostaną wyłączone. Skiny i presety na tym komputerze pozostają.",
+      "button": "Usuń wszystkie dane CraftCity …",
       "confirm": "Naprawdę usunąć wszystko z konta {name}? Odblokowane peleryny i znajomi znikną – tego nie można cofnąć.",
       "deleting": "Usuwanie …",
       "confirmButton": "Tak, usuń trwale",
-      "done": "Wszystkie dane TRS tego konta zostały usunięte. Usługi TRS są teraz wyłączone."
+      "done": "Wszystkie dane CraftCity tego konta zostały usunięte. Usługi CraftCity są teraz wyłączone."
     },
     "chat": {
       "heading": "Czat",
@@ -3635,30 +3635,30 @@
     }
   },
   "trsSync": {
-    "syncing": "Synchronizacja z kontem TRS …",
-    "offline": "Konto TRS jest teraz niedostępne – synchronizacja nastąpi później",
-    "synced": "Zsynchronizowano z kontem TRS · {time}",
-    "pending": "Za chwilę nastąpi synchronizacja z kontem TRS"
+    "syncing": "Synchronizacja z kontem CraftCity …",
+    "offline": "Konto CraftCity jest teraz niedostępne – synchronizacja nastąpi później",
+    "synced": "Zsynchronizowano z kontem CraftCity · {time}",
+    "pending": "Za chwilę nastąpi synchronizacja z kontem CraftCity"
   },
   "capes": {
-    "title": "Peleryny TRS",
+    "title": "Peleryny CraftCity",
     "wearing": "Noszona: {name}",
     "redeem": "Wykorzystaj kod",
     "upload": "Prześlij własną pelerynę",
-    "intro": "Peleryny TRS są niezależne od peleryn Mojang: widzą je wszyscy grający z TRS Client. Pelerynę Mojang zmieniasz powyżej – obie pozostają oddzielne.",
-    "offline": "Serwer TRS jest w tej chwili nieosiągalny.",
+    "intro": "Peleryny CraftCity są niezależne od peleryn Mojang: widzą je wszyscy grający z CraftCity Client. Pelerynę Mojang zmieniasz powyżej – obie pozostają oddzielne.",
+    "offline": "Serwer CraftCity jest w tej chwili nieosiągalny.",
     "tryOn": "Przymierz {name}",
     "tryOnLocked": "{name} – jeszcze zablokowana (możesz ją mimo to przymierzyć)",
     "locked": "zablokowana",
     "animated": "animowana",
     "worn": "noszona",
-    "empty": "Obecnie nie ma żadnych peleryn TRS.",
+    "empty": "Obecnie nie ma żadnych peleryn CraftCity.",
     "selected": {
       "pending": "Czeka na zatwierdzenie przez zespół – do tego czasu widzisz ją tylko ty.",
       "rejected": "Odrzucona.",
       "rejectedReason": "Odrzucona: {reason}.",
       "lockedCode": "Zablokowana – można ją odblokować kodem.",
-      "lockedTeam": "Zablokowana – tylko dla zespołu TRS lub przez kod.",
+      "lockedTeam": "Zablokowana – tylko dla zespołu CraftCity lub przez kod.",
       "event": "Za darmo, dopóki Halloween jest dla ciebie włączone. Potem peleryna zostaje twoja.",
       "active": "Nosisz tę pelerynę.",
       "free": "Dostępna za darmo – załóż ją, aby inni ją widzieli.",
@@ -3688,7 +3688,7 @@
     },
     "toasts": {
       "worn": "Założono „{name}”",
-      "removed": "Zdjęto pelerynę TRS",
+      "removed": "Zdjęto pelerynę CraftCity",
       "alreadyOwned": "Już masz „{name}”.",
       "unlocked": "Odblokowano „{name}”!",
       "uploaded": "Przesłano – twoja peleryna czeka na zatwierdzenie.",
@@ -3705,7 +3705,7 @@
         "gif": "Animowany GIF lub APNG – jego klatki zostaną przejęte",
         "frames": "Kilka obrazów naraz – stają się klatkami w kolejności nazw",
         "sheet": "Gotowa tekstura peleryny lub arkusz sprite’ów (klatki jedna pod drugą)",
-        "studio": "Eksporty z TRS Studio – wybierz PNG razem z plikiem .json",
+        "studio": "Eksporty z CraftCity Studio – wybierz PNG razem z plikiem .json",
         "choose": "Wybierz pliki",
         "loading": "Wczytywanie …"
       },
@@ -3896,11 +3896,11 @@
     },
     "hatDialog": {
       "title": "Odblokowano „{name}”!",
-      "text": "Założyć teraz? Zobaczysz go na głowie w TRS Client (trzecia osoba), podobnie jak inni gracze TRS.",
+      "text": "Założyć teraz? Zobaczysz go na głowie w CraftCity Client (trzecia osoba), podobnie jak inni gracze CraftCity.",
       "wear": "Załóż",
       "later": "Później",
-      "textPet": "Zabrać go teraz? Chodzi obok ciebie w TRS Client, inni gracze TRS też go widzą.",
-      "textOther": "Założyć teraz? Widzisz to w TRS Client (trzecia osoba), inni gracze TRS też."
+      "textPet": "Zabrać go teraz? Chodzi obok ciebie w CraftCity Client, inni gracze CraftCity też go widzą.",
+      "textOther": "Założyć teraz? Widzisz to w CraftCity Client (trzecia osoba), inni gracze CraftCity też."
     },
     "filter": {
       "search": "Szukaj peleryn po nazwie",
@@ -3940,15 +3940,15 @@
         "upload": "Przesłana przez gracza",
         "event": "Peleryna eventowa",
         "code": "Peleryna z kodem (akcje, partnerzy)",
-        "team": "Peleryna zespołu TRS",
-        "free": "Peleryna TRS dla wszystkich",
-        "other": "Peleryna TRS"
+        "team": "Peleryna zespołu CraftCity",
+        "free": "Peleryna CraftCity dla wszystkich",
+        "other": "Peleryna CraftCity"
       }
     }
   },
   "headCosmetics": {
     "title": "Kosmetyki na głowę",
-    "intro": "Przedmioty 3D na twoją głowę – widzą je wszyscy z TRS Client. Kliknij przedmiot, aby przymierzyć go w podglądzie powyżej.",
+    "intro": "Przedmioty 3D na twoją głowę – widzą je wszyscy z CraftCity Client. Kliknij przedmiot, aby przymierzyć go w podglądzie powyżej.",
     "wearing": "Założone: {name}",
     "worn": "Założone",
     "locked": "Zablokowane",
@@ -3957,21 +3957,21 @@
     "tryOn": "Przymierz {name}",
     "tryOnLocked": "Przymierz {name} (zablokowane)",
     "empty": "Nie ma jeszcze kosmetyków na głowę.",
-    "offline": "Serwer TRS jest w tej chwili nieosiągalny.",
+    "offline": "Serwer CraftCity jest w tej chwili nieosiągalny.",
     "previewFailed": "Nie udało się wczytać podglądu 3D tego przedmiotu.",
     "how": {
       "title": "Jak to zdobyć",
       "code": "Zrealizuj kod – można je dostać np. na eventach i w konkursach.",
       "achievement": "Odblokuj osiągnięcie „{name}”.",
       "achievementAny": "Odblokuj odpowiednie osiągnięcie.",
-      "team": "Tylko dla zespołu TRS.",
+      "team": "Tylko dla zespołu CraftCity.",
       "event": "Za darmo, dopóki wydarzenie jest dla ciebie włączone. Potem zostaje twoje.",
       "eventEnded": "Wydarzenie się skończyło – teraz tego przedmiotu nie da się wziąć za darmo.",
       "other": "Obecnie niedostępne."
     },
     "selected": {
       "owned": "Odblokowane – załóż je, aby inni widzieli je w grze.",
-      "worn": "Masz je na głowie – widzą je wszyscy z TRS Client.",
+      "worn": "Masz je na głowie – widzą je wszyscy z CraftCity Client.",
       "noPreview": "Podgląd 3D jest dostępny tylko w grze."
     },
     "actions": {
@@ -3991,7 +3991,7 @@
       "intro": "Lata wokół głowy oprócz kapelusza. Podgląd pokazuje kapelusz, towarzysza i pelerynę razem.",
       "empty": "Nie ma jeszcze towarzyszy.",
       "wearing": "Towarzysz: {name}",
-      "selectedWorn": "Lata z tobą – widzą go wszyscy z TRS Client.",
+      "selectedWorn": "Lata z tobą – widzą go wszyscy z CraftCity Client.",
       "toasts": {
         "on": "„{name}” lata z tobą",
         "off": "Zdjęto towarzysza"
@@ -3999,11 +3999,11 @@
     },
     "pet": {
       "title": "Towarzysze na ziemi",
-      "intro": "Chodzi obok ciebie – widzą go wszyscy z TRS Client. Podgląd pokazuje go obok twojej postaci.",
+      "intro": "Chodzi obok ciebie – widzą go wszyscy z CraftCity Client. Podgląd pokazuje go obok twojej postaci.",
       "creatorHint": "Zwierzak twórcy: fani dostają go dzięki kodom twórcy, a sam twórca ma ich więcej zależnie od fanów (dwa od 10, trzy od 100, cztery od 1000).",
       "empty": "Brak towarzyszy na ziemi.",
       "wearing": "Obok ciebie: {name}",
-      "selectedWorn": "Chodzi obok ciebie – widzą go wszyscy z TRS Client.",
+      "selectedWorn": "Chodzi obok ciebie – widzą go wszyscy z CraftCity Client.",
       "toasts": {
         "on": "„{name}” chodzi teraz obok ciebie",
         "off": "Towarzysz na ziemi odesłany"
@@ -4068,7 +4068,7 @@
       "share": "Udostępnij",
       "sharing": "Udostępnianie…",
       "allHaveIt": "Wszyscy twoi znajomi mają już tę pelerynę lub ofertę na nią.",
-      "noFriends": "Nie masz jeszcze znajomych w TRS.",
+      "noFriends": "Nie masz jeszcze znajomych w CraftCity.",
       "full": "Ta peleryna jest już udostępniona maksymalnej liczbie {limit} graczy.",
       "holders": "Udostępniono",
       "cascade": "Jeśli odbierzesz pelerynę, stracą ją też wszyscy, którym ten gracz ją przekazał."
@@ -4110,8 +4110,8 @@
   },
   "friends": {
     "list": {
-      "usesTrs": "Używa TRS",
-      "capeOf": "Peleryna TRS gracza {name}",
+      "usesTrs": "Używa CraftCity",
+      "capeOf": "Peleryna CraftCity gracza {name}",
       "moreActions": "Więcej akcji dla {name}",
       "block": "Zablokuj",
       "reportCape": "Zgłoś pelerynę"
@@ -4128,7 +4128,7 @@
       "withdraw": "Wycofaj"
     },
     "blocked": {
-      "hint": "Zablokowani gracze nie mogą cię znaleźć, wysyłać ci zaproszeń ani widzieć twojej odznaki TRS czy peleryny. Nie są o tym powiadamiani.",
+      "hint": "Zablokowani gracze nie mogą cię znaleźć, wysyłać ci zaproszeń ani widzieć twojej odznaki CraftCity czy peleryny. Nie są o tym powiadamiani.",
       "since": "od {date}",
       "unblock": "Odblokuj",
       "empty": "Nikt nie jest zablokowany"
@@ -4136,7 +4136,7 @@
     "addDialog": {
       "nameLabel": "Nazwa w Minecrafcie",
       "placeholder": "np. Theredstonee",
-      "hint": "Twój znajomy musi co najmniej raz użyć TRS Launchera z usługami TRS.",
+      "hint": "Twój znajomy musi co najmniej raz użyć CraftCity Clienta z usługami CraftCity.",
       "sending": "Wysyłanie …",
       "send": "Wyślij zaproszenie"
     },
@@ -4146,7 +4146,7 @@
     },
     "report": {
       "title": "Zgłoś pelerynę",
-      "text": "Przesłana peleryna gracza {name} zostanie zgłoszona zespołowi TRS.",
+      "text": "Przesłana peleryna gracza {name} zostanie zgłoszona zespołowi CraftCity.",
       "reason": "Powód",
       "reasons": {
         "inappropriate": "Nieodpowiednia",
@@ -4518,7 +4518,7 @@
     "picker": {
       "title": "Presety",
       "manage": "Zarządzaj presetami",
-      "vanillaBoost": "Vanilla dostaje to już przez optymalizację TRS",
+      "vanillaBoost": "Vanilla dostaje to już przez optymalizację CraftCity",
       "needsLoader": "Mody wymagają loadera modów – w instancji vanilla instalowane są tylko paczki zasobów i shadery.",
       "useFabric": "Użyj Fabric",
       "nvidiumShaders": "Nie działa razem z shaderami"
@@ -4559,7 +4559,7 @@
       "needsLoader": "{title} wymaga loadera modów",
       "failed": "Nie udało się pobrać {title}",
       "swapped": "Zamieniono na wersję działającą z {other}",
-      "bundled": "Wbudowane w TRS Client – nie jest instalowane osobno"
+      "bundled": "Wbudowane w CraftCity Client – nie jest instalowane osobno"
     },
     "status": {
       "installed": "Zainstalowano",
@@ -4567,7 +4567,7 @@
       "duplicate": "Uwzględniony",
       "skipped": "Pominięty",
       "swapped": "Zamieniono",
-      "bundled": "W TRS Client"
+      "bundled": "W CraftCity Client"
     },
     "task": {
       "title": "Presety dla {name}",
@@ -4603,7 +4603,7 @@
         "zoom": "{a} i {b} przybliżają tym samym klawiszem.",
         "nvidium": "{a} i {b} nie działają razem – Nvidium nie działa z shaderami.",
         "declared": "{a} nie działa razem z {b} (według samego moda).",
-        "trsClient": "{a} nie działa razem z TRS Client."
+        "trsClient": "{a} nie działa razem z CraftCity Client."
       },
       "loadMore": "Wczytaj więcej",
       "saved": "Zapisano „{name}”",
@@ -4617,7 +4617,7 @@
       "deleted": "Usunięto „{name}”",
       "imported": "Zaimportowano „{name}”",
       "emptyPreset": "Brak projektów",
-      "builtinHint": "Launcher aktualizuje presety TRS. W każdej chwili możesz je włączyć lub wyłączyć dla nowych instancji.",
+      "builtinHint": "Launcher aktualizuje presety CraftCity. W każdej chwili możesz je włączyć lub wyłączyć dla nowych instancji.",
       "confirmDelete": "Na pewno usunąć?",
       "moveUp": "W górę",
       "moveDown": "W dół",
@@ -4719,12 +4719,12 @@
       "source": {
         "instance": "Moja instancja",
         "modpack": "Modpack",
-        "code": "Kod TRS"
+        "code": "Kod CraftCity"
       },
       "instanceHint": "Wybierz instancję – zostaną wypisane jej mody, paczki zasobów i shadery.",
       "searchPack": "Szukaj modpacków",
       "packHint": "Odczytywana jest tylko lista modów najnowszej wersji – nic nie jest instalowane.",
-      "codeHint": "Wpisz kod paczki udostępnionej przez TRS Launcher.",
+      "codeHint": "Wpisz kod paczki udostępnionej przez CraftCity Client.",
       "codeLabel": "Kod paczki",
       "read": "Odczytaj",
       "reading": "Odczytywanie zawartości …",
@@ -4950,7 +4950,7 @@
       "warn": "Ostrzeżenia",
       "info": "Info",
       "debug": "Debug",
-      "trs": "TRS",
+      "trs": "CraftCity",
       "chat": "Czat"
     },
     "expandAll": "Rozwiń wszystkie stosy wywołań",
@@ -4974,7 +4974,7 @@
     "loading": "Wczytywanie …",
     "shortcut": "Ctrl+F, aby szukać",
     "sourceFilter": "Tylko wiersze z",
-    "trsHint": "Tylko wiersze TRS Client",
+    "trsHint": "Tylko wiersze CraftCity Client",
     "chatHint": "Tylko wiadomości czatu",
     "allHint": "Pokaż znowu wszystko",
     "nothingSelected": "Nie wybrano poziomu – kliknij jeden z przycisków powyżej."
@@ -5355,7 +5355,7 @@
       "address": "Adres serwera",
       "name": "Etykieta (opcjonalnie)",
       "namePlaceholder": "np. Survival",
-      "hint": "Serwer TRS sam sprawdza ikonę i liczbę graczy serwera – adresy IP twoich znajomych pozostają przed nim ukryte.",
+      "hint": "Serwer CraftCity sam sprawdza ikonę i liczbę graczy serwera – adresy IP twoich znajomych pozostają przed nim ukryte.",
       "invalidAddress": "Podaj prawidłowy adres serwera (nazwa hosta lub IPv4, opcjonalnie z :port).",
       "failed": "Nie udało się wysłać zaproszenia.",
       "send": "Wyślij zaproszenie",
@@ -5397,7 +5397,7 @@
       "alreadyStarting": "{instance} już się uruchamia.",
       "starting": "Uruchamianie {instance} i dołączanie do „{world}” …",
       "handedOver": "Gra dołącza do „{world}”.",
-      "clientTooOld": "TRS Client tej instancji jest za stary na udostępnione światy. Uruchom ją raz normalnie, aby się zaktualizował, i dołącz ponownie.",
+      "clientTooOld": "CraftCity Client tej instancji jest za stary na udostępnione światy. Uruchom ją raz normalnie, aby się zaktualizował, i dołącz ponownie.",
       "notPickedUp": "Gra nie przejęła świata na czas. Dołącz ponownie.",
       "inviteTitle": "{name} zaprasza cię do swojego świata",
       "accepted": "{host} cię wpuścił – gra się uruchamia …",
@@ -5407,9 +5407,9 @@
       "banned": "Zbanowano cię w {world}.",
       "chooseTitle": "Dołączyć z którą instancją?",
       "chooseText": "„{world}” działa na Minecraft {version}. Instancja uruchomi się i od razu dołączy do świata.",
-      "noMatch": "Żadna z twoich instancji nie działa na {version} z TRS Client. Utwórz nową – to chwila.",
+      "noMatch": "Żadna z twoich instancji nie działa na {version} z CraftCity Client. Utwórz nową – to chwila.",
       "createInstance": "Nowa instancja",
-      "withClient": "z TRS Client",
+      "withClient": "z CraftCity Client",
       "createAndJoin": "Utwórz i dołącz",
       "friendsWorlds": "Światy znajomych",
       "refresh": "Odśwież",
@@ -5427,7 +5427,7 @@
         "spectator": "Obserwator"
       },
       "emptyTitle": "Brak otwartych światów",
-      "emptyText": "Gdy znajomy otworzy swój świat jednoosobowy w TRS Client, pojawi się tutaj na żywo.",
+      "emptyText": "Gdy znajomy otworzy swój świat jednoosobowy w CraftCity Client, pojawi się tutaj na żywo.",
       "joinWithCode": "Dołącz kodem",
       "codeHint": "Masz kod w stylu K7Q-M2X? Gospodarz decyduje, czy wejdziesz.",
       "players": "Gracze",
@@ -5438,14 +5438,14 @@
       },
       "manageInGame": "Zapraszanie, wpuszczanie i wyrzucanie graczy odbywa się w grze: menu pauzy → Udostępnij świat.",
       "howTitle": "Wspólna gra",
-      "howHost": "Aby hostować, otwórz swój świat w TRS Client: menu pauzy → Udostępnij świat. Zaproszeni znajomi wchodzą od razu, pozostali proszą o dołączenie twoim kodem.",
-      "privacyNote": "Przy połączeniu bezpośrednim ty i inni gracze widzicie swoje adresy IP. Jeśli to nie działa, dane gry idą przez przekaźnik TRS.",
+      "howHost": "Aby hostować, otwórz swój świat w CraftCity Client: menu pauzy → Udostępnij świat. Zaproszeni znajomi wchodzą od razu, pozostali proszą o dołączenie twoim kodem.",
+      "privacyNote": "Przy połączeniu bezpośrednim ty i inni gracze widzicie swoje adresy IP. Jeśli to nie działa, dane gry idą przez przekaźnik CraftCity.",
       "mods": {
         "title": "Dołącz do „{world}”",
         "intro": "{host} udostępnia {count} modów ({required} wymaganych) dla {version}. Wybierz, jak chcesz dołączyć.",
         "loading": "Wczytywanie listy modów…",
         "modeNew": "Utwórz nową instancję",
-        "modeNewHint": "{version} z TRS Client i modami tego świata.",
+        "modeNewHint": "{version} z CraftCity Client i modami tego świata.",
         "modeCopy": "Uzupełnij istniejącą instancję (jako kopię – oryginał zostaje)",
         "modeCopyHint": "Kopiuje instancję i dodaje tylko brakujące mody.",
         "modeNone": "Dołącz bez modów",
@@ -5533,7 +5533,7 @@
         "share": "Zgłoś udostępniony obraz",
         "pack": "Zgłoś modpack"
       },
-      "intro": "Zgłaszasz: {name}. Zespół TRS sprawdza każde zgłoszenie.",
+      "intro": "Zgłaszasz: {name}. Zespół CraftCity sprawdza każde zgłoszenie.",
       "reason": "Powód",
       "reasons": {
         "insult_hate": "Obraza / nienawiść",
@@ -5621,7 +5621,7 @@
       "social_ban": "Brak zaproszeń do znajomych, nowych grup, zaproszeń, kart świata i ofert peleryn. Obecni znajomi i czaty zostają.",
       "upload_ban": "Nie możesz przesyłać peleryn ani kosmetyków. Istniejące pliki zostają.",
       "hosting_ban": "Nie możesz otwierać ani dołączać do światów ze znajomymi.",
-      "account_ban": "Wszystkie funkcje online TRS są zablokowane: czat, znajomi, peleryny, odznaka i światy."
+      "account_ban": "Wszystkie funkcje online CraftCity są zablokowane: czat, znajomi, peleryny, odznaka i światy."
     },
     "reasons": {
       "spam": "Spam",
@@ -5653,7 +5653,7 @@
       "social_ban": "Funkcje społecznościowe są dla ciebie zablokowane",
       "upload_ban": "Przesyłanie jest dla ciebie zablokowane",
       "hosting_ban": "Hosting światów jest dla ciebie zablokowany",
-      "account_ban": "Twoje konto jest zablokowane w usługach TRS",
+      "account_ban": "Twoje konto jest zablokowane w usługach CraftCity",
       "reason": "Powód: {reason}"
     },
     "banner": {
@@ -5664,12 +5664,12 @@
     },
     "dialog": {
       "title": "Moje kary",
-      "subtitle": "Konto TRS {name}",
+      "subtitle": "Konto CraftCity {name}",
       "active": "Aktywne",
       "past": "Minione",
       "noneActive": "Nie masz aktywnych kar.",
       "nonePast": "Brak minionych kar.",
-      "noneHint": "Wszystko w porządku – dzięki, że dbasz o przyjazną społeczność TRS.",
+      "noneHint": "Wszystko w porządku – dzięki, że dbasz o przyjazną społeczność CraftCity.",
       "reason": "Powód",
       "since": "Od",
       "footer": "Zakończone kary są usuwane dwa lata po ich końcu. Od każdej aktywnej kary możesz odwołać się raz – zespół odpowie tutaj."
@@ -5709,8 +5709,8 @@
   },
   "team": {
     "title": "Moderacja",
-    "subtitle": "Obszar zespołu usług TRS",
-    "notStaff": "Ten obszar jest tylko dla zespołu TRS.",
+    "subtitle": "Obszar zespołu usług CraftCity",
+    "notStaff": "Ten obszar jest tylko dla zespołu CraftCity.",
     "roles": {
       "admin": "Admin",
       "moderator": "Moderator",
@@ -5840,7 +5840,7 @@
       "until": "do {date}",
       "confirmLead": "Sprawdź wszystko, zanim ukarzesz {name}:",
       "playerSees": "Gracz otrzyma komunikat „{kind}” z końcem i powodem publicznym – nigdy notatki wewnętrznej ani twojej nazwy – i może się raz odwołać.",
-      "banWarning": "Blokada konta natychmiast kończy wszystkie sesje i blokuje wszystkie funkcje online TRS.",
+      "banWarning": "Blokada konta natychmiast kończy wszystkie sesje i blokuje wszystkie funkcje online CraftCity.",
       "review": "Sprawdź",
       "submit": "Nałóż karę",
       "created": "Kara nałożona.",
@@ -5994,7 +5994,7 @@
       "title": "Kartoteka gracza",
       "back": "Wszyscy gracze",
       "unknown": "Nieznany gracz",
-      "unknownHint": "Ten gracz nigdy nie korzystał z usług TRS. Mimo to możesz nałożyć karę zawczasu.",
+      "unknownHint": "Ten gracz nigdy nie korzystał z usług CraftCity. Mimo to możesz nałożyć karę zawczasu.",
       "newSanction": "Nowa kara",
       "banned": "Zablokowany",
       "firstLogin": "Pierwsze logowanie",
@@ -6147,8 +6147,8 @@
       "blog_publish": "Publikowanie, planowanie i wycofywanie wpisów na blogu",
       "events_manage": "Zarządzanie wydarzeniami",
       "featured_manage": "Zarządzanie polecanymi modpackami",
-      "serverrules_bypass": "Używać funkcji TRS Client zablokowanych przez serwer mimo to (po potwierdzeniu w grze)",
-      "previews_access": "Wersje testowe: Pobieranie wersji testowych launchera i TRS Client jak twórcy Partner"
+      "serverrules_bypass": "Używać funkcji CraftCity Client zablokowanych przez serwer mimo to (po potwierdzeniu w grze)",
+      "previews_access": "Wersje testowe: Pobieranie wersji testowych launchera i CraftCity Client jak twórcy Partner"
     },
     "creators": {
       "pets": {
@@ -6200,8 +6200,8 @@
       "generated": "Stan: {time}",
       "definitions": "Jak liczymy",
       "defFans": "Nowi fani: wsparcia rozpoczęte danego dnia (UTC). Fani łącznie: obecni wspierający.",
-      "defNewPlayers": "Nowi gracze: fani, których konto TRS powstało najwyżej {hours} godz. przed pierwszym użyciem kodu tego twórcy.",
-      "defActivity": "Online: TRS Launcher otwarty lub gra uruchomiona; Grali: w grze. Liczeni są obecni fani aktywni w ostatnich 7 lub 30 dniach.",
+      "defNewPlayers": "Nowi gracze: fani, których konto CraftCity powstało najwyżej {hours} godz. przed pierwszym użyciem kodu tego twórcy.",
+      "defActivity": "Online: CraftCity Client otwarty lub gra uruchomiona; Grali: w grze. Liczeni są obecni fani aktywni w ostatnich 7 lub 30 dniach.",
       "activitySince": "Aktywność dzienna jest zapisywana od {date} – wcześniejsze dni pozostają puste.",
       "activityNever": "Aktywność dzienna nie jest jeszcze zapisywana.",
       "noPet": "Brak własnego zwierzaka.",
@@ -6247,37 +6247,37 @@
     }
   },
   "trsChoice": {
-    "title": "TRS Client",
-    "with": "Z TRS Client",
+    "title": "CraftCity Client",
+    "with": "Z CraftCity Client",
     "withHint": "HUD, zoom, minimapa, peleryny i znajomi w grze.",
-    "without": "Bez TRS Client",
+    "without": "Bez CraftCity Client",
     "withoutHint": "Paczka zostaje dokładnie taka, jak zbudował ją autor.",
     "recommended": "Zalecane",
     "later": "Możesz to zmienić w każdej chwili w ustawieniach instancji.",
     "checking": "Sprawdzanie paczki …",
     "previewFailed": "Nie udało się wcześniej sprawdzić paczki – nadal możesz wybrać.",
-    "unsupported": "Nie ma TRS Client dla {loader} {version} – instancja uruchomi się bez niego.",
-    "conflicts": "Zawiera {list} – pokrywa się z TRS Client (inny klient, własna minimapa lub HUD). Dlatego wstępnie wybrano „Bez”.",
-    "zoom": "{list} ma własny zoom – zoom TRS możesz wyłączyć w grze.",
+    "unsupported": "Nie ma CraftCity Client dla {loader} {version} – instancja uruchomi się bez niego.",
+    "conflicts": "Zawiera {list} – pokrywa się z CraftCity Client (inny klient, własna minimapa lub HUD). Dlatego wstępnie wybrano „Bez”.",
+    "zoom": "{list} ma własny zoom – zoom CraftCity możesz wyłączyć w grze.",
     "install": {
       "title": "Zainstaluj modpack",
       "details": "Minecraft {version} · {loader}"
     },
     "import": {
-      "title": "TRS Client dla instancji z modami",
+      "title": "CraftCity Client dla instancji z modami",
       "intro": "Dotyczy każdego importu poniżej – wyjątki możliwe dla każdej instancji.",
-      "exceptWithout": "Zaimportuj tę bez TRS Client",
-      "exceptWith": "Zaimportuj tę z TRS Client",
+      "exceptWithout": "Zaimportuj tę bez CraftCity Client",
+      "exceptWith": "Zaimportuj tę z CraftCity Client",
       "found": "Znaleziono: {list}",
-      "unsupported": "Brak TRS Client dla {loader} {version}",
+      "unsupported": "Brak CraftCity Client dla {loader} {version}",
       "pack": "Importuj „{name}”"
     },
     "settings": {
-      "label": "TRS Client przy modpackach",
+      "label": "CraftCity Client przy modpackach",
       "hint": "Przy instalacji lub imporcie modpacka albo instancji z modami. Nie dotyczy nowych instancji bez paczki.",
       "ask": "Zawsze pytaj",
-      "always": "Zawsze z TRS Client",
-      "never": "Zawsze bez TRS Client"
+      "always": "Zawsze z CraftCity Client",
+      "never": "Zawsze bez CraftCity Client"
     }
   },
   "shareLink": {
@@ -6285,7 +6285,7 @@
     "shareTitle": "Wysyła ten zrzut ekranu i kopiuje publiczny link (ważny 30 dni)",
     "sharing": "Udostępnianie …",
     "myShares": "Moje udostępnione obrazy",
-    "needConsent": "Udostępnianie linków wymaga usług TRS – są wyłączone.",
+    "needConsent": "Udostępnianie linków wymaga usług CraftCity – są wyłączone.",
     "turnOn": "Włącz",
     "needAccount": "Najpierw zaloguj się kontem Minecraft, aby udostępniać linki.",
     "open": "Otwórz",
@@ -6308,14 +6308,14 @@
     },
     "deleteDialog": {
       "title": "Usunąć link?",
-      "text": "Obraz zostanie usunięty z serwera TRS, a link przestanie działać. Twój zrzut ekranu na tym PC zostaje."
+      "text": "Obraz zostanie usunięty z serwera CraftCity, a link przestanie działać. Twój zrzut ekranu na tym PC zostaje."
     }
   },
   "websiteLogin": {
     "title": "Strona",
-    "description": "Na {host} logujesz się TRS Launcherem (potwierdzając tutaj kod) albo kontem Microsoft – do zgłoszeń do zespołu, a jako członek zespołu do pełnej strefy zespołu.",
+    "description": "Na {host} logujesz się CraftCity Clientem (potwierdzając tutaj kod) albo kontem Microsoft – do zgłoszeń do zespołu, a jako członek zespołu do pełnej strefy zespołu.",
     "button": "Zaloguj się na stronie",
-    "hint": "Wybierz na stronie „TRS Launcher” i potwierdź kod tutaj.",
+    "hint": "Wybierz na stronie „CraftCity Client” i potwierdź kod tutaj.",
     "open": "Otwórz stronę"
   },
   "applications": {
@@ -6350,7 +6350,7 @@
     },
     "dialog": {
       "title": "Moje zgłoszenia",
-      "subtitle": "Zgłoszenia do zespołu TRS ze statusem i odpowiedzią",
+      "subtitle": "Zgłoszenia do zespołu CraftCity ze statusem i odpowiedzią",
       "none": "Nie wysłałeś jeszcze zgłoszenia.",
       "noneHint": "Otwarte stanowiska i formularz są na stronie.",
       "sent": "wysłane {date}",
@@ -6369,7 +6369,7 @@
     }
   },
   "packs": {
-    "needsTrs": "Udostępnianie modpacków wymaga usług TRS – włącz je w Ustawienia → Prywatność.",
+    "needsTrs": "Udostępnianie modpacków wymaga usług CraftCity – włącz je w Ustawienia → Prywatność.",
     "expiry": {
       "never": "Nie wygasa",
       "until": "Ważny do {date}"
@@ -6399,7 +6399,7 @@
     },
     "send": {
       "title": "Wyślij znajomym",
-      "noFriends": "Nie masz jeszcze znajomych TRS.",
+      "noFriends": "Nie masz jeszcze znajomych CraftCity.",
       "search": "Szukaj znajomych",
       "sent": "Wysłano",
       "sending": "Wysyłanie …",
@@ -6414,11 +6414,11 @@
       "openPage": "Otwórz stronę",
       "open": "Modpack z kodu",
       "title": "Zainstaluj modpack z kodu",
-      "intro": "Wpisz kod (TRS-XXXX-XXXX) albo wklej link, który ktoś ci wysłał.",
+      "intro": "Wpisz kod (CraftCity-XXXX-XXXX) albo wklej link, który ktoś ci wysłał.",
       "check": "Sprawdź",
       "checking": "Sprawdzanie …",
       "loadingHint": "Pack jest pobierany i sprawdzany – to może chwilę potrwać.",
-      "invalid": "To nie jest kod modpacka. Wygląda tak: TRS-XXXX-XXXX.",
+      "invalid": "To nie jest kod modpacka. Wygląda tak: CraftCity-XXXX-XXXX.",
       "by": "od {name}",
       "mods": "{n} mod z Modrinth | {n} mody z Modrinth | {n} modów z Modrinth",
       "files": "{n} ustawienie lub inny plik | {n} ustawienia i inne pliki | {n} ustawień i innych plików",
@@ -6438,7 +6438,7 @@
       "modeUpdateHint": "Kod się nie zmienia – każdy, kto go zainstalował, dostanie aktualizację.",
       "modeNew": "Udostępnij jako nowy pack (nowy kod)",
       "included": "W zestawie (lista modów i ustawienia)",
-      "hint": "Mody dostępne na Modrinth trafiają tylko jako lista; resztę kopiujemy ({size}). Światy, logi i twoje pliki TRS Client nigdy nie trafiają do packa. Maksymalnie 1 GB.",
+      "hint": "Mody dostępne na Modrinth trafiają tylko jako lista; resztę kopiujemy ({size}). Światy, logi i twoje pliki CraftCity Client nigdy nie trafiają do packa. Maksymalnie 1 GB.",
       "ownJarsIntro": "Tego pliku nie ma na Modrinth i zostałby skopiowany do packa: | Tych plików nie ma na Modrinth i zostałyby skopiowane do packa: | Tych plików nie ma na Modrinth i zostałyby skopiowane do packa:",
       "ownJarsHint": "Udostępniaj tylko mody, które możesz przekazywać dalej. Osoby instalujące pack zobaczą ostrzeżenie.",
       "ownJarsConfirm": "Udostępnij z tymi plikami",
@@ -6490,20 +6490,20 @@
       "fixed": "Naprawione w wersji {version}",
       "teamComment": "{name} z zespołu odpowiedział(a)",
       "teamCommentText": "{name} (zespół): {text}",
-      "team": "Zespół TRS",
+      "team": "Zespół CraftCity",
       "merged": "Połączone z #{number} {title}",
       "view": "Zobacz"
     }
   },
   "webLogin": {
     "title": "Zaloguj się na stronie",
-    "needsServices": "Logowanie na stronie korzysta z usług TRS. Najpierw je włącz – bez twojej zgody launcher nic nie wysyła na serwer TRS.",
-    "enableServices": "Włącz usługi TRS",
-    "codeIntro": "Na {host} wybierz „TRS Launcher” – strona pokaże kod. Wpisz go tutaj:",
+    "needsServices": "Logowanie na stronie korzysta z usług CraftCity. Najpierw je włącz – bez twojej zgody launcher nic nie wysyła na serwer CraftCity.",
+    "enableServices": "Włącz usługi CraftCity",
+    "codeIntro": "Na {host} wybierz „CraftCity Client” – strona pokaże kod. Wpisz go tutaj:",
     "codeLabel": "Kod ze strony",
     "invalidCode": "Wpisz 6-znakowy kod ze strony (np. K7Q-2MX).",
     "openWebsite": "Otwórz {host} w przeglądarce",
-    "question": "Ktoś chce zalogować się na {site} twoim kontem TRS.",
+    "question": "Ktoś chce zalogować się na {site} twoim kontem CraftCity.",
     "codeHeading": "Kod",
     "compare": "Czy twoja przeglądarka pokazuje dokładnie ten kod?",
     "site": "Strona",
@@ -6513,8 +6513,8 @@
     "expires": "wygasa za {time}",
     "account": "Zaloguj jako",
     "activeAccount": "aktywne",
-    "otherAccounts": "Na liście są tylko konta zalogowane do usług TRS.",
-    "warning": "Potwierdź tylko wtedy, gdy sam przed chwilą wybrałeś „Zaloguj przez TRS Launcher” na {site} i widnieje tam ten sam kod. Nigdy nie potwierdzaj kodu, który ktoś ci przysłał.",
+    "otherAccounts": "Na liście są tylko konta zalogowane do usług CraftCity.",
+    "warning": "Potwierdź tylko wtedy, gdy sam przed chwilą wybrałeś „Zaloguj przez CraftCity Client” na {site} i widnieje tam ten sam kod. Nigdy nie potwierdzaj kodu, który ktoś ci przysłał.",
     "done": "Potwierdzono – {name} jest teraz zalogowany na stronie.",
     "doneToast": "Zalogowano na {site}",
     "doneHint": "Możesz wrócić do przeglądarki.",
@@ -6576,7 +6576,7 @@
       "emote": "Nagroda: emotka „{name}”",
       "wearNow": "Załóż teraz",
       "whereEmote": "Gdzie to znajdę?",
-      "emoteHint": "„{name}” jest w kole emotek TRS Client (domyślnie klawisz G)."
+      "emoteHint": "„{name}” jest w kole emotek CraftCity Client (domyślnie klawisz G)."
     },
     "toast": {
       "title": "Osiągnięcie odblokowane!",
@@ -6588,7 +6588,7 @@
       "title": "Osiągnięcia gracza {name}",
       "subtitle": "Co odblokował twój znajomy – sekretne osiągnięcia pozostają ukryte, dopóki sam ich nie zdobędziesz.",
       "back": "Wróć do znajomych",
-      "unavailable": "Osiągnięcia widzą tylko znajomi – albo serwer TRS jest teraz nieosiągalny.",
+      "unavailable": "Osiągnięcia widzą tylko znajomi – albo serwer CraftCity jest teraz nieosiągalny.",
       "unlockedCount": "{n} osiągnięcie | {n} osiągnięcia | {n} osiągnięć",
       "none": "{name} nie odblokował jeszcze żadnych osiągnięć.",
       "viewAll": "Pokaż wszystkie osiągnięcia",
@@ -6605,7 +6605,7 @@
   },
   "docs": {
     "open": "Pomoc i dokumentacja",
-    "paletteSubtitle": "Poradniki do launchera i TRS Client na stronie",
+    "paletteSubtitle": "Poradniki do launchera i CraftCity Client na stronie",
     "moreHelp": "Więcej pomocy",
     "logs": "Pomoc dotycząca logów",
     "java": "Poradnik Java",
@@ -6716,7 +6716,7 @@
     "start": {
       "title": "Znajdź winnego moda",
       "intro": "Launcher szuka w {name} moda odpowiedzialnego za twój problem:",
-      "stepHalf": "W każdej rundzie wyłączana jest mniej więcej połowa podejrzanych modów. Mody i biblioteki, których potrzebują, zostają razem; TRS Client i biblioteki loadera nigdy nie są ruszane.",
+      "stepHalf": "W każdej rundzie wyłączana jest mniej więcej połowa podejrzanych modów. Mody i biblioteki, których potrzebują, zostają razem; CraftCity Client i biblioteki loadera nigdy nie są ruszane.",
       "stepAsk": "Uruchamiasz grę i mówisz, czy problem nadal jest. Awaria jest wykrywana automatycznie.",
       "stepKeep": "Po kilku rundach zostaje jeden mod – możesz go wyłączyć albo szukać dalej.",
       "stepRestore": "Na koniec lub po anulowaniu wszystkie mody wracają dokładnie do poprzedniego stanu – nawet jeśli launcher w międzyczasie się zamknie.",
@@ -6774,8 +6774,8 @@
     "friends": {
       "title": "Znajomi online",
       "offline": "{count} znajomy offline | {count} znajomych offline | {count} znajomych offline",
-      "offTitle": "Usługi TRS są wyłączone",
-      "offText": "Włącz usługi TRS w zwykłym widoku, aby widzieć tu znajomych.",
+      "offTitle": "Usługi CraftCity są wyłączone",
+      "offText": "Włącz usługi CraftCity w zwykłym widoku, aby widzieć tu znajomych.",
       "noneOnline": "Żaden z twoich znajomych nie jest teraz online.",
       "joinNamed": "Dołącz do {name} na {server}"
     },
@@ -6817,7 +6817,7 @@
     "pickFirst": "Najpierw wybierz folder.",
     "currentFolder": "Obecny folder",
     "newFolder": "Nowy folder",
-    "newFolderPlaceholder": "np. D:\\Gry\\TRS-Launcher",
+    "newFolderPlaceholder": "np. D:\\Gry\\CraftCity Client",
     "browse": "Przeglądaj…",
     "emptyHint": "Wybierz pusty lub nowy folder. Jeśli są już w nim pliki, zostanie w nim utworzony podfolder.",
     "size": "Rozmiar",
@@ -6875,7 +6875,7 @@
     "analyzing": "Sprawdzanie, które mody pasują na serwer …",
     "unsupported": "Dla Minecrafta {version} nie ma oficjalnego serwera.",
     "offline": "Nie udało się połączyć z Modrinth i CurseForge – mody zostały przypisane tylko na podstawie ich plików. Sprawdź listę przed eksportem.",
-    "defaultMotd": "{name} – serwer TRS Launchera",
+    "defaultMotd": "{name} – serwer CraftCity Clienta",
     "mods": {
       "title": "Mody",
       "summary": "{on} na serwerze · {off} pominięte",
@@ -6885,7 +6885,7 @@
       "server": "Na serwerze ({count})",
       "leftOut": "Pominięte ({count})",
       "empty": "Brak",
-      "trsLocked": "TRS Client działa tylko w grze i nigdy nie trafia na serwer.",
+      "trsLocked": "CraftCity Client działa tylko w grze i nigdy nie trafia na serwer.",
       "unknownHint": "{count} modów nie podaje, gdzie działa (oznaczone „?”). Dla bezpieczeństwa są dołączone – usuń je, jeśli serwer się nie uruchamia."
     },
     "side": {
@@ -6942,15 +6942,15 @@
     "localCreated": "Serwer „{name}” został utworzony.",
     "openConsole": "Otwórz konsolę",
     "serverRules": {
-      "label": "TRS Server Rules (blokuj moduły TRS Client na serwerze)",
-      "info": "Dodaje na serwer plugin serwerowy TRS. Dzięki niemu decydujesz, z których funkcji TRS Client (np. minimapa, zoom, fullbright) gracze mogą korzystać na twoim serwerze – dla wszystkich lub dla każdego świata. Konfiguracja powstaje przy pierwszym uruchomieniu w config/trs-server-rules.yml.",
+      "label": "CraftCity Server Rules (blokuj moduły CraftCity Client na serwerze)",
+      "info": "Dodaje na serwer plugin serwerowy CraftCity. Dzięki niemu decydujesz, z których funkcji CraftCity Client (np. minimapa, zoom, fullbright) gracze mogą korzystać na twoim serwerze – dla wszystkich lub dla każdego świata. Konfiguracja powstaje przy pierwszym uruchomieniu w config/trs-server-rules.yml.",
       "link": "Dowiedz się więcej",
       "version": "Wersja {version}",
-      "teamNote": "Otwarcie udokumentowane: członkowie zespołu TRS mogą po potwierdzeniu znieść blokadę we własnym kliencie.",
+      "teamNote": "Otwarcie udokumentowane: członkowie zespołu CraftCity mogą po potwierdzeniu znieść blokadę we własnym kliencie.",
       "unavailable": {
         "vanilla": "Dostępne tylko dla serwerów z Fabric, Quilt, Forge lub NeoForge – serwer vanilla nie ładuje modów.",
-        "version": "TRS Server Rules nie jest (jeszcze) dostępne dla Minecraft {version} z {loader}.",
-        "offline": "Pobieranie TRS Server Rules było niedostępne – otwórz okno ponownie później."
+        "version": "CraftCity Server Rules nie jest (jeszcze) dostępne dla Minecraft {version} z {loader}.",
+        "offline": "Pobieranie CraftCity Server Rules było niedostępne – otwórz okno ponownie później."
       },
       "fabricApiIncluded": "Wymaga Fabric API na serwerze – jest wybrane.",
       "fabricApiMissing": "Wymaga Fabric API na serwerze – ta instancja go nie ma. Po eksporcie umieść Fabric API w folderze mods serwera.",
@@ -7009,11 +7009,11 @@
         "unreachable": "Niedostępny z zewnątrz – brak przekierowania portu?",
         "failed": "Nie udało się sprawdzić"
       },
-      "portHint": "Adres publiczny działa tylko z przekierowaniem portu: przekieruj w routerze port {port} (TCP) na ten komputer. Bez przekierowania: TRS Relay lub e4mc.",
-      "relayTitle": "Przez TRS Relay (bez przekierowania portu)",
-      "relayText": "Dołączyć mogą tylko zaproszeni znajomi z TRS. Ich TRS Launcher uruchamia pasującą wersję z TRS Client i łączy się przez TRS Relay. Jeden serwer naraz.",
+      "portHint": "Adres publiczny działa tylko z przekierowaniem portu: przekieruj w routerze port {port} (TCP) na ten komputer. Bez przekierowania: CraftCity Relay lub e4mc.",
+      "relayTitle": "Przez CraftCity Relay (bez przekierowania portu)",
+      "relayText": "Dołączyć mogą tylko zaproszeni znajomi z CraftCity. Ich CraftCity Client uruchamia pasującą wersję z CraftCity Client i łączy się przez CraftCity Relay. Jeden serwer naraz.",
       "e4mcTitle": "Publiczny link (e4mc)",
-      "e4mcText": "Adres w stylu nazwa.e4mc.link, przez który każdy może dołączyć – także bez TRS. Działa przez zewnętrzną usługę e4mc.",
+      "e4mcText": "Adres w stylu nazwa.e4mc.link, przez który każdy może dołączyć – także bez CraftCity. Działa przez zewnętrzną usługę e4mc.",
       "e4mcActive": "Każdy z linkiem może dołączyć.",
       "state": {
         "connecting": "Łączenie …",
@@ -7028,9 +7028,9 @@
       "error": {
         "room_closed": "Pokój relaya został zamknięty.",
         "replaced": "Inne urządzenie lub gra hostuje teraz z twojego konta.",
-        "hosting_unavailable": "TRS Relay jest teraz niedostępny.",
-        "relay_unreachable": "Nie można połączyć się z TRS Relay.",
-        "relay_timeout": "TRS Relay nie odpowiada.",
+        "hosting_unavailable": "CraftCity Relay jest teraz niedostępny.",
+        "relay_unreachable": "Nie można połączyć się z CraftCity Relay.",
+        "relay_timeout": "CraftCity Relay nie odpowiada.",
         "broker": "e4mc jest teraz niedostępne.",
         "unreachable": "Serwer e4mc jest niedostępny.",
         "timeout": "Przekroczono czas.",
@@ -7043,13 +7043,13 @@
       "title": "Zaproś znajomych na „{name}”",
       "how": "Jak?",
       "method": {
-        "relay": "Przez TRS Relay (zalecane)",
+        "relay": "Przez CraftCity Relay (zalecane)",
         "e4mc": "Link e4mc {address}",
         "public": "Adres publiczny {address}"
       },
       "relayHint": "Znajomi dostaną zaproszenie z „Dołącz”: ich launcher uruchomi pasującą wersję (lub ją utworzy) i połączy się przez relay – bez przekierowania portu. Relay zostanie w tym celu włączony.",
       "cardHint": "Znajomi dostaną na czacie kartę serwera z tym adresem.",
-      "noFriends": "Nie masz jeszcze znajomych w TRS.",
+      "noFriends": "Nie masz jeszcze znajomych w CraftCity.",
       "search": "Szukaj znajomych",
       "sent": "Zaproszono",
       "sending": "Zapraszanie …",
@@ -7085,7 +7085,7 @@
       "redstone": "Redstone",
       "pvpHint": "Duże przyciski ataku i użycia, przełącznik sprintu, dotknięcie uderza.",
       "buildHint": "Dotknięcie stawia, przytrzymanie niszczy, lot w górę/w dół, wybór bloku.",
-      "redstoneHint": "Stawianie z kucaniem, skróty F3 i nakładka sygnału TRS (F6/F8)."
+      "redstoneHint": "Stawianie z kucaniem, skróty F3 i nakładka sygnału CraftCity (F6/F8)."
     },
     "keys": {
       "space": "Spacja",
@@ -7113,7 +7113,7 @@
     "special": {
       "keyboard": "Klawiatura",
       "menu": "Menu pauzy",
-      "trsMenu": "Menu TRS",
+      "trsMenu": "Menu CraftCity",
       "emoteWheel": "Koło emotek",
       "chat": "Czat",
       "hotbarSwipe": "Pasek szybkiego dostępu (dotknij/przesuń)",
@@ -7134,7 +7134,7 @@
     },
     "page": {
       "title": "Sterowanie dotykowe",
-      "subtitle": "Układy przycisków dla mobilnej aplikacji TRS – edytuj je tutaj lub w grze",
+      "subtitle": "Układy przycisków dla mobilnej aplikacji CraftCity – edytuj je tutaj lub w grze",
       "importCode": "Wklej kod",
       "importFile": "Importuj plik",
       "edit": "Edytuj",
@@ -7214,16 +7214,16 @@
   "remote": {
     "settings": {
       "title": "Pilot z telefonu",
-      "intro": "Uruchamiaj gry na tym komputerze, sprawdzaj, co działa, i instaluj modpacki kodem – z TRS Launchera na telefonie. Oba urządzenia muszą używać tego samego konta TRS. Nic się nie dzieje, dopóki nie włączysz tego tutaj.",
-      "needsTrs": "Pilot korzysta z usług TRS. Najpierw je włącz.",
+      "intro": "Uruchamiaj gry na tym komputerze, sprawdzaj, co działa, i instaluj modpacki kodem – z CraftCity Clienta na telefonie. Oba urządzenia muszą używać tego samego konta CraftCity. Nic się nie dzieje, dopóki nie włączysz tego tutaj.",
+      "needsTrs": "Pilot korzysta z usług CraftCity. Najpierw je włącz.",
       "enabled": "Zezwól na pilota",
       "enabledHint": "Domyślnie wyłączone. Gdy jest włączone, ten komputer przesyła swoje instancje i bieżące zadania do sparowanych telefonów.",
       "allowLaunch": "Uruchamianie i zamykanie gier",
       "allowLaunchHint": "Telefon może uruchamiać i zamykać instancje. Za każdym razem na tym komputerze pojawi się powiadomienie.",
       "allowInstall": "Instalowanie modpacków kodem",
-      "allowInstallHint": "Telefon może zainstalować udostępniony modpack (TRS-XXXX-XXXX). Paczki z własnymi plikami modów i tak wymagają potwierdzenia tutaj.",
+      "allowInstallHint": "Telefon może zainstalować udostępniony modpack (CraftCity-XXXX-XXXX). Paczki z własnymi plikami modów i tak wymagają potwierdzenia tutaj.",
       "pairTitle": "Sparuj telefon",
-      "pairSteps": "Na telefonie otwórz TRS Launcher → „PC” i zeskanuj ten kod QR albo wpisz kod.",
+      "pairSteps": "Na telefonie otwórz CraftCity Client → „PC” i zeskanuj ten kod QR albo wpisz kod.",
       "expiresIn": "Ważny jeszcze {time}",
       "expired": "Kod wygasł.",
       "newCode": "Nowy kod",
@@ -7240,7 +7240,7 @@
     },
     "pc": {
       "title": "PC",
-      "subtitle": "Steruj TRS Launcherem na komputerze",
+      "subtitle": "Steruj CraftCity Clientem na komputerze",
       "pairAnother": "Sparuj kolejny komputer",
       "pairTitle": "Sparuj komputer",
       "pairIntro": "Na komputerze otwórz Ustawienia → Pilot i wybierz „Sparuj telefon”. Następnie zeskanuj kod QR albo wpisz kod.",
@@ -7249,11 +7249,11 @@
       "codeLabel": "Kod z komputera",
       "pairing": "Parowanie…",
       "pair": "Sparuj",
-      "sameAccount": "Telefon i komputer muszą być zalogowane na to samo konto TRS.",
+      "sameAccount": "Telefon i komputer muszą być zalogowane na to samo konto CraftCity.",
       "invalidCode": "Wpisz 6-znakowy kod z komputera (np. K7Q-2MX).",
       "paired": "Sparowano z {name}",
       "cameraDenied": "Brak dostępu do aparatu – zezwól na niego w ustawieniach telefonu albo wpisz kod.",
-      "notAPairCode": "Ten kod QR nie jest kodem parowania TRS Launchera.",
+      "notAPairCode": "Ten kod QR nie jest kodem parowania CraftCity Clienta.",
       "scanFailed": "Skanowanie nie powiodło się – wpisz kod ręcznie.",
       "launchSent": "Uruchamianie {name} na {pc}…",
       "stopSent": "Zamykanie {name} na {pc}…",
@@ -7303,7 +7303,7 @@
     "none": "Wszystkie mody teraz do siebie pasują.",
     "or": " lub ",
     "anyVersion": "dowolna wersja",
-    "inTrsClient": "{name} (dołączony do TRS Client)",
+    "inTrsClient": "{name} (dołączony do CraftCity Client)",
     "inBundle": "{name} (w {bundle})",
     "text": {
       "game": "{name} {version} nie obsługuje Minecrafta {present} (wymaga {required}).",
@@ -7340,7 +7340,7 @@
   },
   "featured": {
     "title": "Polecane modpacki",
-    "hint": "Wybrane przez zespół TRS",
+    "hint": "Wybrane przez zespół CraftCity",
     "more": "Więcej modpacków",
     "slideOf": "{n} z {total}",
     "previous": "Poprzedni modpack",
@@ -7598,7 +7598,7 @@
     "partner": "★ Partner hostingowy",
     "title": "Hosting",
     "subtitle": "Twój darmowy serwer Minecraft w CraftingHosting – uruchamiaj, zarządzaj i dołączaj jednym kliknięciem.",
-    "offline": "Serwer TRS jest teraz nieosiągalny.",
+    "offline": "Serwer CraftCity jest teraz nieosiągalny.",
     "unavailableTitle": "Hosting jest teraz niedostępny",
     "mobileNote": "Tworzenie i uruchamianie działa tylko w launcherze na PC – to on podtrzymuje działanie serwera.",
     "latest": "Najnowsza",
@@ -7617,7 +7617,7 @@
     "access": {
       "label": "Kto może dołączyć?",
       "friends": "Tylko znajomi",
-      "friendsHint": "Biała lista z tobą i twoimi znajomymi z TRS – aktualizowana automatycznie.",
+      "friendsHint": "Biała lista z tobą i twoimi znajomymi z CraftCity – aktualizowana automatycznie.",
       "open": "Otwarty",
       "openHint": "Każdy, kto zna adres, może dołączyć."
     },
@@ -7798,7 +7798,7 @@
       "changed": "Adres zmieniony.",
       "view": "Wyświetlany adres",
       "views": {
-        "domain": "Adres TRS",
+        "domain": "Adres CraftCity",
         "ip": "IP i port",
         "node": "Adres CraftingHosting"
       }
@@ -7916,7 +7916,7 @@
       "readOnly": "Tylko do odczytu",
       "locks": {
         "system": "Część oprogramowania serwera – tylko do odczytu",
-        "trs": "Zarządzane przez TRS",
+        "trs": "Zarządzane przez CraftCity",
         "access": "Zależy od dostępu (tylko znajomi)",
         "other": "Zablokowane"
       }
@@ -7926,7 +7926,7 @@
       "text": "Każdy wpis z server.properties – stałe są oznaczone kłódką.",
       "search": "Szukaj ustawień …",
       "noMatch": "Żadne ustawienie nie pasuje do „{query}”.",
-      "locked": "Ustalone przez TRS – nie można zmienić.",
+      "locked": "Ustalone przez CraftCity – nie można zmienić.",
       "whitelist": "Zależy od „Kto może dołączyć?”.",
       "changes": "Niezapisane zmiany: {n}",
       "invalid": "Sprawdź zaznaczone wartości.",
@@ -7995,7 +7995,7 @@
       "installedMods": "Zainstalowane mody",
       "pending": "Pluginy i mody będą dostępne, gdy serwer zostanie skonfigurowany.",
       "empty": "Nic jeszcze nie zainstalowano – znajdź coś na Modrinth.",
-      "protected": "TRS Server Rules – potrzebny dla darmowego serwera, nie można usunąć.",
+      "protected": "CraftCity Server Rules – potrzebny dla darmowego serwera, nie można usunąć.",
       "config": "Konfiguracja",
       "configTitle": "Otwórz konfigurację w Plikach",
       "remove": "Usuń",
@@ -8127,7 +8127,7 @@
       "maintenanceTitle": "Konserwacja",
       "maintenance": "Hosting jest w konserwacji – tworzenie, uruchamianie i dołączanie są na razie wstrzymane.",
       "maintenanceWith": "Konserwacja: {message}",
-      "blockedWith": "Zablokowany przez zespół TRS: {reason}",
+      "blockedWith": "Zablokowany przez zespół CraftCity: {reason}",
       "createOff": "Tworzenie nowych serwerów jest teraz wyłączone."
     },
     "quota": {
@@ -8173,7 +8173,7 @@
     "advent": {
       "title": "Kalendarz adwentowy",
       "subtitle": "24 drzwiczki, każdego dnia nagroda.",
-      "needsTrs": "Kalendarz adwentowy wymaga usług TRS. Włącz je w ustawieniach i zaloguj się.",
+      "needsTrs": "Kalendarz adwentowy wymaga usług CraftCity. Włącz je w ustawieniach i zaloguj się.",
       "noData": "Kalendarz jest teraz niedostępny. Spróbuj ponownie później.",
       "locked": "Drzwiczki {n} otwierają się {n} grudnia.",
       "opened": "Drzwiczki {n}: {kind} „{name}”. Jest już na Twoim koncie.",
@@ -8187,7 +8187,7 @@
     },
     "hunt": {
       "title": "Szukanie prezentów",
-      "text": "12 paczek ukrytych na stronie, w launcherze i w TRS Client. Serwer sprawdza każde znalezisko, duplikaty się nie liczą.",
+      "text": "12 paczek ukrytych na stronie, w launcherze i w CraftCity Client. Serwer sprawdza każde znalezisko, duplikaty się nie liczą.",
       "count": "Znaleziono {n} z {total}",
       "hint": "Wskazówka: {text}",
       "reward": "Za wszystkie 12: odznaka „Łowca prezentów” i peleryna „Niosący gwiazdę”.",

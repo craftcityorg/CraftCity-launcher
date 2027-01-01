@@ -119,7 +119,7 @@ async function confirmRemove() {
         <SkinHead :skin-url="a.skinUrl" :name="a.name" :size="40" />
         <div class="min-w-0 flex-1">
           <p class="truncate font-medium">{{ a.name }}</p>
-          <p class="text-xs text-base-400">{{ a.active ? t('accounts.activeHint') : t('accounts.microsoftAccount') }}</p>
+          <p class="text-xs text-base-400">{{ a.kind === 'local' ? 'Local Account · offline' : a.active ? t('accounts.activeHint') : t('accounts.microsoftAccount') }}</p>
         </div>
         <button v-if="!a.active" class="btn btn-ghost" @click="run(() => accounts.setActive(a.id))">{{ t('accounts.use') }}</button>
         <span v-else class="rounded-full bg-redstone-900 px-2.5 py-1 text-xs font-medium text-redstone-300">{{ t('common.status.active') }}</span>

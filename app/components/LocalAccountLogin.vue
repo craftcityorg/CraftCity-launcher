@@ -1,33 +1,43 @@
 <script setup lang="ts">
-// Beim Login neben Microsoft-Account anzeigen.
-// TODO: An Account-Store/Launch-Logik anschliessen, nur Offline-Launch erlauben.
-const { account, load, create, remove } = useLocalAccount()
+// Local Account im Backend-Account-System: startet offline im offiziellen Demo-Modus.
+const accounts = useAccountsStore()
+const { account: legacy, load: loadLegacy, remove: removeLegacy } = useLocalAccount()
 const name = ref('')
 const error = ref('')
-onMounted(load)
-
-function submit() {
-  error.value = ''
-  try {
-    create(name.value)
-  } catch (e) {
-    error.value = e instanceof Error ? e.message : 'Ungueltiger Name'
+const local = computed(() => accounts.items.find((a) => a.kind === 'local') ?? null)
+onMounted(async () => {
+  loadLegacy()
+  await accounts.load().catch(() => {})
+  // Bestehenden Local Account (z. B. "Test") aus localStorage ins Backend übernehmen.
+  if (!local.value && legacy.value) {
+    await accounts.createLocal(legacy.value.name).catch((e) => (error.value = errorMessage(e)))
+    if (local.value) removeLegacy()
   }
+})
+async function submit() {
+  error.value = ''
+  try { await accounts.createLocal(name.value); removeLegacy() }
+  catch (e) { error.value = errorMessage(e) }
+}
+async function remove() {
+  if (local.value) await accounts.remove(local.value.id).catch((e) => (error.value = errorMessage(e)))
+  removeLegacy()
 }
 </script>
 
 <template>
   <section class="local-account">
     <h3>Local Account</h3>
-    <p>Nur offline / Singleplayer. Kein Online-Server, kein Passwort.</p>
-    <div v-if="account">
-      <p>Angemeldet als <strong>{{ account.name }}</strong> (lokal)</p>
+    <p>Nur offline / Singleplayer im offiziellen Demo-Modus. Für Vollversion und Online-Server Microsoft-Konto nötig. Kein Passwort.</p>
+    <div v-if="local">
+      <p>Angemeldet als <strong>{{ local.name }}</strong> (lokal{{ local.active ? ', aktiv' : '' }})</p>
+      <button v-if="!local.active" type="button" @click="accounts.setActive(local.id)">Local Account benutzen</button>
       <button type="button" @click="remove">Local Account entfernen</button>
     </div>
     <form v-else @submit.prevent="submit">
-      <input v-model="name" maxlength="16" placeholder="Name waehlen" autocomplete="off">
+      <input v-model="name" maxlength="16" placeholder="Name wählen" autocomplete="off">
       <button type="submit">Local Account erstellen</button>
-      <p v-if="error" role="alert">{{ error }}</p>
     </form>
+    <p v-if="error" role="alert">{{ error }}</p>
   </section>
 </template>

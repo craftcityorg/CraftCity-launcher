@@ -541,6 +541,7 @@ export const backend = {
   openLauncherLogFolder: () => call<void>('open_launcher_log_folder'),
 
   listAccounts: () => call<Account[]>('list_accounts'),
+  createLocalAccount: (name: string) => call<Account>('create_local_account', { name }),
   loginBrowser: () => call<Account>('login_browser'),
   loginDeviceCode: (onCode: (code: DeviceCode) => void) =>
     call<Account>('login_device_code', { onCode: channel(onCode) }),

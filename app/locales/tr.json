@@ -173,20 +173,20 @@
       "socialToasts": "Bildirimler: süre 3 ile 10 saniye arası, köşe üst/alt sol/sağ."
     },
     "trs": {
-      "offline": "TRS sunucusuna şu anda ulaşılamıyor.",
-      "disabled": "TRS hizmetleri kapalı (Ayarlar → Gizlilik).",
+      "offline": "CraftCity sunucusuna şu anda ulaşılamıyor.",
+      "disabled": "CraftCity hizmetleri kapalı (Ayarlar → Gizlilik).",
       "noAccount": "Lütfen önce “Hesaplar” bölümünden Minecraft hesabınla giriş yap.",
-      "badResponse": "TRS API beklenmeyen bir yanıt gönderdi.",
-      "banned": "Hesabın TRS hizmetlerinden yasaklandı.",
+      "badResponse": "CraftCity API beklenmeyen bir yanıt gönderdi.",
+      "banned": "Hesabın CraftCity hizmetlerinden yasaklandı.",
       "rateLimited": "Çok fazla istek – lütfen {seconds} sn sonra tekrar dene.",
       "notJoined": "Mojang girişi onaylamadı – lütfen daha sonra tekrar dene.",
       "challengeExpired": "Giriş çok uzun sürdü – lütfen tekrar dene.",
-      "sessionExpired": "TRS oturumunun süresi doldu – lütfen tekrar dene.",
+      "sessionExpired": "CraftCity oturumunun süresi doldu – lütfen tekrar dene.",
       "forbidden": "Bunu yapma iznin yok.",
-      "loginRejected": "TRS girişi reddedildi – lütfen daha sonra tekrar dene.",
-      "badChallenge": "TRS API geçersiz bir giriş sorgusu gönderdi.",
-      "badToken": "TRS API geçersiz bir token gönderdi.",
-      "wrongAccount": "TRS girişi başka bir hesaba ait.",
+      "loginRejected": "CraftCity girişi reddedildi – lütfen daha sonra tekrar dene.",
+      "badChallenge": "CraftCity API geçersiz bir giriş sorgusu gönderdi.",
+      "badToken": "CraftCity API geçersiz bir token gönderdi.",
+      "wrongAccount": "CraftCity girişi başka bir hesaba ait.",
       "mojangRejected": "Mojang girişi reddetti – lütfen “Hesaplar” bölümünden hesabına tekrar giriş yap.",
       "mojangRateLimited": "Mojang şu anda girişleri sınırlıyor – lütfen bir dakika sonra tekrar dene.",
       "mojangFailed": "Mojang ile giriş başarısız – lütfen daha sonra tekrar dene.",
@@ -198,7 +198,7 @@
       "invalid_code": "Bu kod geçersiz.",
       "code_expired": "Bu kodun süresi doldu.",
       "code_used_up": "Bu kod zaten çok fazla kullanıldı.",
-      "player_not_found": "Oyuncu bulunamadı – TRS Launcher'ı en az bir kez kullanmış olmalı.",
+      "player_not_found": "Oyuncu bulunamadı – CraftCity Client'ı en az bir kez kullanmış olmalı.",
       "cannot_target_self": "Bu sensin.",
       "blocked": "Bu oyuncuyu engelledin – önce engeli kaldır.",
       "already_friends": "Zaten arkadaşsınız.",
@@ -219,7 +219,7 @@
       "duplicate_cape": "Bu pelerini zaten yükledin.",
       "payload_too_large": "Dosya çok büyük.",
       "unsupported_media_type": "Bu dosya biçimi desteklenmiyor.",
-      "user_not_found": "Bu oyuncu TRS hizmetlerini hiç kullanmadı.",
+      "user_not_found": "Bu oyuncu CraftCity hizmetlerini hiç kullanmadı.",
       "builtin_cape": "Varsayılan pelerinler silinemez.",
       "cape_is_free": "Ücretsiz pelerinler için kod gerekmez.",
       "grant_not_found": "Bu oyuncuda bu pelerin yok.",
@@ -227,7 +227,7 @@
       "not_banned": "Bu oyuncu yasaklı değil.",
       "invalid_request": "İstek geçersizdi.",
       "not_found": "Bulunamadı.",
-      "rejected": "TRS API isteği reddetti.",
+      "rejected": "CraftCity API isteği reddetti.",
       "frame_time_required": "Hareketli pelerinler bir hıza ihtiyaç duyar.",
       "cape_not_approved": "Pelerini ekip onayladıktan sonra paylaşabilirsin.",
       "cape_not_shareable": "Yalnızca kendi yüklediğin pelerinler paylaşılabilir.",
@@ -263,7 +263,7 @@
       "invalid_image": "Resim bozuk.",
       "too_many_pending_attachments": "Gönderilmeyi bekleyen çok fazla resim var – önce öncekileri gönder.",
       "storage_quota": "Sohbet resimleri için depolama alanın dolu – birkaç eski resmi sil.",
-      "storage_full": "TRS sunucusu şu anda resim kabul etmiyor – lütfen daha sonra tekrar dene.",
+      "storage_full": "CraftCity sunucusu şu anda resim kabul etmiyor – lütfen daha sonra tekrar dene.",
       "already_reported": "Bunu zaten şikâyet ettin – inceliyoruz.",
       "too_many_open_reports": "Zaten çok sayıda açık şikâyetin var – lütfen incelemeyi bekle.",
       "not_reportable": "Bu şikâyet edilemez.",
@@ -282,7 +282,7 @@
       "room_full": "Bu dünya dolu.",
       "cannot_join_own_world": "Bu senin kendi dünyan.",
       "not_accepted": "Ev sahibi seni (henüz) içeri almadı.",
-      "hosting_unavailable": "Dünya paylaşımı şu anda TRS sunucusunda kullanılamıyor.",
+      "hosting_unavailable": "Dünya paylaşımı şu anda CraftCity sunucusunda kullanılamıyor.",
       "world_too_many_requests": "Bu dünya için bekleyen çok fazla istek var – daha sonra tekrar dene.",
       "sanctioned": "Bu, bir ceza nedeniyle hesabın için engellendi.",
       "sanction_not_found": "Bu ceza (artık) yok.",
@@ -307,7 +307,7 @@
       "application_closed": "Bu başvuru zaten kapandı.",
       "application_not_found": "Bu başvuru (artık) yok.",
       "event_inactive": "Bu etkinlik şu anda senin için açık değil.",
-      "push_unavailable": "TRS sunucusu şu anda anlık bildirim gönderemiyor.",
+      "push_unavailable": "CraftCity sunucusu şu anda anlık bildirim gönderemiyor.",
       "too_many_devices": "Hesabın için zaten 10 cihaz bildirim alıyor – önce birini kaldır.",
       "endpoint_not_allowed": "Push uygulamanın adresi kabul edilmiyor – push uygulamasında herkese açık bir sunucu seç.",
       "invalid_keys": "Bildirim anahtarları geçersiz – bildirimleri yeniden aç.",
@@ -316,7 +316,7 @@
       "project_not_found": "Bu proje Modrinth'te veya CurseForge'da yok.",
       "not_a_modpack": "Bu proje bir mod paketi değil.",
       "already_featured": "Bu mod paketi zaten öne çıkarılmış.",
-      "curseforge_unavailable": "CurseForge şu anda TRS sunucusunda kullanılamıyor.",
+      "curseforge_unavailable": "CurseForge şu anda CraftCity sunucusunda kullanılamıyor.",
       "upstream_failed": "Modrinth veya CurseForge şu anda yanıt vermiyor – lütfen daha sonra tekrar dene.",
       "invalid_window": "Zaman aralığı geçersiz: bitiş, başlangıçtan sonra olmalı.",
       "invalid_order": "Sıra uyuşmuyor – lütfen listeyi yeniden yükle.",
@@ -328,7 +328,7 @@
       "code_not_found": "Bu kod yok (artık yok).",
       "creator_not_found": "Bu içerik üretici (artık) yok.",
       "creator_team_forbidden": "Bunu yalnızca içerik üretici yapabilir – ekip modunda bile olmaz.",
-      "craftinghosting_unavailable": "Ücretsiz sunucular şu anda TRS sunucusunda kullanılamıyor.",
+      "craftinghosting_unavailable": "Ücretsiz sunucular şu anda CraftCity sunucusunda kullanılamıyor.",
       "craftinghosting_maintenance": "CraftingHosting bakımda – lütfen daha sonra tekrar dene.",
       "craftinghosting_upstream": "CraftingHosting şu anda yanıt vermiyor – birazdan tekrar dene.",
       "craftinghosting_full": "Şu anda tüm ücretsiz sunucu yerleri dolu.",
@@ -351,14 +351,14 @@
       "invalid_subdomain": "Bu adres olmaz – a–z, 0–9 ve - karakterlerinden 3 ile 24 arası.",
       "subdomain_taken": "Bu adres zaten alınmış – başka birini seç.",
       "subdomain_reserved": "Bu adres ayrılmış – başka birini seç.",
-      "dns_unavailable": "Kendi adresler şu an TRS sunucusunda kullanılamıyor.",
+      "dns_unavailable": "Kendi adresler şu an CraftCity sunucusunda kullanılamıyor.",
       "file_not_text": "Bu bir metin dosyası değil – burada düzenlenemez.",
       "file_too_large": "Dosya düzenleyici için çok büyük (en fazla 1 MB).",
-      "file_protected": "Bu dosyayı TRS yönetiyor – değiştirilemez veya silinemez.",
+      "file_protected": "Bu dosyayı CraftCity yönetiyor – değiştirilemez veya silinemez.",
       "property_locked": "Bu ayar sabittir ve değiştirilemez.",
       "feature_unavailable": "Bu henüz kullanılamıyor – yakında geliyor.",
       "hosting_maintenance": "Barındırma bakımda – lütfen daha sonra tekrar dene.",
-      "server_blocked": "Sunucun TRS ekibi tarafından engellendi.",
+      "server_blocked": "Sunucun CraftCity ekibi tarafından engellendi.",
       "feature_disabled": "Bu işlev şu anda kapalı.",
       "partner_code_used": "Bu tek kullanımlık kod zaten kullanılmış veya engellenmiş.",
       "partner_not_found": "Bu partner yok (artık yok).",
@@ -402,10 +402,10 @@
       "xboxRegionBlocked": "Xbox Live ülkende kullanılamıyor."
     },
     "clientModUpdate": {
-      "invalidVersion": "Geçersiz TRS Client sürümü",
-      "manifestUnreadable": "TRS Client manifesti okunamıyor",
-      "manifestWithoutVersion": "TRS Client manifestinde geçerli bir sürüm yok",
-      "missingChecksum": "Sağlama toplamı olmayan TRS Client derlemesi",
+      "invalidVersion": "Geçersiz CraftCity Client sürümü",
+      "manifestUnreadable": "CraftCity Client manifesti okunamıyor",
+      "manifestWithoutVersion": "CraftCity Client manifestinde geçerli bir sürüm yok",
+      "missingChecksum": "Sağlama toplamı olmayan CraftCity Client derlemesi",
       "signatureBadFormat": "Geçersiz imza (biçim)",
       "signatureBadKey": "Geçersiz imza (anahtar)",
       "signatureMismatch": "Geçersiz imza (doğrulama)",
@@ -743,7 +743,7 @@
       "invalidProject": "Ön ayarda geçersiz proje.",
       "tooManyItems": "Bir ön ayarda en fazla {max} öğe olabilir.",
       "notFound": "Bu ön ayar artık yok.",
-      "builtinReadOnly": "TRS ön ayarları değiştirilemez veya silinemez.",
+      "builtinReadOnly": "CraftCity ön ayarları değiştirilemez veya silinemez.",
       "tooMany": "{max} adetten fazla kendi ön ayarı desteklenmez.",
       "invalidOrder": "Sıralama ön ayar listesiyle uyuşmuyor.",
       "invalidFile": "Bu geçerli bir ön ayar dosyası değil.",
@@ -769,13 +769,13 @@
       "clipboardFailed": "Klip panoya kopyalanamadı."
     },
     "trsCapeImport": {
-      "unsupported": "“{name}” desteklenen bir resim değil (PNG, APNG, JPEG, WebP, GIF veya TRS Studio JSON).",
+      "unsupported": "“{name}” desteklenen bir resim değil (PNG, APNG, JPEG, WebP, GIF veya CraftCity Studio JSON).",
       "imageTooLarge": "“{name}” çok büyük. Görseller en fazla 4096×4096 piksel, GIF/APNG en fazla 2048×2048 olabilir; hazır pelerin şeritleri (kare başına 1024×512’ye kadar, 32 kare) 1024×16384’e kadar.",
       "broken": "“{name}” okunamadı.",
       "tooManyFiles": "Tek seferde en fazla {max} dosya seç.",
       "fileTooLarge": "“{name}” çok büyük (dosya başına en fazla 20 MB).",
       "totalTooLarge": "Dosyalar toplamda çok büyük (en fazla 64 MB).",
-      "studioInvalid": "“{name}” TRS Studio’dan bir pelerin dışa aktarımı değil.",
+      "studioInvalid": "“{name}” CraftCity Studio’dan bir pelerin dışa aktarımı değil.",
       "gifTooLong": "“{name}” çok fazla kareye sahip (en fazla {max})."
     },
     "files": {
@@ -816,9 +816,9 @@
     "hosting": {
       "invalidRoom": "Geçersiz dünya.",
       "invalidCode": "Katılma kodu 6 karakterdir, ör. K7Q-M2X.",
-      "needsClient": "Bu kurulum TRS Client olmadan başlıyor – paylaşılan dünyalara yalnızca TRS Client içeren bir oyun katılabilir.",
+      "needsClient": "Bu kurulum CraftCity Client olmadan başlıyor – paylaşılan dünyalara yalnızca CraftCity Client içeren bir oyun katılabilir.",
       "gameNotLinked": "Bu oyun başlatıcıya bağlı değil – kapat ve başlatıcıdan yeniden başlat.",
-      "clientTooOld": "Bu kurulumun TRS Client sürümü paylaşılan dünyalar için çok eski – güncellenmesi için bir kez normal başlat.",
+      "clientTooOld": "Bu kurulumun CraftCity Client sürümü paylaşılan dünyalar için çok eski – güncellenmesi için bir kez normal başlat.",
       "wrongInstance": "Bu dünya Minecraft {version} ({loader}) ile çalışıyor – uygun bir kurulum seç.",
       "trustRequired": "Bu modlar doğrudan sunucudan geliyor ve kontrol edilmedi. Bir mod çalıştırılabilir koddur – yalnızca sunucuya güveniyorsan kur. Önce \"Bu sunucuya güveniyorum\" kutusunu işaretle.",
       "hostFilesTooLarge": "Sunucudan gelen dosyalar çok büyük (en fazla 512 MB).",
@@ -886,7 +886,7 @@
     "shareLink": {
       "limit": "Zaten 50 paylaşılan resmin var – önce “Paylaştığım resimler” altında eski birini sil.",
       "dailyLimit": "Bugün zaten 20 resim paylaştın – yarın tekrar dene.",
-      "storageFull": "TRS sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
+      "storageFull": "CraftCity sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
       "notFound": "Bu paylaşılan resim yok (artık).",
       "invalidId": "Geçersiz bağlantı."
     },
@@ -898,10 +898,10 @@
       "tooLarge": "Modpack 1 GB’tan büyük – daha az klasör seç (örneğin kaynak paketleri olmadan).",
       "changed": "Modpack az önce değişti – lütfen tekrar dene.",
       "notFound": "Bu modpack yok (artık yok).",
-      "invalidCode": "Bu geçerli bir modpack kodu değil (TRS-XXXX-XXXX gibi).",
+      "invalidCode": "Bu geçerli bir modpack kodu değil (CraftCity-XXXX-XXXX gibi).",
       "limit": "Zaten 10 modpack paylaşıyorsun – önce “Modpacklerim” altından birini sil.",
       "dailyLimit": "Bugün zaten 30 modpack yükledin – yarın tekrar dene.",
-      "storageFull": "TRS sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
+      "storageFull": "CraftCity sunucusunda şu an yer yok – lütfen daha sonra tekrar dene.",
       "unchanged": "Son sürümden bu yana hiçbir şey değişmedi.",
       "invalidPack": "Sunucu modpack’i reddetti – geçerli bir Modrinth paketi değil.",
       "invalidPackReason": "Sunucu mod paketini reddetti: {reason}",
@@ -918,7 +918,7 @@
       "startFailed": "Minecraft Bedrock başlatılamadı."
     },
     "bisect": {
-      "tooFewMods": "Arama için en az iki etkin mod gerekir (TRS Client ve kütüphaneler hariç).",
+      "tooFewMods": "Arama için en az iki etkin mod gerekir (CraftCity Client ve kütüphaneler hariç).",
       "notRunning": "Bu kurulum için çalışan bir arama yok.",
       "staleRound": "Bu tur zaten yanıtlandı – lütfen yenile.",
       "applyFailed": "{count} mod değiştirilemedi. Oyun hâlâ çalışıyor mu?",
@@ -968,9 +968,9 @@
       "installerFailed": "Mod loader yükleyicisi başarısız oldu. İnternet bağlantını kontrol edip tekrar dene."
     },
     "serverRules": {
-      "manifestUnreadable": "TRS Server Rules manifestosu okunamıyor.",
-      "unavailable": "TRS Server Rules bu sunucu (Minecraft {version}) için mevcut değil – lütfen seçeneğin işaretini kaldır.",
-      "channelUnavailable": "TRS Server Rules şu an yüklenemedi – daha sonra tekrar dene veya seçeneğin işaretini kaldır."
+      "manifestUnreadable": "CraftCity Server Rules manifestosu okunamıyor.",
+      "unavailable": "CraftCity Server Rules bu sunucu (Minecraft {version}) için mevcut değil – lütfen seçeneğin işaretini kaldır.",
+      "channelUnavailable": "CraftCity Server Rules şu an yüklenemedi – daha sonra tekrar dene veya seçeneğin işaretini kaldır."
     },
     "localServer": {
       "notFound": "Bu sunucu (artık) yok.",
@@ -981,7 +981,7 @@
       "notRunning": "Sunucu çalışmıyor.",
       "stopTimeout": "Sunucu zamanında durmadı.",
       "stillRunning": "Lütfen önce sunucuyu durdur.",
-      "relayOff": "Önce “TRS Relay üzerinden” seçeneğini aç."
+      "relayOff": "Önce “CraftCity Relay üzerinden” seçeneğini aç."
     },
     "game": {
       "engineFailed": "Oyun motoru başlatılamadı.",
@@ -1013,7 +1013,7 @@
       "invalidCode": "Bu geçerli bir eşleştirme kodu değil (biçim: XXX-XXX).",
       "invalidCommand": "Bu komut geçersiz.",
       "deviceInvalid": "Bu cihaz artık uzaktan kumanda için kayıtlı değil – lütfen yeniden eşleştir.",
-      "wrongAccount": "Bilgisayar başka bir TRS hesabıyla oturum açmış – iki cihazda da aynı hesabı kullan.",
+      "wrongAccount": "Bilgisayar başka bir CraftCity hesabıyla oturum açmış – iki cihazda da aynı hesabı kullan.",
       "codeExpired": "Bu eşleştirme kodu (artık) yok – bilgisayarda yeni bir kod göster.",
       "pairingLimit": "Bu bilgisayarla zaten 10 telefon eşleştirildi – önce birini kaldır.",
       "peerNotFound": "Bu cihaz (artık) eşleştirilmiş değil.",
@@ -1257,7 +1257,7 @@
       "noInstance": "Henüz kurulum yok",
       "installed": "Yüklü: {version}",
       "updateTo": "Güncelle: {version}",
-      "modsBlocked": "Bu vanilla kurulumda TRS optimizasyonu kapalı ve mod yüklemiyor – kurulum ayarlarından aç veya mod yükleyicili bir kurulum seç.",
+      "modsBlocked": "Bu vanilla kurulumda CraftCity optimizasyonu kapalı ve mod yüklemiyor – kurulum ayarlarından aç veya mod yükleyicili bir kurulum seç.",
       "noVersion": "{version} ({loader}) için sürüm yok.",
       "switchVersion": "Sürümü değiştir",
       "otherVersion": "Başka bir sürüm seç"
@@ -1379,8 +1379,8 @@
       "updates": "Önce güncellemeler",
       "kind": "Türe göre"
     },
-    "boostOff": "TRS optimizasyonu kapalı – bu kurulum saf vanilla olarak başlar ve mod yüklemez.",
-    "boostOn": "TRS optimizasyonu: kurulum Fabric, TRS Client ve performans modlarıyla başlar.",
+    "boostOff": "CraftCity optimizasyonu kapalı – bu kurulum saf vanilla olarak başlar ve mod yüklemez.",
+    "boostOn": "CraftCity optimizasyonu: kurulum Fabric, CraftCity Client ve performans modlarıyla başlar.",
     "selection": {
       "selectAll": "Tümünü seç",
       "selected": "{n} seçildi | {n} seçildi",
@@ -1482,7 +1482,7 @@
       "unreachable": "Ulaşılamıyor",
       "join": "Katıl",
       "fastConnect": "Önceden çözüldü · {family} · {ms} ms",
-      "fastConnectHint": "Hızlı bağlanma: Launcher bu sunucuyu önceden çözdü ve en hızlı bağlantıyı ölçtü (bilinen adresler: {n}). TRS Client katılırken bunu kullanır."
+      "fastConnectHint": "Hızlı bağlanma: Launcher bu sunucuyu önceden çözdü ve en hızlı bağlantıyı ölçtü (bilinen adresler: {n}). CraftCity Client katılırken bunu kullanır."
     },
     "ping": {
       "test": "Ping testi",
@@ -1644,8 +1644,8 @@
       "latestStable": "En son kararlı",
       "currently": "(şu an {version})",
       "changeHint": "Değiştirdiğinde dünyalar ve ayarlar korunur; Modrinth veya CurseForge'dan yüklenen modlar sonra uyumlu sürümlere güncellenebilir. Dünyalar ilk başlatmada dönüştürülür – güvende olmak için önce kurulumu çoğalt.",
-      "boostTitle": "TRS optimizasyonu",
-      "boostDescription": "Kurulumu arka planda Fabric, TRS Client ve Sodium gibi performans modlarıyla çalıştırır – çok daha fazla FPS. Kapalı = saf vanilla.",
+      "boostTitle": "CraftCity optimizasyonu",
+      "boostDescription": "Kurulumu arka planda Fabric, CraftCity Client ve Sodium gibi performans modlarıyla çalıştırır – çok daha fazla FPS. Kapalı = saf vanilla.",
       "clientDescription": "FPS, CPS, tuş vuruşları ve ping içeren HUD, yakınlaştırma (V) ve tam parlaklık. Oyun içi menüyü Sağ Shift ile aç.",
       "maintenance": "Bakım",
       "repairTitle": "Onar",
@@ -1660,7 +1660,7 @@
       "tuningOn": "Açık",
       "tuningOff": "Kapalı",
       "fpsModeTitle": "Grafik modu",
-      "fpsModeDescription": "TRS Client'ın görüntü ayarlarını ve performans modlarını nasıl ayarladığı. Güzel görünümü korur ve yalnızca performans ayarlarını kullanır; Maks. FPS bulutları, yumuşak aydınlatmayı ve süslü yaprakları kapatır. Bir sonraki başlatmada uygulanır; kendi değişikliklerin kalır.",
+      "fpsModeDescription": "CraftCity Client'ın görüntü ayarlarını ve performans modlarını nasıl ayarladığı. Güzel görünümü korur ve yalnızca performans ayarlarını kullanır; Maks. FPS bulutları, yumuşak aydınlatmayı ve süslü yaprakları kapatır. Bir sonraki başlatmada uygulanır; kendi değişikliklerin kalır.",
       "fpsModePretty": "Güzel",
       "fpsModeMax": "Maks. FPS",
       "fpsModeUnset": "Oyunda seç"
@@ -1763,7 +1763,7 @@
     "tabs": {
       "pixel": "Piksel düzenleyici",
       "mc": "Eşyalar ve bloklar",
-      "trs": "TRS simgeleri",
+      "trs": "CraftCity simgeleri",
       "upload": "Kendi resmin"
     },
     "preview": {
@@ -1804,7 +1804,7 @@
       "exported": "PNG kaydedildi.",
       "palette": {
         "custom": "Özel renk",
-        "trs": "TRS renkleri",
+        "trs": "CraftCity renkleri",
         "mc": "Minecraft tarzı renkler",
         "recent": "Son kullanılanlar"
       },
@@ -1829,7 +1829,7 @@
       "more": "Daha fazla göster ({n})"
     },
     "trs": {
-      "search": "TRS simgelerinde ara …",
+      "search": "CraftCity simgelerinde ara …",
       "names": {
         "rocket": "Roket",
         "castle": "Kale",
@@ -1884,7 +1884,7 @@
       "palette": {
         "auto16": "Otomatik (16 renk)",
         "auto8": "Otomatik (8 renk)",
-        "trs": "TRS renkleri",
+        "trs": "CraftCity renkleri",
         "mc": "Minecraft tarzı renkler"
       },
       "apply": "Motif olarak kullan"
@@ -2146,7 +2146,7 @@
       "lowerMemory": "RAM’i {to} olarak ayarla",
       "useJava": "Java {major} kullan",
       "autoJava": "Java’yı otomatik seç",
-      "updateTrsClient": "TRS Client’ı güncelle"
+      "updateTrsClient": "CraftCity Client’ı güncelle"
     },
     "confirm": {
       "disable": "{name} devre dışı bırakılır (dosya .disabled uzantısı alır). Bunu istediğin zaman burada veya İçerik sekmesinde geri alabilirsin.",
@@ -2155,7 +2155,7 @@
       "memory": "Bu kurulumun belleği {from} değerinden {to} değerine değişir.",
       "java": "Java {major} gerekirse indirilir ve bu kurulum için ayarlanır.",
       "autoJava": "Bu kurulumun özel Java yolu kaldırılır – başlatıcı doğru Java sürümünü kendisi seçer.",
-      "updateTrsClient": "Başlatıcı güncelleme kanalından en yeni TRS Client’ı alır ve bu kuruluma koyar.",
+      "updateTrsClient": "Başlatıcı güncelleme kanalından en yeni CraftCity Client’ı alır ve bu kuruluma koyar.",
       "fixConflict": "Başlatıcı {name} için uyumlu bir sürüm arar ve değiştirir.",
       "repair": "Başlatıcı tüm oyun dosyalarını kontrol eder ve bozuk olanları yeniden indirir."
     },
@@ -2165,8 +2165,8 @@
       "memory": "Bellek {to} olarak ayarlandı",
       "java": "Java {major} artık bu kurulum için ayarlı",
       "autoJava": "Java artık otomatik seçiliyor",
-      "trsClient": "TRS Client {version} kuruldu – yeniden başlat.",
-      "trsClientNone": "Henüz daha yeni bir TRS Client yok. Şimdilik Essential’ı devre dışı bırak."
+      "trsClient": "CraftCity Client {version} kuruldu – yeniden başlat.",
+      "trsClientNone": "Henüz daha yeni bir CraftCity Client yok. Şimdilik Essential’ı devre dışı bırak."
     },
     "progress": {
       "java": "Java {major} ayarlanıyor …"
@@ -2178,8 +2178,8 @@
           "text": "Bu mod birleşiminin çöktüğü biliniyor."
         },
         "trsclient_essential": {
-          "title": "TRS Client {version}, Essential ile çakışıyor",
-          "text": "TRS Client {version} ve Essential (MixinExtras 0.5 ile) oyunun aynı kısmını – tek oyunculu sunucuyu – değiştirir ve bir dünya açılırken oyun çöker. TRS Client {fixed} bunu düzeltir: güncelle ya da şimdilik Essential’ı devre dışı bırak."
+          "title": "CraftCity Client {version}, Essential ile çakışıyor",
+          "text": "CraftCity Client {version} ve Essential (MixinExtras 0.5 ile) oyunun aynı kısmını – tek oyunculu sunucuyu – değiştirir ve bir dünya açılırken oyun çöker. CraftCity Client {fixed} bunu düzeltir: güncelle ya da şimdilik Essential’ı devre dışı bırak."
         },
         "sodium_optifine": {
           "title": "{name} ve OptiFine birlikte çalışmaz",
@@ -2416,9 +2416,9 @@
       "never": "Asla kopyalanmaz: giriş bilgileri, önbellekler, günlükler ve başlatıcının kendi dosyaları."
     },
     "notes": {
-      "clientModsSkipped": "İstemcinin yerleşik modları özgür değildir ve geride kalır – yerlerini TRS Client alır. Dünyaların, paketlerin, ayarların ve kendi modların kopyalanır.",
+      "clientModsSkipped": "İstemcinin yerleşik modları özgür değildir ve geride kalır – yerlerini CraftCity Client alır. Dünyaların, paketlerin, ayarların ve kendi modların kopyalanır.",
       "sharedGameDir": "Bu profil oyun klasörünü başka profillerle paylaşıyor – içindeki tüm dünyalar, paketler ve ayarlar kopyalanır.",
-      "loaderMapped": "Bu mod yükleyici TRS’de yok, bu yüzden kurulum Fabric kullanır. Bazı modların yerine başka mod gerekebilir.",
+      "loaderMapped": "Bu mod yükleyici CraftCity’de yok, bu yüzden kurulum Fabric kullanır. Bazı modların yerine başka mod gerekebilir.",
       "curseForgeDownloads": "Yazarın yalnızca CurseForge içinde sunduğu dosyaları sonra elle indirmen gerekir."
     }
   },
@@ -2442,8 +2442,8 @@
   "settings": {
     "title": "Ayarlar",
     "footer": {
-      "clientModUpdate": "TRS Client: güncelleme indirildi ({version})",
-      "clientModCurrent": "TRS Client: sürüm {version} (güncel)",
+      "clientModUpdate": "CraftCity Client: güncelleme indirildi ({version})",
+      "clientModCurrent": "CraftCity Client: sürüm {version} (güncel)",
       "updatesPackage": "Güncellemeler paket yöneticin üzerinden gelir",
       "updatesFlatpak": "Güncellemeler Flatpak üzerinden gelir",
       "updatesPortable": "Taşınabilir sürüm – güncellemeler indirme sayfasında"
@@ -2550,9 +2550,9 @@
       "logUploadTitle": "Günlük paylaşımına izin ver",
       "logUploadDescription": "“Günlüğü paylaş” oyun günlüğünü mclo.gs'e yükler – kimlik bilgileri ve kullanıcı adı önce gizlenir. Kapalıyken düğme çalışmaz.",
       "discordTitle": "Discord durumunu göster",
-      "discordDescription": "Discord profilin “TRS Launcher oynuyor” gösterir – oynarken Minecraft sürümünü, mod yükleyiciyi ve oyun süresini de. Asla sunucu adresleri, kurulum veya oyuncu adları gösterilmez. Başlatıcı yalnızca bu bilgisayardaki Discord uygulamasıyla konuşur.",
+      "discordDescription": "Discord profilin “CraftCity Client oynuyor” gösterir – oynarken Minecraft sürümünü, mod yükleyiciyi ve oyun süresini de. Asla sunucu adresleri, kurulum veya oyuncu adları gösterilmez. Başlatıcı yalnızca bu bilgisayardaki Discord uygulamasıyla konuşur.",
       "telemetryTitle": "Telemetri",
-      "telemetryDescription": "TRS Launcher hiçbir kullanım veya çökme verisi toplamaz. Açılacak bir şey yok."
+      "telemetryDescription": "CraftCity Client hiçbir kullanım veya çökme verisi toplamaz. Açılacak bir şey yok."
     },
     "defaults": {
       "title": "Tüm kurulumlar için varsayılanlar",
@@ -2713,8 +2713,8 @@
       "folderReset": "Varsayılanı kullan",
       "limitTitle": "Alan sınırı",
       "limitDescription": "Bu boyutun üstünde en eski klipler geri dönüşüm kutusuna gider.",
-      "keysTitle": "Oyundaki tuşlar (TRS Client)",
-      "keysText": "F9 klip kaydeder, F10 kaydı başlatıp durdurur. Minecraft kontrollerinde “TRS Client” altından değiştir.",
+      "keysTitle": "Oyundaki tuşlar (CraftCity Client)",
+      "keysText": "F9 klip kaydeder, F10 kaydı başlatıp durdurur. Minecraft kontrollerinde “CraftCity Client” altından değiştir.",
       "privacy": "Hiçbir şey bilgisayarından çıkmaz: yükleme yok, hesap yok; kaydedici yalnızca bu launcher’dan bir oyun açıkken çalışır."
     },
     "notifications": {
@@ -2752,7 +2752,7 @@
         "achievements": "Açılan başarımlar"
       },
       "preview": "Test bildirimi göster",
-      "previewTitle": "TRS Launcher",
+      "previewTitle": "CraftCity Client",
       "previewBody": "Bildirimler böyle görünür."
     },
     "bigPicture": {
@@ -2776,7 +2776,7 @@
       "enabled": "Bu telefonda bildirimler",
       "enabledHint": "Uygulama açıkken her şeyi doğrudan uygulamada görürsün.",
       "allow": "Bildirimlere izin ver",
-      "permissionHint": "Bir soru çıkmazsa sistem ayarlarından TRS Launcher bildirimlerine izin ver.",
+      "permissionHint": "Bir soru çıkmazsa sistem ayarlarından CraftCity Client bildirimlerine izin ver.",
       "ntfyFdroid": "ntfy'yi F-Droid'den al",
       "ntfyPlay": "ntfy'yi Google Play'den al",
       "afterInstall": "Kurduktan sonra bu sayfayı tekrar aç – uygulama ntfy'ye kendisi bağlanır.",
@@ -2786,10 +2786,10 @@
       "useDistributor": "{name} kullan",
       "state": {
         "off": "Bu telefonda bildirimler kapalı.",
-        "signedOut": "Bildirim almak için Minecraft hesabınla giriş yap ve TRS hizmetlerini aç.",
-        "permission": "TRS Launcher'ın henüz bildirim gösterme izni yok.",
+        "signedOut": "Bildirim almak için Minecraft hesabınla giriş yap ve CraftCity hizmetlerini aç.",
+        "permission": "CraftCity Client'ın henüz bildirim gösterme izni yok.",
         "noDistributor": "Google hizmetleri olmadan Android, anlık bildirimleri ntfy gibi bir UnifiedPush uygulamasıyla iletir. Bir tane kur – bir dakika sürer ve başka uygulamalara da yarar.",
-        "chooseDistributor": "Birden fazla push uygulaman var. TRS bildirimlerini iletecek olanı seç:",
+        "chooseDistributor": "Birden fazla push uygulaman var. CraftCity bildirimlerini iletecek olanı seç:",
         "waiting": "Push uygulaması bekleniyor …",
         "waitingFor": "{name} bekleniyor …",
         "registered": "Etkin – {name} üzerinden iletiliyor.",
@@ -2814,7 +2814,7 @@
       "previewTitle": "Mesaj metnini göster",
       "previewHint": "Sohbet bildirimleri mesajın başını ve grup adını gösterir. Kapalı: yalnızca gönderen ve “Yeni mesaj”.",
       "whilePlayingTitle": "PC'de oynarken de",
-      "whilePlayingHint": "Kapalı: PC'de TRS Client ile oynarken telefonda bildirim yok – orada oyun gösterir.",
+      "whilePlayingHint": "Kapalı: PC'de CraftCity Client ile oynarken telefonda bildirim yok – orada oyun gösterir.",
       "devicesTitle": "Bildirim alan cihazlar",
       "thisDevice": "Bu telefon",
       "kindUnifiedpush": "{host} üzerinden push",
@@ -2926,7 +2926,7 @@
     "previewLabel": "Önizleme ve taslak",
     "previewHint": "Döndürmek için sürükle · Yakınlaştırmak için kaydır",
     "unapplied": "Uygulanmadı",
-    "endTrsPreview": "TRS önizlemesini bitir",
+    "endTrsPreview": "CraftCity önizlemesini bitir",
     "endHeadPreview": "Kozmetik önizlemesini bitir",
     "animation": {
       "walk": "Yürü",
@@ -2992,7 +2992,7 @@
       "showBody": "Tüm vücudu göster",
       "resetCamera": "Kamerayı sıfırla"
     },
-    "trsCape": "TRS pelerini",
+    "trsCape": "CraftCity pelerini",
     "headCosmetic": "Kafa kozmetiği",
     "import": {
       "fromFiles": "Dosya seç",
@@ -3074,7 +3074,7 @@
     "defaultsFrom": "Minecraft {version} sürümünden",
     "defaultsMissing": "Tüm varsayılan skinler arasından seçmek için herhangi bir Minecraft sürümü kur.",
     "packsSource": "minecraft.net’ten ücretsiz skinler",
-    "redeemNeedsTrs": "Kod kullanmak için TRS hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç."
+    "redeemNeedsTrs": "Kod kullanmak için CraftCity hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç."
   },
   "validation": {
     "invalidCharacters": "Geçersiz karakterler içeriyor",
@@ -3337,10 +3337,10 @@
     "restartToUpdate": "Güncellemek için yeniden başlat",
     "installing": "Güncelleniyor …",
     "retry": "Güncellemeyi yeniden dene",
-    "downloading": "TRS Launcher {version} indiriliyor … %{percent}",
+    "downloading": "CraftCity Client {version} indiriliyor … %{percent}",
     "failed": "Güncelleme başarısız: {reason}",
-    "ready": "TRS Launcher {version} hazır.",
-    "readyRunning": "TRS Launcher {version} hazır. Çalışan oyunlar çalışmaya devam eder.",
+    "ready": "CraftCity Client {version} hazır.",
+    "readyRunning": "CraftCity Client {version} hazır. Çalışan oyunlar çalışmaya devam eder.",
     "downloadInstaller": "Yükleyiciyi indir",
     "splash": "Güncelleniyor – birazdan yeniden başlatılıyor …",
     "availableExternal": "{version} güncellemesi mevcut",
@@ -3367,7 +3367,7 @@
       "noAccounts": "Hesap yok – demo modu",
       "sameAccount": "Bu hesapla zaten oynanıyor. Sunucular genellikle aynı hesabı iki kez kabul etmez.",
       "worldHint": "İki oyun da aynı kayıt klasörünü kullanır. Aynı tek kişilik dünyayı ikisinde birden açma – dünya bozulabilir.",
-      "noLink": "İkinci oyun TRS Link özellikleri olmadan çalışır (hesap değiştirme, klipler, çevrimiçi durum) – bunlar ilkinde kalır.",
+      "noLink": "İkinci oyun CraftCity Link özellikleri olmadan çalışır (hesap değiştirme, klipler, çevrimiçi durum) – bunlar ilkinde kalır.",
       "start": "Başlat",
       "unknownAccount": "Bilinmeyen hesap"
     },
@@ -3451,8 +3451,8 @@
     "readPatchNotes": "Yama notlarını oku",
     "openInBrowser": "Tarayıcıda aç",
     "launcherReleased": "{title} çıktı",
-    "sourceTrs": "TRS Haberleri",
-    "trsTeam": "TRS Ekibi",
+    "sourceTrs": "CraftCity Haberleri",
+    "trsTeam": "CraftCity Ekibi",
     "onlyEnglish": "Bu yazı yalnızca İngilizce olarak mevcut."
   },
   "game": {
@@ -3492,7 +3492,7 @@
     }
   },
   "trs": {
-    "invalidData": "TRS verileri geçersiz.",
+    "invalidData": "CraftCity verileri geçersiz.",
     "validation": {
       "playerName": "Minecraft adları 1–16 karakterlidir (A–Z, 0–9, _).",
       "target": "Lütfen bir Minecraft adı gir (1–16 karakter: A–Z, 0–9, _).",
@@ -3534,15 +3534,15 @@
   },
   "trsGate": {
     "consent": {
-      "title": "TRS hizmetleri kapalı",
-      "friends": "Arkadaş listeni göstermek için launcher TRS sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
-      "capes": "TRS pelerinlerini göstermek için launcher TRS sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
+      "title": "CraftCity hizmetleri kapalı",
+      "friends": "Arkadaş listeni göstermek için launcher CraftCity sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
+      "capes": "CraftCity pelerinlerini göstermek için launcher CraftCity sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
       "button": "Daha fazla bilgi ve aç",
-      "shares": "Ekran görüntülerini bağlantı olarak paylaşmak için başlatıcı TRS sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
-      "achievements": "Başarımlarını göstermek için launcher TRS sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
-      "cosmetics": "TRS kafa kozmetiklerini göstermek için launcher TRS sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
-      "remote": "Bilgisayarını bu telefondan kontrol etmek için başlatıcı TRS sunucusunda oturum açar. Bu yalnızca sen onay verdikten sonra olur.",
-      "hosting": "CraftingHosting’teki ücretsiz sunucun TRS hesabın üzerinden çalışır. Bunun için TRS hizmetleri gerekir."
+      "shares": "Ekran görüntülerini bağlantı olarak paylaşmak için başlatıcı CraftCity sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
+      "achievements": "Başarımlarını göstermek için launcher CraftCity sunucusuna giriş yapar. Bu yalnızca onay verdiğinde olur.",
+      "cosmetics": "CraftCity kafa kozmetiklerini göstermek için launcher CraftCity sunucusuna giriş yapar. Bu yalnızca sen onay verdikten sonra olur.",
+      "remote": "Bilgisayarını bu telefondan kontrol etmek için başlatıcı CraftCity sunucusunda oturum açar. Bu yalnızca sen onay verdikten sonra olur.",
+      "hosting": "CraftingHosting’teki ücretsiz sunucun CraftCity hesabın üzerinden çalışır. Bunun için CraftCity hizmetleri gerekir."
     },
     "account": {
       "title": "Giriş yapılmış hesap yok",
@@ -3550,14 +3550,14 @@
       "button": "Hesaplara git"
     },
     "banned": {
-      "title": "Hesabın TRS hizmetlerinden yasaklandı",
+      "title": "Hesabın CraftCity hizmetlerinden yasaklandı",
       "text": "Bu yüzden pelerinler ve arkadaşlar kullanılamıyor."
     }
   },
   "trsConsent": {
-    "title": "TRS hizmetleri kullanılsın mı?",
-    "intro": "TRS hizmetleriyle {capes} ve çevrimiçi durumlu bir {friendsList} elde edersin, ayrıca arkadaşlarının sunucusuna katılabilirsin. Bunun için launcher, Minecraft hesabınla TRS sunucusuna ({host}) giriş yapar – tıpkı bir Minecraft sunucusuna katılmak gibi. Sunucu şifreni veya Minecraft token'ını asla almaz.",
-    "capes": "TRS pelerinleri",
+    "title": "CraftCity hizmetleri kullanılsın mı?",
+    "intro": "CraftCity hizmetleriyle {capes} ve çevrimiçi durumlu bir {friendsList} elde edersin, ayrıca arkadaşlarının sunucusuna katılabilirsin. Bunun için launcher, Minecraft hesabınla CraftCity sunucusuna ({host}) giriş yapar – tıpkı bir Minecraft sunucusuna katılmak gibi. Sunucu şifreni veya Minecraft token'ını asla almaz.",
+    "capes": "CraftCity pelerinleri",
     "friendsList": "arkadaş listesi",
     "storedTitle": "Neler saklanır",
     "stored": {
@@ -3566,42 +3566,42 @@
       "friends": "arkadaşlar, istekler ve engellemeler",
       "chat": "sohbet mesajları, gönderdiğin resimler ve şikâyetler – silinene kadar sunucuda şifreli saklanır; şikâyet edilen içerik moderasyon için tutulur",
       "settings": "gizlilik ayarların ve zaman damgaları (giriş, oluşturma)",
-      "sync": "eşitleme açıksa: kendi skinlerin (görseller ve adlar), kendi hazır ayarların ile temanı, vurgu rengini ve dilini – tüm bilgisayarlarında aynı olsunlar diye; TRS Client da modüllerini, HUD düzenlerini ve tuşlarını aynı şekilde eşitler (TRS menüsündeki anahtar)",
+      "sync": "eşitleme açıksa: kendi skinlerin (görseller ve adlar), kendi hazır ayarların ile temanı, vurgu rengini ve dilini – tüm bilgisayarlarında aynı olsunlar diye; CraftCity Client da modüllerini, HUD düzenlerini ve tuşlarını aynı şekilde eşitler (CraftCity menüsündeki anahtar)",
       "presence": "çevrimiçi durumun (launcher açık / oyunda, sürüm ve istersen sunucu) – yalnızca bellekte tutulur, 3 dakika sonra sona erer",
       "shares": "bağlantı olarak paylaştığın ekran görüntüleri – bağlantıya sahip herkese açık, 30 gün sonra otomatik silinir"
     },
-    "footer": "Hizmetleri istediğin zaman {path} bölümünden kapatabilir ve tüm TRS verilerini orada silebilirsin. Onayın olmadan launcher TRS sunucusuna hiçbir şey göndermez.",
+    "footer": "Hizmetleri istediğin zaman {path} bölümünden kapatabilir ve tüm CraftCity verilerini orada silebilirsin. Onayın olmadan launcher CraftCity sunucusuna hiçbir şey göndermez.",
     "settingsPath": "Ayarlar → Gizlilik",
     "readPolicy": "Gizlilik politikasını oku",
     "decline": "Hayır, teşekkürler",
     "wait": "Bir saniye …",
-    "accept": "TRS hizmetlerini kullan",
-    "enabled": "TRS hizmetleri açık."
+    "accept": "CraftCity hizmetlerini kullan",
+    "enabled": "CraftCity hizmetleri açık."
   },
   "trsPrivacy": {
-    "heading": "TRS hizmetleri",
-    "intro": "TRS sunucusu üzerinden pelerinler, arkadaşlar ve çevrimiçi durum.",
+    "heading": "CraftCity hizmetleri",
+    "intro": "CraftCity sunucusu üzerinden pelerinler, arkadaşlar ve çevrimiçi durum.",
     "whatStored": "Neler saklanır?",
     "services": {
-      "title": "TRS hizmetlerini kullan",
-      "description": "Kapalı = launcher TRS sunucusuna hiçbir şey göndermez ve oradan çıkış yapmanı sağlar. TRS Client da oyunda hizmetleri kullanmaz."
+      "title": "CraftCity hizmetlerini kullan",
+      "description": "Kapalı = launcher CraftCity sunucusuna hiçbir şey göndermez ve oradan çıkış yapmanı sağlar. CraftCity Client da oyunda hizmetleri kullanmaz."
     },
     "sync": {
-      "title": "TRS hesabıyla eşitle",
-      "description": "Kendi skinlerini („Skinlerim“), kendi hazır ayarlarını, temayı, vurgu rengini ve dili bu Minecraft hesabını kullandığın tüm bilgisayarlarda aynı tutar. Java ve bellek ayarları bu bilgisayarda kalır. TRS Client kendi ayarlarını (modüller, HUD, tuşlar) TRS menüsündeki kendi anahtarıyla eşitler."
+      "title": "CraftCity hesabıyla eşitle",
+      "description": "Kendi skinlerini („Skinlerim“), kendi hazır ayarlarını, temayı, vurgu rengini ve dili bu Minecraft hesabını kullandığın tüm bilgisayarlarda aynı tutar. Java ve bellek ayarları bu bilgisayarda kalır. CraftCity Client kendi ayarlarını (modüller, HUD, tuşlar) CraftCity menüsündeki kendi anahtarıyla eşitler."
     },
-    "turnedOff": "TRS hizmetleri kapatıldı – launcher artık TRS sunucusuna hiçbir şey göndermiyor.",
+    "turnedOff": "CraftCity hizmetleri kapatıldı – launcher artık CraftCity sunucusuna hiçbir şey göndermiyor.",
     "noAccount": "Bu ayarları değiştirmek için bir Minecraft hesabıyla giriş yap.",
-    "offline": "TRS sunucusuna şu anda ulaşılamıyor.",
+    "offline": "CraftCity sunucusuna şu anda ulaşılamıyor.",
     "loading": "Ayarlar yükleniyor …",
     "perAccount": "Geçerli hesap: {name} – her hesabın kendi ayarları vardır.",
     "badge": {
-      "title": "TRS rozetini göster",
-      "description": "TRS ile oynarken aynı oyundaki diğer TRS oyuncuları adının yanında rozeti görür."
+      "title": "CraftCity rozetini göster",
+      "description": "CraftCity ile oynarken aynı oyundaki diğer CraftCity oyuncuları adının yanında rozeti görür."
     },
     "cape": {
       "title": "Pelerin başkalarına görünür",
-      "description": "Kapalı = TRS pelerinini yalnızca sen görebilirsin."
+      "description": "Kapalı = CraftCity pelerinini yalnızca sen görebilirsin."
     },
     "presence": {
       "title": "Çevrimiçi durum",
@@ -3615,13 +3615,13 @@
       "description": "Arkadaşlar hangi sunucuda oynadığını görebilir ve sana katılabilir."
     },
     "delete": {
-      "title": "Tüm TRS verilerini sil",
-      "description": "TRS hesabını pelerinler, yüklemeler, kodlar, arkadaşlar, çevrimiçi durum ve eşitlenen skinler, hazır ayarlar ve ayarlarla birlikte sunucudan hemen siler. Sonrasında TRS hizmetleri kapatılır. Bu bilgisayardaki skinler ve hazır ayarlar kalır.",
-      "button": "Tüm TRS verilerini sil …",
+      "title": "Tüm CraftCity verilerini sil",
+      "description": "CraftCity hesabını pelerinler, yüklemeler, kodlar, arkadaşlar, çevrimiçi durum ve eşitlenen skinler, hazır ayarlar ve ayarlarla birlikte sunucudan hemen siler. Sonrasında CraftCity hizmetleri kapatılır. Bu bilgisayardaki skinler ve hazır ayarlar kalır.",
+      "button": "Tüm CraftCity verilerini sil …",
       "confirm": "{name} hesabındaki her şey gerçekten silinsin mi? Açılan pelerinler ve arkadaşlar gidecek – bu geri alınamaz.",
       "deleting": "Siliniyor …",
       "confirmButton": "Evet, kalıcı olarak sil",
-      "done": "Bu hesabın tüm TRS verileri silindi. TRS hizmetleri artık kapalı."
+      "done": "Bu hesabın tüm CraftCity verileri silindi. CraftCity hizmetleri artık kapalı."
     },
     "chat": {
       "heading": "Sohbet",
@@ -3635,30 +3635,30 @@
     }
   },
   "trsSync": {
-    "syncing": "TRS hesabınla eşitleniyor …",
-    "offline": "TRS hesabına şu an ulaşılamıyor – eşitleme daha sonra yapılacak",
-    "synced": "TRS hesabınla eşitlendi · {time}",
-    "pending": "Birazdan TRS hesabınla eşitlenecek"
+    "syncing": "CraftCity hesabınla eşitleniyor …",
+    "offline": "CraftCity hesabına şu an ulaşılamıyor – eşitleme daha sonra yapılacak",
+    "synced": "CraftCity hesabınla eşitlendi · {time}",
+    "pending": "Birazdan CraftCity hesabınla eşitlenecek"
   },
   "capes": {
-    "title": "TRS pelerinleri",
+    "title": "CraftCity pelerinleri",
     "wearing": "Giyilen: {name}",
     "redeem": "Kod kullan",
     "upload": "Kendi pelerinini yükle",
-    "intro": "TRS pelerinleri Mojang pelerinlerinden ayrıdır: TRS Client ile oynayan herkes onları görebilir. Mojang pelerinini yukarıda değiştirirsin – ikisi ayrı kalır.",
-    "offline": "TRS sunucusuna şu anda ulaşılamıyor.",
+    "intro": "CraftCity pelerinleri Mojang pelerinlerinden ayrıdır: CraftCity Client ile oynayan herkes onları görebilir. Mojang pelerinini yukarıda değiştirirsin – ikisi ayrı kalır.",
+    "offline": "CraftCity sunucusuna şu anda ulaşılamıyor.",
     "tryOn": "Dene: {name}",
     "tryOnLocked": "{name} – hâlâ kilitli (yine de deneyebilirsin)",
     "locked": "kilitli",
     "animated": "animasyonlu",
     "worn": "giyiliyor",
-    "empty": "Şu anda TRS pelerini yok.",
+    "empty": "Şu anda CraftCity pelerini yok.",
     "selected": {
       "pending": "Ekip onayı bekleniyor – o zamana kadar yalnızca sen görebilirsin.",
       "rejected": "Reddedildi.",
       "rejectedReason": "Reddedildi: {reason}.",
       "lockedCode": "Kilitli – bir kodla açılabilir.",
-      "lockedTeam": "Kilitli – yalnızca TRS ekibi için veya kodla.",
+      "lockedTeam": "Kilitli – yalnızca CraftCity ekibi için veya kodla.",
       "event": "Halloween senin için açıkken ücretsiz. Sonra pelerin sende kalır.",
       "active": "Bu pelerini giyiyorsun.",
       "free": "Serbestçe kullanılabilir – başkaları görsün diye giy.",
@@ -3688,7 +3688,7 @@
     },
     "toasts": {
       "worn": "Giyildi: “{name}”",
-      "removed": "TRS pelerini çıkarıldı",
+      "removed": "CraftCity pelerini çıkarıldı",
       "alreadyOwned": "“{name}” zaten sendeydi.",
       "unlocked": "“{name}” açıldı!",
       "uploaded": "Yüklendi – pelerinin onay bekliyor.",
@@ -3705,7 +3705,7 @@
         "gif": "Animasyonlu GIF veya APNG – kareleri alınır",
         "frames": "Aynı anda birden çok görsel – ad sırasına göre kare olur",
         "sheet": "Hazır bir pelerin dokusu veya sprite sayfası (kareler alt alta)",
-        "studio": "TRS Studio dışa aktarımları – PNG’yi .json dosyasıyla birlikte seç",
+        "studio": "CraftCity Studio dışa aktarımları – PNG’yi .json dosyasıyla birlikte seç",
         "choose": "Dosya seç",
         "loading": "Yükleniyor …"
       },
@@ -3896,11 +3896,11 @@
     },
     "hatDialog": {
       "title": "“{name}” açıldı!",
-      "text": "Şimdi takmak ister misin? TRS Client’ta başında görürsün (üçüncü şahıs), diğer TRS oyuncuları da görür.",
+      "text": "Şimdi takmak ister misin? CraftCity Client’ta başında görürsün (üçüncü şahıs), diğer CraftCity oyuncuları da görür.",
       "wear": "Tak",
       "later": "Sonra",
-      "textPet": "Şimdi yanına alalım mı? TRS Client’ta yanında yürür, diğer TRS oyuncuları da görür.",
-      "textOther": "Şimdi takalım mı? TRS Client’ta (üçüncü şahıs) görürsün, diğer TRS oyuncuları da."
+      "textPet": "Şimdi yanına alalım mı? CraftCity Client’ta yanında yürür, diğer CraftCity oyuncuları da görür.",
+      "textOther": "Şimdi takalım mı? CraftCity Client’ta (üçüncü şahıs) görürsün, diğer CraftCity oyuncuları da."
     },
     "filter": {
       "search": "Pelerinleri ada göre ara",
@@ -3940,15 +3940,15 @@
         "upload": "Oyuncu yüklemesi",
         "event": "Etkinlik pelerini",
         "code": "Kodlu pelerin (çekilişler, ortaklar)",
-        "team": "TRS ekibi pelerini",
-        "free": "Herkes için TRS pelerini",
-        "other": "TRS pelerini"
+        "team": "CraftCity ekibi pelerini",
+        "free": "Herkes için CraftCity pelerini",
+        "other": "CraftCity pelerini"
       }
     }
   },
   "headCosmetics": {
     "title": "Kafa kozmetikleri",
-    "intro": "Başın için 3D eşyalar – TRS Client kullanan herkes görür. Yukarıdaki önizlemede denemek için birine tıkla.",
+    "intro": "Başın için 3D eşyalar – CraftCity Client kullanan herkes görür. Yukarıdaki önizlemede denemek için birine tıkla.",
     "wearing": "Takılı: {name}",
     "worn": "Takılı",
     "locked": "Kilitli",
@@ -3957,21 +3957,21 @@
     "tryOn": "Dene: {name}",
     "tryOnLocked": "Dene: {name} (kilitli)",
     "empty": "Henüz kafa kozmetiği yok.",
-    "offline": "TRS sunucusuna şu anda ulaşılamıyor.",
+    "offline": "CraftCity sunucusuna şu anda ulaşılamıyor.",
     "previewFailed": "Bu eşyanın 3D önizlemesi yüklenemedi.",
     "how": {
       "title": "Nasıl alınır",
       "code": "Bir kod kullan – örneğin etkinliklerde ve çekilişlerde dağıtılır.",
       "achievement": "“{name}” başarımını aç.",
       "achievementAny": "İlgili başarımı aç.",
-      "team": "Yalnızca TRS ekibi için.",
+      "team": "Yalnızca CraftCity ekibi için.",
       "event": "Etkinlik senin için açıkken ücretsiz. Sonra sende kalır.",
       "eventEnded": "Etkinlik bitti – bu parça şu anda ücretsiz değil.",
       "other": "Şu anda mevcut değil."
     },
     "selected": {
       "owned": "Açıldı – başkalarının oyunda görmesi için tak.",
-      "worn": "Başında – TRS Client kullanan herkes görür.",
+      "worn": "Başında – CraftCity Client kullanan herkes görür.",
       "noPreview": "3D önizleme yalnızca oyunda var."
     },
     "actions": {
@@ -3991,7 +3991,7 @@
       "intro": "Şapkanın yanında başının etrafında uçar. Önizleme şapkayı, yoldaşı ve pelerini birlikte gösterir.",
       "empty": "Henüz yoldaş yok.",
       "wearing": "Yoldaş: {name}",
-      "selectedWorn": "Seninle uçuyor – TRS Client kullanan herkes görür.",
+      "selectedWorn": "Seninle uçuyor – CraftCity Client kullanan herkes görür.",
       "toasts": {
         "on": "“{name}” seninle uçuyor",
         "off": "Yoldaş çıkarıldı"
@@ -3999,11 +3999,11 @@
     },
     "pet": {
       "title": "Yerdeki yoldaşlar",
-      "intro": "Yanında yürür – TRS Client kullanan herkes onu görür. Önizleme onu karakterinin yanında gösterir.",
+      "intro": "Yanında yürür – CraftCity Client kullanan herkes onu görür. Önizleme onu karakterinin yanında gösterir.",
       "creatorHint": "Creator evcil hayvanı: hayranlar onu creator'ın kodlarıyla alır, creator'ın kendisi hayran sayısına göre daha fazlasıyla dolaşır (10'dan itibaren iki, 100'den üç, 1000'den dört).",
       "empty": "Henüz yerde yoldaş yok.",
       "wearing": "Yanında: {name}",
-      "selectedWorn": "Yanında yürür – TRS Client kullanan herkes onu görür.",
+      "selectedWorn": "Yanında yürür – CraftCity Client kullanan herkes onu görür.",
       "toasts": {
         "on": "“{name}” artık yanında yürüyor",
         "off": "Yerdeki yoldaş gönderildi"
@@ -4068,7 +4068,7 @@
       "share": "Paylaş",
       "sharing": "Paylaşılıyor…",
       "allHaveIt": "Tüm arkadaşlarında bu pelerin ya da onun için bir teklif zaten var.",
-      "noFriends": "Henüz TRS arkadaşın yok.",
+      "noFriends": "Henüz CraftCity arkadaşın yok.",
       "full": "Bu pelerin zaten en fazla {limit} oyuncuyla paylaşıldı.",
       "holders": "Paylaşılanlar",
       "cascade": "Bir pelerini geri alırsan, o oyuncunun verdiği herkes de onu kaybeder."
@@ -4110,8 +4110,8 @@
   },
   "friends": {
     "list": {
-      "usesTrs": "TRS kullanıyor",
-      "capeOf": "TRS pelerini: {name}",
+      "usesTrs": "CraftCity kullanıyor",
+      "capeOf": "CraftCity pelerini: {name}",
       "moreActions": "Diğer işlemler: {name}",
       "block": "Engelle",
       "reportCape": "Pelerini bildir"
@@ -4128,7 +4128,7 @@
       "withdraw": "Geri çek"
     },
     "blocked": {
-      "hint": "Engellenen oyuncular seni bulamaz, sana istek gönderemez ve TRS rozetini veya pelerinini göremez. Bundan haberdar edilmezler.",
+      "hint": "Engellenen oyuncular seni bulamaz, sana istek gönderemez ve CraftCity rozetini veya pelerinini göremez. Bundan haberdar edilmezler.",
       "since": "Tarih: {date}",
       "unblock": "Engeli kaldır",
       "empty": "Engellenen kimse yok"
@@ -4136,7 +4136,7 @@
     "addDialog": {
       "nameLabel": "Minecraft adı",
       "placeholder": "ör. Theredstonee",
-      "hint": "Arkadaşının TRS Launcher'ı TRS hizmetleriyle en az bir kez kullanmış olması gerekir.",
+      "hint": "Arkadaşının CraftCity Client'ı CraftCity hizmetleriyle en az bir kez kullanmış olması gerekir.",
       "sending": "Gönderiliyor …",
       "send": "İstek gönder"
     },
@@ -4146,7 +4146,7 @@
     },
     "report": {
       "title": "Pelerini bildir",
-      "text": "Bu oyuncunun yüklediği pelerin TRS ekibine bildirilecek: {name}.",
+      "text": "Bu oyuncunun yüklediği pelerin CraftCity ekibine bildirilecek: {name}.",
       "reason": "Sebep",
       "reasons": {
         "inappropriate": "Uygunsuz",
@@ -4518,7 +4518,7 @@
     "picker": {
       "title": "Ön ayarlar",
       "manage": "Ön ayarları yönet",
-      "vanillaBoost": "Vanilla bunu zaten TRS optimizasyonuyla alıyor",
+      "vanillaBoost": "Vanilla bunu zaten CraftCity optimizasyonuyla alıyor",
       "needsLoader": "Modlar bir mod yükleyicisi gerektirir – vanilla örnekte yalnızca kaynak paketleri ve gölgelendiriciler yüklenir.",
       "useFabric": "Fabric kullan",
       "nvidiumShaders": "Shader'larla birlikte kullanılamaz"
@@ -4559,7 +4559,7 @@
       "needsLoader": "{title} bir mod yükleyicisi gerektirir",
       "failed": "{title} indirilemedi",
       "swapped": "{other} ile çalışan bir sürümle değiştirildi",
-      "bundled": "TRS Client’a yerleşik – ayrıca kurulmaz"
+      "bundled": "CraftCity Client’a yerleşik – ayrıca kurulmaz"
     },
     "status": {
       "installed": "Yüklendi",
@@ -4567,7 +4567,7 @@
       "duplicate": "Dahil",
       "skipped": "Atlandı",
       "swapped": "Değiştirildi",
-      "bundled": "TRS Client’ta"
+      "bundled": "CraftCity Client’ta"
     },
     "task": {
       "title": "{name} için ön ayarlar",
@@ -4603,7 +4603,7 @@
         "zoom": "{a} ve {b} ikisi de aynı tuşla yakınlaştırır.",
         "nvidium": "{a} ve {b} birlikte çalışmaz – Nvidium gölgelendiricilerle kullanılamaz.",
         "declared": "{a}, {b} ile birlikte çalışmaz (modun kendi bilgisine göre).",
-        "trsClient": "{a}, TRS Client ile birlikte çalışmaz."
+        "trsClient": "{a}, CraftCity Client ile birlikte çalışmaz."
       },
       "loadMore": "Daha fazla yükle",
       "saved": "“{name}” kaydedildi",
@@ -4617,7 +4617,7 @@
       "deleted": "“{name}” silindi",
       "imported": "“{name}” içe aktarıldı",
       "emptyPreset": "Henüz proje yok",
-      "builtinHint": "TRS ön ayarlarını başlatıcı güncel tutar. Yeni örnekler için istediğin zaman açıp kapatabilirsin.",
+      "builtinHint": "CraftCity ön ayarlarını başlatıcı güncel tutar. Yeni örnekler için istediğin zaman açıp kapatabilirsin.",
       "confirmDelete": "Gerçekten silinsin mi?",
       "moveUp": "Yukarı taşı",
       "moveDown": "Aşağı taşı",
@@ -4719,12 +4719,12 @@
       "source": {
         "instance": "Örneğim",
         "modpack": "Modpack",
-        "code": "TRS kodu"
+        "code": "CraftCity kodu"
       },
       "instanceHint": "Bir örnek seç – modları, kaynak paketleri ve gölgelendiricileri listelenir.",
       "searchPack": "Modpack ara",
       "packHint": "Yalnızca en yeni sürümün mod listesi okunur – hiçbir şey kurulmaz.",
-      "codeHint": "TRS Launcher ile paylaşılan bir paketin kodunu gir.",
+      "codeHint": "CraftCity Client ile paylaşılan bir paketin kodunu gir.",
       "codeLabel": "Paket kodu",
       "read": "Oku",
       "reading": "İçerik okunuyor …",
@@ -4950,7 +4950,7 @@
       "warn": "Uyarılar",
       "info": "Bilgi",
       "debug": "Hata ayıklama",
-      "trs": "TRS",
+      "trs": "CraftCity",
       "chat": "Sohbet"
     },
     "expandAll": "Tüm yığın izlerini aç",
@@ -4974,7 +4974,7 @@
     "loading": "Yükleniyor …",
     "shortcut": "Aramak için Ctrl+F",
     "sourceFilter": "Yalnızca şu satırlar",
-    "trsHint": "Yalnızca TRS Client satırları",
+    "trsHint": "Yalnızca CraftCity Client satırları",
     "chatHint": "Yalnızca sohbet mesajları",
     "allHint": "Yeniden her şeyi göster",
     "nothingSelected": "Seviye seçilmedi – yukarıdaki düğmelerden birine tıkla."
@@ -5355,7 +5355,7 @@
       "address": "Sunucu adresi",
       "name": "Etiket (isteğe bağlı)",
       "namePlaceholder": "ör. Survival",
-      "hint": "TRS sunucusu, sunucunun simgesini ve oyuncu sayısını kendisi kontrol eder – arkadaşlarının IP adresleri ondan gizli kalır.",
+      "hint": "CraftCity sunucusu, sunucunun simgesini ve oyuncu sayısını kendisi kontrol eder – arkadaşlarının IP adresleri ondan gizli kalır.",
       "invalidAddress": "Lütfen geçerli bir sunucu adresi gir (ana bilgisayar adı veya IPv4, isteğe bağlı olarak :port ile).",
       "failed": "Davet gönderilemedi.",
       "send": "Davet gönder",
@@ -5397,7 +5397,7 @@
       "alreadyStarting": "{instance} zaten başlıyor.",
       "starting": "{instance} başlatılıyor ve “{world}” dünyasına katılınıyor …",
       "handedOver": "Oyun “{world}” dünyasına katılıyor.",
-      "clientTooOld": "Bu kurulumun TRS Client sürümü paylaşılan dünyalar için çok eski. Güncellenmesi için bir kez normal başlat, sonra tekrar katıl.",
+      "clientTooOld": "Bu kurulumun CraftCity Client sürümü paylaşılan dünyalar için çok eski. Güncellenmesi için bir kez normal başlat, sonra tekrar katıl.",
       "notPickedUp": "Oyun dünyayı zamanında almadı. Lütfen tekrar katıl.",
       "inviteTitle": "{name} seni dünyasına davet ediyor",
       "accepted": "{host} seni içeri aldı – oyun başlıyor …",
@@ -5407,9 +5407,9 @@
       "banned": "{world} dünyasından yasaklandın.",
       "chooseTitle": "Hangi kurulumla katılınsın?",
       "chooseText": "“{world}” Minecraft {version} ile çalışıyor. Kurulum başlar ve doğrudan dünyaya katılır.",
-      "noMatch": "Kurulumlarının hiçbiri TRS Client ile {version} çalıştırmıyor. Bir tane oluştur – hemen olur.",
+      "noMatch": "Kurulumlarının hiçbiri CraftCity Client ile {version} çalıştırmıyor. Bir tane oluştur – hemen olur.",
       "createInstance": "Yeni kurulum",
-      "withClient": "TRS Client ile",
+      "withClient": "CraftCity Client ile",
       "createAndJoin": "Oluştur ve katıl",
       "friendsWorlds": "Arkadaşların dünyaları",
       "refresh": "Yenile",
@@ -5427,7 +5427,7 @@
         "spectator": "İzleyici"
       },
       "emptyTitle": "Açık dünya yok",
-      "emptyText": "Bir arkadaşın tek oyunculu dünyasını TRS Client içinde açtığında burada canlı görünür.",
+      "emptyText": "Bir arkadaşın tek oyunculu dünyasını CraftCity Client içinde açtığında burada canlı görünür.",
       "joinWithCode": "Kodla katıl",
       "codeHint": "K7Q-M2X gibi bir kodun mu var? İçeri girip girmeyeceğine ev sahibi karar verir.",
       "players": "Oyuncular",
@@ -5438,14 +5438,14 @@
       },
       "manageInGame": "Oyuncuları davet etme, içeri alma ve atma oyunda yapılır: duraklatma menüsü → Dünyayı paylaş.",
       "howTitle": "Birlikte oyna",
-      "howHost": "Ev sahipliği için dünyanı TRS Client içinde aç: duraklatma menüsü → Dünyayı paylaş. Davet ettiğin arkadaşlar hemen girer, diğerleri kodunla istek gönderir.",
-      "privacyNote": "Doğrudan bağlantıda sen ve diğer oyuncular birbirinizin IP adresini görürsünüz. Bu çalışmazsa oyun verileri TRS aktarıcısı üzerinden geçer.",
+      "howHost": "Ev sahipliği için dünyanı CraftCity Client içinde aç: duraklatma menüsü → Dünyayı paylaş. Davet ettiğin arkadaşlar hemen girer, diğerleri kodunla istek gönderir.",
+      "privacyNote": "Doğrudan bağlantıda sen ve diğer oyuncular birbirinizin IP adresini görürsünüz. Bu çalışmazsa oyun verileri CraftCity aktarıcısı üzerinden geçer.",
       "mods": {
         "title": "\"{world}\" dünyasına katıl",
         "intro": "{host}, {version} için {count} mod paylaşıyor ({required} zorunlu). Nasıl katılmak istediğini seç.",
         "loading": "Mod listesi yükleniyor…",
         "modeNew": "Yeni kurulum oluştur",
-        "modeNewHint": "TRS Client ve bu dünyanın modlarıyla {version}.",
+        "modeNewHint": "CraftCity Client ve bu dünyanın modlarıyla {version}.",
         "modeCopy": "Mevcut kurulumu tamamla (kopya olarak, orijinal kalır)",
         "modeCopyHint": "Kurulumu kopyalar ve yalnızca eksik modları ekler.",
         "modeNone": "Modsuz katıl",
@@ -5533,7 +5533,7 @@
         "share": "Paylaşılan resmi bildir",
         "pack": "Modpack’i bildir"
       },
-      "intro": "Şikâyet edilen: {name}. TRS ekibi her şikâyeti inceler.",
+      "intro": "Şikâyet edilen: {name}. CraftCity ekibi her şikâyeti inceler.",
       "reason": "Sebep",
       "reasons": {
         "insult_hate": "Hakaret / nefret",
@@ -5621,7 +5621,7 @@
       "social_ban": "Arkadaşlık isteği, yeni grup, davet, dünya kartı veya pelerin teklifi yok. Mevcut arkadaşların ve sohbetlerin kalır.",
       "upload_ban": "Pelerin veya kozmetik yükleyemezsin. Mevcut yüklemeler kalır.",
       "hosting_ban": "Arkadaşlarla dünya açamaz veya dünyalara katılamazsın.",
-      "account_ban": "TRS’nin tüm çevrim içi özellikleri engellendi: sohbet, arkadaşlar, pelerinler, rozet ve dünyalar."
+      "account_ban": "CraftCity’nin tüm çevrim içi özellikleri engellendi: sohbet, arkadaşlar, pelerinler, rozet ve dünyalar."
     },
     "reasons": {
       "spam": "Spam",
@@ -5653,7 +5653,7 @@
       "social_ban": "Sosyal özellikler senin için engellendi",
       "upload_ban": "Yüklemeler senin için engellendi",
       "hosting_ban": "Dünya barındırma senin için engellendi",
-      "account_ban": "Hesabın TRS hizmetlerinden yasaklandı",
+      "account_ban": "Hesabın CraftCity hizmetlerinden yasaklandı",
       "reason": "Gerekçe: {reason}"
     },
     "banner": {
@@ -5664,12 +5664,12 @@
     },
     "dialog": {
       "title": "Cezalarım",
-      "subtitle": "TRS hesabı {name}",
+      "subtitle": "CraftCity hesabı {name}",
       "active": "Etkin",
       "past": "Geçmiş",
       "noneActive": "Etkin cezan yok.",
       "nonePast": "Geçmiş ceza yok.",
-      "noneHint": "Her şey yolunda – TRS topluluğunu dostça tuttuğun için teşekkürler.",
+      "noneHint": "Her şey yolunda – CraftCity topluluğunu dostça tuttuğun için teşekkürler.",
       "reason": "Gerekçe",
       "since": "Başlangıç",
       "footer": "Biten cezalar bitişlerinden iki yıl sonra silinir. Her etkin cezaya bir kez itiraz edebilirsin – ekip burada yanıtlar."
@@ -5709,8 +5709,8 @@
   },
   "team": {
     "title": "Moderasyon",
-    "subtitle": "TRS hizmetlerinin ekip alanı",
-    "notStaff": "Bu alan yalnızca TRS ekibi içindir.",
+    "subtitle": "CraftCity hizmetlerinin ekip alanı",
+    "notStaff": "Bu alan yalnızca CraftCity ekibi içindir.",
     "roles": {
       "admin": "Admin",
       "moderator": "Moderatör",
@@ -5840,7 +5840,7 @@
       "until": "{date} tarihine kadar",
       "confirmLead": "{name} cezalandırılmadan önce her şeyi kontrol et:",
       "playerSees": "Oyuncu bitiş ve açık gerekçeyle “{kind}” bildirimi alır – iç notu ve adını asla görmez – ve bir kez itiraz edebilir.",
-      "banWarning": "Hesap yasağı tüm oturumları hemen bitirir ve TRS’nin tüm çevrim içi özelliklerini engeller.",
+      "banWarning": "Hesap yasağı tüm oturumları hemen bitirir ve CraftCity’nin tüm çevrim içi özelliklerini engeller.",
       "review": "Kontrol et",
       "submit": "Ceza ver",
       "created": "Ceza verildi.",
@@ -5994,7 +5994,7 @@
       "title": "Oyuncu dosyası",
       "back": "Tüm oyuncular",
       "unknown": "Bilinmeyen oyuncu",
-      "unknownHint": "Bu oyuncu TRS hizmetlerini hiç kullanmadı. Yine de önceden ceza verebilirsin.",
+      "unknownHint": "Bu oyuncu CraftCity hizmetlerini hiç kullanmadı. Yine de önceden ceza verebilirsin.",
       "newSanction": "Yeni ceza",
       "banned": "Yasaklı",
       "firstLogin": "İlk giriş",
@@ -6147,8 +6147,8 @@
       "blog_publish": "Blog yazılarını yayınlama, zamanlama ve yayından kaldırma",
       "events_manage": "Etkinlikleri yönet",
       "featured_manage": "Öne çıkan mod paketlerini yönet",
-      "serverrules_bypass": "Sunucunun engellediği TRS Client özelliklerini yine de kullan (oyunda onaydan sonra)",
-      "previews_access": "Önizleme sürümleri: Başlatıcının ve TRS Client'ın önizleme sürümlerini Partner içerik üreticileri gibi indir"
+      "serverrules_bypass": "Sunucunun engellediği CraftCity Client özelliklerini yine de kullan (oyunda onaydan sonra)",
+      "previews_access": "Önizleme sürümleri: Başlatıcının ve CraftCity Client'ın önizleme sürümlerini Partner içerik üreticileri gibi indir"
     },
     "creators": {
       "pets": {
@@ -6200,8 +6200,8 @@
       "generated": "Durum: {time}",
       "definitions": "Nasıl sayıyoruz",
       "defFans": "Yeni hayranlar: o gün (UTC) başlayan destekler. Toplam hayran: mevcut destekçiler.",
-      "defNewPlayers": "Yeni oyuncular: TRS hesabı, bu içerik üreticinin bir kodunu ilk kullanmalarından en fazla {hours} saat önce açılmış hayranlar.",
-      "defActivity": "Çevrimiçi: TRS Launcher açık veya oyun çalışıyor; Oynadı: oyunda. Son 7 veya 30 günde etkin olan mevcut hayranlar sayılır.",
+      "defNewPlayers": "Yeni oyuncular: CraftCity hesabı, bu içerik üreticinin bir kodunu ilk kullanmalarından en fazla {hours} saat önce açılmış hayranlar.",
+      "defActivity": "Çevrimiçi: CraftCity Client açık veya oyun çalışıyor; Oynadı: oyunda. Son 7 veya 30 günde etkin olan mevcut hayranlar sayılır.",
       "activitySince": "Günlük etkinlik {date} tarihinden beri kaydediliyor – önceki günler boş kalır.",
       "activityNever": "Günlük etkinlik henüz kaydedilmiyor.",
       "noPet": "Henüz kendi evcil hayvanı yok.",
@@ -6247,37 +6247,37 @@
     }
   },
   "trsChoice": {
-    "title": "TRS Client",
-    "with": "TRS Client ile",
+    "title": "CraftCity Client",
+    "with": "CraftCity Client ile",
     "withHint": "Oyunda HUD, yakınlaştırma, mini harita, pelerinler ve arkadaşlar.",
-    "without": "TRS Client olmadan",
+    "without": "CraftCity Client olmadan",
     "withoutHint": "Paket, yazarının oluşturduğu gibi kalır.",
     "recommended": "Önerilen",
     "later": "Bunu istediğin zaman örnek ayarlarından değiştirebilirsin.",
     "checking": "Paket kontrol ediliyor …",
     "previewFailed": "Paket önceden kontrol edilemedi – yine de seçebilirsin.",
-    "unsupported": "{loader} {version} için TRS Client yok – örnek onsuz başlar.",
-    "conflicts": "{list} içeriyor – TRS Client ile çakışıyor (başka bir istemci, kendi mini haritası veya HUD). Bu yüzden “olmadan” önceden seçili.",
-    "zoom": "{list} kendi yakınlaştırmasını getiriyor – TRS yakınlaştırmasını oyunda kapatabilirsin.",
+    "unsupported": "{loader} {version} için CraftCity Client yok – örnek onsuz başlar.",
+    "conflicts": "{list} içeriyor – CraftCity Client ile çakışıyor (başka bir istemci, kendi mini haritası veya HUD). Bu yüzden “olmadan” önceden seçili.",
+    "zoom": "{list} kendi yakınlaştırmasını getiriyor – CraftCity yakınlaştırmasını oyunda kapatabilirsin.",
     "install": {
       "title": "Modpack yükle",
       "details": "Minecraft {version} · {loader}"
     },
     "import": {
-      "title": "Modlu örneklerde TRS Client",
+      "title": "Modlu örneklerde CraftCity Client",
       "intro": "Aşağıdaki her içe aktarma için geçerli – örnek başına istisna yapılabilir.",
-      "exceptWithout": "Bunu TRS Client olmadan içe aktar",
-      "exceptWith": "Bunu TRS Client ile içe aktar",
+      "exceptWithout": "Bunu CraftCity Client olmadan içe aktar",
+      "exceptWith": "Bunu CraftCity Client ile içe aktar",
       "found": "{list} bulundu",
-      "unsupported": "{loader} {version} için TRS Client yok",
+      "unsupported": "{loader} {version} için CraftCity Client yok",
       "pack": "“{name}” içe aktar"
     },
     "settings": {
-      "label": "Modpacklerde TRS Client",
+      "label": "Modpacklerde CraftCity Client",
       "hint": "Bir modpack veya modlu bir örnek yüklenirken ya da içe aktarılırken. Paketsiz yeni örnekler etkilenmez.",
       "ask": "Her zaman sor",
-      "always": "Her zaman TRS Client ile",
-      "never": "Her zaman TRS Client olmadan"
+      "always": "Her zaman CraftCity Client ile",
+      "never": "Her zaman CraftCity Client olmadan"
     }
   },
   "shareLink": {
@@ -6285,7 +6285,7 @@
     "shareTitle": "Bu ekran görüntüsünü yükler ve herkese açık bir bağlantı kopyalar (30 gün geçerli)",
     "sharing": "Paylaşılıyor …",
     "myShares": "Paylaştığım resimler",
-    "needConsent": "Bağlantı paylaşmak TRS hizmetlerini gerektirir – kapalılar.",
+    "needConsent": "Bağlantı paylaşmak CraftCity hizmetlerini gerektirir – kapalılar.",
     "turnOn": "Aç",
     "needAccount": "Bağlantı paylaşmak için önce Minecraft hesabınla giriş yap.",
     "open": "Aç",
@@ -6308,14 +6308,14 @@
     },
     "deleteDialog": {
       "title": "Bağlantı silinsin mi?",
-      "text": "Resim TRS sunucusundan kaldırılır ve bağlantı çalışmaz. Bu bilgisayardaki ekran görüntün kalır."
+      "text": "Resim CraftCity sunucusundan kaldırılır ve bağlantı çalışmaz. Bu bilgisayardaki ekran görüntün kalır."
     }
   },
   "websiteLogin": {
     "title": "Web sitesi",
-    "description": "{host} üzerinde TRS Launcher (kodu burada onaylayarak) veya Microsoft ile oturum açarsın – ekip başvuruları ve ekip üyeleri için tam ekip alanı için.",
+    "description": "{host} üzerinde CraftCity Client (kodu burada onaylayarak) veya Microsoft ile oturum açarsın – ekip başvuruları ve ekip üyeleri için tam ekip alanı için.",
     "button": "Web sitesinde oturum aç",
-    "hint": "Web sitesinde “TRS Launcher”ı seç ve kodu burada onayla.",
+    "hint": "Web sitesinde “CraftCity Client”ı seç ve kodu burada onayla.",
     "open": "Web sitesini aç"
   },
   "applications": {
@@ -6350,7 +6350,7 @@
     },
     "dialog": {
       "title": "Başvurularım",
-      "subtitle": "TRS ekibine başvurular, durum ve yanıtla",
+      "subtitle": "CraftCity ekibine başvurular, durum ve yanıtla",
       "none": "Henüz başvurmadın.",
       "noneHint": "Açık pozisyonlar ve başvuru formu web sitesinde.",
       "sent": "{date} gönderildi",
@@ -6369,7 +6369,7 @@
     }
   },
   "packs": {
-    "needsTrs": "Modpack paylaşmak için TRS hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç.",
+    "needsTrs": "Modpack paylaşmak için CraftCity hizmetleri gerekir – Ayarlar → Gizlilik bölümünden aç.",
     "expiry": {
       "never": "Süresi dolmaz",
       "until": "{date} tarihine kadar geçerli"
@@ -6399,7 +6399,7 @@
     },
     "send": {
       "title": "Arkadaşlara gönder",
-      "noFriends": "Henüz TRS arkadaşın yok.",
+      "noFriends": "Henüz CraftCity arkadaşın yok.",
       "search": "Arkadaş ara",
       "sent": "Gönderildi",
       "sending": "Gönderiliyor …",
@@ -6414,11 +6414,11 @@
       "openPage": "Sayfayı aç",
       "open": "Kodla modpack",
       "title": "Kodla modpack yükle",
-      "intro": "Kodu gir (TRS-XXXX-XXXX) ya da seninle paylaşılan bağlantıyı yapıştır.",
+      "intro": "Kodu gir (CraftCity-XXXX-XXXX) ya da seninle paylaşılan bağlantıyı yapıştır.",
       "check": "Kontrol et",
       "checking": "Kontrol ediliyor …",
       "loadingHint": "Paket indiriliyor ve kontrol ediliyor – bu biraz sürebilir.",
-      "invalid": "Bu bir modpack kodu değil. Şöyle görünür: TRS-XXXX-XXXX.",
+      "invalid": "Bu bir modpack kodu değil. Şöyle görünür: CraftCity-XXXX-XXXX.",
       "by": "{name} tarafından",
       "mods": "Modrinth’ten {n} mod | Modrinth’ten {n} mod",
       "files": "{n} ayar veya başka dosya | {n} ayar ve başka dosya",
@@ -6438,7 +6438,7 @@
       "modeUpdateHint": "Kod aynı kalır – yükleyen herkes güncelleme alır.",
       "modeNew": "Yeni paket olarak paylaş (yeni kod)",
       "included": "Dahil (mod listesi ve ayarlar)",
-      "hint": "Modrinth’te olan modlar sadece liste olarak eklenir; geri kalanı kopyalanır ({size}). Dünyalar, günlükler ve TRS Client dosyaların asla eklenmez. En fazla 1 GB.",
+      "hint": "Modrinth’te olan modlar sadece liste olarak eklenir; geri kalanı kopyalanır ({size}). Dünyalar, günlükler ve CraftCity Client dosyaların asla eklenmez. En fazla 1 GB.",
       "ownJarsIntro": "Bu dosya Modrinth’te yok ve pakete kopyalanacak: | Bu dosyalar Modrinth’te yok ve pakete kopyalanacak:",
       "ownJarsHint": "Sadece dağıtmana izin verilen modları paylaş. Paketi yükleyen herkes bir uyarı görür.",
       "ownJarsConfirm": "Bu dosyalarla paylaş",
@@ -6490,20 +6490,20 @@
       "fixed": "{version} sürümünde düzeltildi",
       "teamComment": "Ekipten {name} yanıt verdi",
       "teamCommentText": "{name} (ekip): {text}",
-      "team": "TRS ekibi",
+      "team": "CraftCity ekibi",
       "merged": "#{number} {title} ile birleştirildi",
       "view": "Görüntüle"
     }
   },
   "webLogin": {
     "title": "Web sitesinde oturum aç",
-    "needsServices": "Web sitesinde oturum açmak TRS hizmetlerini kullanır. Önce bunları aç – iznin olmadan launcher TRS sunucusuna hiçbir şey göndermez.",
-    "enableServices": "TRS hizmetlerini aç",
-    "codeIntro": "{host} üzerinde “TRS Launcher”ı seç – site bir kod gösterir. Kodu buraya yaz:",
+    "needsServices": "Web sitesinde oturum açmak CraftCity hizmetlerini kullanır. Önce bunları aç – iznin olmadan launcher CraftCity sunucusuna hiçbir şey göndermez.",
+    "enableServices": "CraftCity hizmetlerini aç",
+    "codeIntro": "{host} üzerinde “CraftCity Client”ı seç – site bir kod gösterir. Kodu buraya yaz:",
     "codeLabel": "Siteden gelen kod",
     "invalidCode": "Sitedeki 6 karakterlik kodu gir (ör. K7Q-2MX).",
     "openWebsite": "{host} adresini tarayıcıda aç",
-    "question": "Biri TRS hesabınla {site} üzerinde oturum açmak istiyor.",
+    "question": "Biri CraftCity hesabınla {site} üzerinde oturum açmak istiyor.",
     "codeHeading": "Kod",
     "compare": "Tarayıcın tam olarak bu kodu mu gösteriyor?",
     "site": "Web sitesi",
@@ -6513,8 +6513,8 @@
     "expires": "{time} içinde sona erer",
     "account": "Şu hesapla oturum aç",
     "activeAccount": "etkin",
-    "otherAccounts": "Yalnızca TRS hizmetlerinde oturumu açık hesaplar listelenir.",
-    "warning": "Yalnızca az önce {site} üzerinde “TRS Launcher ile oturum aç”ı kendin seçtiysen ve orada aynı kod görünüyorsa onayla. Birinin sana gönderdiği bir kodu asla onaylama.",
+    "otherAccounts": "Yalnızca CraftCity hizmetlerinde oturumu açık hesaplar listelenir.",
+    "warning": "Yalnızca az önce {site} üzerinde “CraftCity Client ile oturum aç”ı kendin seçtiysen ve orada aynı kod görünüyorsa onayla. Birinin sana gönderdiği bir kodu asla onaylama.",
     "done": "Onaylandı – {name} artık web sitesinde oturum açtı.",
     "doneToast": "{site} üzerinde oturum açıldı",
     "doneHint": "Tarayıcına geri dönebilirsin.",
@@ -6576,7 +6576,7 @@
       "emote": "Ödül: “{name}” ifadesi",
       "wearNow": "Şimdi giy",
       "whereEmote": "Nerede?",
-      "emoteHint": "“{name}”, TRS Client içindeki ifade çarkında (varsayılan tuş G)."
+      "emoteHint": "“{name}”, CraftCity Client içindeki ifade çarkında (varsayılan tuş G)."
     },
     "toast": {
       "title": "Başarım açıldı!",
@@ -6588,7 +6588,7 @@
       "title": "{name} adlı oyuncunun başarımları",
       "subtitle": "Arkadaşının açtıkları – gizli başarımlar sen de açana kadar gizli kalır.",
       "back": "Arkadaşlara dön",
-      "unavailable": "Başarımları yalnızca arkadaşlar görebilir – ya da TRS sunucusuna şu an ulaşılamıyor.",
+      "unavailable": "Başarımları yalnızca arkadaşlar görebilir – ya da CraftCity sunucusuna şu an ulaşılamıyor.",
       "unlockedCount": "{n} başarım | {n} başarım",
       "none": "{name} henüz hiç başarım açmadı.",
       "viewAll": "Tüm başarımları göster",
@@ -6605,7 +6605,7 @@
   },
   "docs": {
     "open": "Yardım ve belgeler",
-    "paletteSubtitle": "Web sitesinde başlatıcı ve TRS Client rehberleri",
+    "paletteSubtitle": "Web sitesinde başlatıcı ve CraftCity Client rehberleri",
     "moreHelp": "Daha fazla yardım",
     "logs": "Günlükler hakkında yardım",
     "java": "Java rehberi",
@@ -6716,7 +6716,7 @@
     "start": {
       "title": "Suçlu modu bul",
       "intro": "Başlatıcı {name} içinde sorununun arkasındaki modu arar:",
-      "stepHalf": "Her turda şüpheli modların yaklaşık yarısı kapatılır. Modlar ve ihtiyaç duydukları kütüphaneler birlikte kalır; TRS Client ve yükleyici kütüphanelerine hiç dokunulmaz.",
+      "stepHalf": "Her turda şüpheli modların yaklaşık yarısı kapatılır. Modlar ve ihtiyaç duydukları kütüphaneler birlikte kalır; CraftCity Client ve yükleyici kütüphanelerine hiç dokunulmaz.",
       "stepAsk": "Oyunu başlatır ve sorunun hâlâ olup olmadığını söylersin. Çökme otomatik algılanır.",
       "stepKeep": "Birkaç turdan sonra tek bir mod kalır – onu kapatabilir veya aramaya devam edebilirsin.",
       "stepRestore": "Sonunda veya iptal edince tüm modlar tam olarak eski haline getirilir – başlatıcı arada kapansa bile.",
@@ -6774,8 +6774,8 @@
     "friends": {
       "title": "Çevrimiçi arkadaşlar",
       "offline": "{count} arkadaş çevrimdışı | {count} arkadaş çevrimdışı",
-      "offTitle": "TRS hizmetleri kapalı",
-      "offText": "Arkadaşlarını burada görmek için normal görünümde TRS hizmetlerini aç.",
+      "offTitle": "CraftCity hizmetleri kapalı",
+      "offText": "Arkadaşlarını burada görmek için normal görünümde CraftCity hizmetlerini aç.",
       "noneOnline": "Şu anda hiçbir arkadaşın çevrimiçi değil.",
       "joinNamed": "{name} ile {server} sunucusuna katıl"
     },
@@ -6817,7 +6817,7 @@
     "pickFirst": "Önce bir klasör seç.",
     "currentFolder": "Geçerli klasör",
     "newFolder": "Yeni klasör",
-    "newFolderPlaceholder": "ör. D:\\Oyunlar\\TRS-Launcher",
+    "newFolderPlaceholder": "ör. D:\\Oyunlar\\CraftCity Client",
     "browse": "Gözat…",
     "emptyHint": "Boş ya da yeni bir klasör seç. İçinde zaten dosyalar varsa, içine bir alt klasör oluşturulur.",
     "size": "Boyut",
@@ -6875,7 +6875,7 @@
     "analyzing": "Hangi modların sunucuya ait olduğu kontrol ediliyor …",
     "unsupported": "Minecraft {version} için resmi bir sunucu yok.",
     "offline": "Modrinth ve CurseForge'a ulaşılamadı – modlar yalnızca kendi dosyalarındaki bilgilere göre sınıflandırıldı. Dışa aktarmadan önce listeyi kontrol et.",
-    "defaultMotd": "{name} – bir TRS Launcher sunucusu",
+    "defaultMotd": "{name} – bir CraftCity Client sunucusu",
     "mods": {
       "title": "Modlar",
       "summary": "Sunucuda {on} · dışarıda {off}",
@@ -6885,7 +6885,7 @@
       "server": "Sunucuda ({count})",
       "leftOut": "Dışarıda bırakılan ({count})",
       "empty": "Yok",
-      "trsLocked": "TRS Client yalnızca oyunda çalışır ve asla sunucuya konmaz.",
+      "trsLocked": "CraftCity Client yalnızca oyunda çalışır ve asla sunucuya konmaz.",
       "unknownHint": "{count} mod nerede çalıştığını belirtmiyor (\"?\" ile işaretli). Güvenlik için dahil edildiler – sunucu başlamazsa bunları çıkar."
     },
     "side": {
@@ -6942,15 +6942,15 @@
     "localCreated": "\"{name}\" sunucusu kuruldu.",
     "openConsole": "Konsolu aç",
     "serverRules": {
-      "label": "TRS Server Rules (sunucuda TRS Client modüllerini kilitle)",
-      "info": "TRS sunucu eklentisini sunucuya ekler. Böylece oyuncuların sunucunda hangi TRS Client özelliklerini (ör. mini harita, yakınlaştırma, fullbright) kullanabileceğine sen karar verirsin – herkes için ya da dünya bazında. Yapılandırma ilk başlatmada config/trs-server-rules.yml konumunda oluşturulur.",
+      "label": "CraftCity Server Rules (sunucuda CraftCity Client modüllerini kilitle)",
+      "info": "CraftCity sunucu eklentisini sunucuya ekler. Böylece oyuncuların sunucunda hangi CraftCity Client özelliklerini (ör. mini harita, yakınlaştırma, fullbright) kullanabileceğine sen karar verirsin – herkes için ya da dünya bazında. Yapılandırma ilk başlatmada config/trs-server-rules.yml konumunda oluşturulur.",
       "link": "Daha fazla bilgi",
       "version": "Sürüm {version}",
-      "teamNote": "Açıkça belgelenmiştir: TRS ekibi üyeleri bir kilidi onay sonrasında kendi istemcilerinde kaldırabilir.",
+      "teamNote": "Açıkça belgelenmiştir: CraftCity ekibi üyeleri bir kilidi onay sonrasında kendi istemcilerinde kaldırabilir.",
       "unavailable": {
         "vanilla": "Yalnızca Fabric, Quilt, Forge veya NeoForge sunucuları için – vanilla sunucu mod yükleyemez.",
-        "version": "TRS Server Rules, {loader} ile Minecraft {version} için (henüz) mevcut değil.",
-        "offline": "TRS Server Rules indirmesine şu an ulaşılamadı – pencereyi daha sonra yeniden aç."
+        "version": "CraftCity Server Rules, {loader} ile Minecraft {version} için (henüz) mevcut değil.",
+        "offline": "CraftCity Server Rules indirmesine şu an ulaşılamadı – pencereyi daha sonra yeniden aç."
       },
       "fabricApiIncluded": "Sunucuda Fabric API gerekir – seçili.",
       "fabricApiMissing": "Sunucuda Fabric API gerekir – bu kurulumda yok. Dışa aktardıktan sonra Fabric API'yi sunucunun mods klasörüne koy.",
@@ -7009,11 +7009,11 @@
         "unreachable": "Dışarıdan erişilemiyor – port yönlendirme eksik mi?",
         "failed": "Test edilemedi"
       },
-      "portHint": "Genel adres yalnızca port yönlendirme ile çalışır: Modemde {port} (TCP) portunu bu bilgisayara yönlendir. Port yönlendirme olmadan: TRS Relay veya e4mc.",
-      "relayTitle": "TRS Relay üzerinden (port yönlendirmesiz)",
-      "relayText": "Yalnızca davet ettiğin TRS arkadaşların katılabilir. Onların TRS Launcher’ı uygun sürümü TRS Client ile başlatır ve TRS Relay üzerinden bağlanır. Aynı anda tek sunucu.",
+      "portHint": "Genel adres yalnızca port yönlendirme ile çalışır: Modemde {port} (TCP) portunu bu bilgisayara yönlendir. Port yönlendirme olmadan: CraftCity Relay veya e4mc.",
+      "relayTitle": "CraftCity Relay üzerinden (port yönlendirmesiz)",
+      "relayText": "Yalnızca davet ettiğin CraftCity arkadaşların katılabilir. Onların CraftCity Client’ı uygun sürümü CraftCity Client ile başlatır ve CraftCity Relay üzerinden bağlanır. Aynı anda tek sunucu.",
       "e4mcTitle": "Herkese açık bağlantı (e4mc)",
-      "e4mcText": "isim.e4mc.link gibi, herkesin – TRS olmadan da – katılabileceği bir adres. Harici e4mc hizmeti üzerinden çalışır.",
+      "e4mcText": "isim.e4mc.link gibi, herkesin – CraftCity olmadan da – katılabileceği bir adres. Harici e4mc hizmeti üzerinden çalışır.",
       "e4mcActive": "Bağlantıya sahip herkes katılabilir.",
       "state": {
         "connecting": "Bağlanıyor …",
@@ -7028,9 +7028,9 @@
       "error": {
         "room_closed": "Relay odası kapatıldı.",
         "replaced": "Artık başka bir cihaz veya oyun hesabınla barındırıyor.",
-        "hosting_unavailable": "TRS Relay şu anda kullanılamıyor.",
-        "relay_unreachable": "TRS Relay’e ulaşılamıyor.",
-        "relay_timeout": "TRS Relay yanıt vermiyor.",
+        "hosting_unavailable": "CraftCity Relay şu anda kullanılamıyor.",
+        "relay_unreachable": "CraftCity Relay’e ulaşılamıyor.",
+        "relay_timeout": "CraftCity Relay yanıt vermiyor.",
         "broker": "e4mc’ye şu anda ulaşılamıyor.",
         "unreachable": "e4mc sunucusuna ulaşılamıyor.",
         "timeout": "Zaman aşımı.",
@@ -7043,13 +7043,13 @@
       "title": "Arkadaşları “{name}” sunucusuna davet et",
       "how": "Nasıl?",
       "method": {
-        "relay": "TRS Relay üzerinden (önerilen)",
+        "relay": "CraftCity Relay üzerinden (önerilen)",
         "e4mc": "e4mc bağlantısı {address}",
         "public": "Genel adres {address}"
       },
       "relayHint": "Arkadaşların “Katıl” düğmeli bir davet alır: Launcher’ları uygun sürümü başlatır (ya da oluşturur) ve relay üzerinden bağlanır – port yönlendirmesiz. Bunun için relay açılır.",
       "cardHint": "Arkadaşların sohbette bu adresi içeren bir sunucu kartı alır.",
-      "noFriends": "Henüz TRS arkadaşın yok.",
+      "noFriends": "Henüz CraftCity arkadaşın yok.",
       "search": "Arkadaş ara",
       "sent": "Davet edildi",
       "sending": "Davet ediliyor …",
@@ -7085,7 +7085,7 @@
       "redstone": "Redstone",
       "pvpHint": "Büyük saldırı ve kullan düğmeleri, sabitlenen koşma, dokununca vurur.",
       "buildHint": "Dokunmak koyar, basılı tutmak kırar, yukarı/aşağı uçuş, blok seçme.",
-      "redstoneHint": "Eğilerek koyma, F3 kısayolları ve TRS sinyal katmanı (F6/F8)."
+      "redstoneHint": "Eğilerek koyma, F3 kısayolları ve CraftCity sinyal katmanı (F6/F8)."
     },
     "keys": {
       "space": "Boşluk",
@@ -7113,7 +7113,7 @@
     "special": {
       "keyboard": "Klavye",
       "menu": "Duraklatma menüsü",
-      "trsMenu": "TRS menüsü",
+      "trsMenu": "CraftCity menüsü",
       "emoteWheel": "Emote çarkı",
       "chat": "Sohbet",
       "hotbarSwipe": "Hızlı erişim çubuğu (dokun/kaydır)",
@@ -7134,7 +7134,7 @@
     },
     "page": {
       "title": "Dokunmatik kontroller",
-      "subtitle": "TRS mobil uygulaması için düğme düzenleri – burada veya oyunda düzenle",
+      "subtitle": "CraftCity mobil uygulaması için düğme düzenleri – burada veya oyunda düzenle",
       "importCode": "Kod yapıştır",
       "importFile": "Dosya içe aktar",
       "edit": "Düzenle",
@@ -7214,16 +7214,16 @@
   "remote": {
     "settings": {
       "title": "Telefondan uzaktan kumanda",
-      "intro": "Bu bilgisayarda oyun başlat, neyin çalıştığını gör ve kodla modpack kur – telefonundaki TRS Launcher ile. İki cihaz da aynı TRS hesabını kullanmalı. Burada açmadığın sürece hiçbir şey olmaz.",
-      "needsTrs": "Uzaktan kumanda TRS hizmetlerini kullanır. Önce onları aç.",
+      "intro": "Bu bilgisayarda oyun başlat, neyin çalıştığını gör ve kodla modpack kur – telefonundaki CraftCity Client ile. İki cihaz da aynı CraftCity hesabını kullanmalı. Burada açmadığın sürece hiçbir şey olmaz.",
+      "needsTrs": "Uzaktan kumanda CraftCity hizmetlerini kullanır. Önce onları aç.",
       "enabled": "Uzaktan kumandaya izin ver",
       "enabledHint": "Varsayılan olarak kapalı. Açıkken bu bilgisayar örneklerini ve süren görevlerini eşleştirilmiş telefonlarına bildirir.",
       "allowLaunch": "Oyunları başlat ve kapat",
       "allowLaunchHint": "Telefonun örnekleri başlatıp kapatabilir. Her seferinde bu bilgisayarda bir bildirim görünür.",
       "allowInstall": "Kodla modpack kur",
-      "allowInstallHint": "Telefonun paylaşılan bir modpack (TRS-XXXX-XXXX) kurabilir. Kendi mod dosyalarını getiren paketler yine de burada onayını gerektirir.",
+      "allowInstallHint": "Telefonun paylaşılan bir modpack (CraftCity-XXXX-XXXX) kurabilir. Kendi mod dosyalarını getiren paketler yine de burada onayını gerektirir.",
       "pairTitle": "Telefon eşleştir",
-      "pairSteps": "Telefonunda TRS Launcher → “PC” bölümünü aç ve bu QR kodunu tara ya da kodu yaz.",
+      "pairSteps": "Telefonunda CraftCity Client → “PC” bölümünü aç ve bu QR kodunu tara ya da kodu yaz.",
       "expiresIn": "{time} daha geçerli",
       "expired": "Kodun süresi doldu.",
       "newCode": "Yeni kod",
@@ -7240,7 +7240,7 @@
     },
     "pc": {
       "title": "PC",
-      "subtitle": "Bilgisayarındaki TRS Launcher’ı kontrol et",
+      "subtitle": "Bilgisayarındaki CraftCity Client’ı kontrol et",
       "pairAnother": "Başka bir bilgisayar eşleştir",
       "pairTitle": "Bilgisayar eşleştir",
       "pairIntro": "Bilgisayarında Ayarlar → Uzaktan kumanda bölümünü aç ve “Telefon eşleştir”i seç. Sonra QR kodunu tara ya da kodu yaz.",
@@ -7249,11 +7249,11 @@
       "codeLabel": "Bilgisayardaki kod",
       "pairing": "Eşleştiriliyor…",
       "pair": "Eşleştir",
-      "sameAccount": "Telefon ve bilgisayar aynı TRS hesabıyla oturum açmış olmalı.",
+      "sameAccount": "Telefon ve bilgisayar aynı CraftCity hesabıyla oturum açmış olmalı.",
       "invalidCode": "Bilgisayardaki 6 karakterlik kodu gir (ör. K7Q-2MX).",
       "paired": "{name} ile eşleştirildi",
       "cameraDenied": "Kamera erişimi yok – telefonun ayarlarından izin ver ya da kodu yaz.",
-      "notAPairCode": "Bu QR kodu bir TRS Launcher eşleştirme kodu değil.",
+      "notAPairCode": "Bu QR kodu bir CraftCity Client eşleştirme kodu değil.",
       "scanFailed": "Tarama işe yaramadı – kodu elle yaz.",
       "launchSent": "{name}, {pc} üzerinde başlatılıyor…",
       "stopSent": "{name}, {pc} üzerinde kapatılıyor…",
@@ -7303,7 +7303,7 @@
     "none": "Artık tüm modlar uyumlu.",
     "or": " veya ",
     "anyVersion": "herhangi bir sürüm",
-    "inTrsClient": "{name} (TRS Client ile gelir)",
+    "inTrsClient": "{name} (CraftCity Client ile gelir)",
     "inBundle": "{name} ({bundle} içinde)",
     "text": {
       "game": "{name} {version}, Minecraft {present} sürümünü desteklemiyor ({required} gerekiyor).",
@@ -7340,7 +7340,7 @@
   },
   "featured": {
     "title": "Öne çıkan mod paketleri",
-    "hint": "TRS ekibi tarafından seçildi",
+    "hint": "CraftCity ekibi tarafından seçildi",
     "more": "Daha fazla mod paketi",
     "slideOf": "{n} / {total}",
     "previous": "Önceki mod paketi",
@@ -7598,7 +7598,7 @@
     "partner": "★ Barındırma ortağı",
     "title": "Sunucu barındırma",
     "subtitle": "CraftingHosting’teki ücretsiz Minecraft sunucun – başlat, yönet ve tek tıkla katıl.",
-    "offline": "TRS sunucusuna şu anda ulaşılamıyor.",
+    "offline": "CraftCity sunucusuna şu anda ulaşılamıyor.",
     "unavailableTitle": "Sunucu barındırma şu anda kullanılamıyor",
     "mobileNote": "Oluşturma ve başlatma yalnızca PC’deki başlatıcıda çalışır – sunucuyu o açık tutar.",
     "latest": "En yeni",
@@ -7617,7 +7617,7 @@
     "access": {
       "label": "Kimler katılabilir?",
       "friends": "Yalnızca arkadaşlar",
-      "friendsHint": "Sen ve TRS arkadaşlarınla beyaz liste – otomatik güncel tutulur.",
+      "friendsHint": "Sen ve CraftCity arkadaşlarınla beyaz liste – otomatik güncel tutulur.",
       "open": "Açık",
       "openHint": "Adresi bilen herkes katılabilir."
     },
@@ -7798,7 +7798,7 @@
       "changed": "Adres değiştirildi.",
       "view": "Gösterilen adres",
       "views": {
-        "domain": "TRS adresi",
+        "domain": "CraftCity adresi",
         "ip": "IP ve port",
         "node": "CraftingHosting adresi"
       }
@@ -7916,7 +7916,7 @@
       "readOnly": "Salt okunur",
       "locks": {
         "system": "Sunucu yazılımının parçası – salt okunur",
-        "trs": "TRS tarafından yönetiliyor",
+        "trs": "CraftCity tarafından yönetiliyor",
         "access": "Erişim ayarını izler (yalnızca arkadaşlar)",
         "other": "Kilitli"
       }
@@ -7926,7 +7926,7 @@
       "text": "server.properties içindeki her kayıt – sabit olanlar kilitle işaretli.",
       "search": "Ayar ara …",
       "noMatch": "“{query}” ile eşleşen ayar yok.",
-      "locked": "TRS tarafından sabitlendi – değiştirilemez.",
+      "locked": "CraftCity tarafından sabitlendi – değiştirilemez.",
       "whitelist": "“Kim katılabilir?” ayarını izler.",
       "changes": "Kaydedilmemiş değişiklikler: {n}",
       "invalid": "İşaretli değerleri kontrol et.",
@@ -7995,7 +7995,7 @@
       "installedMods": "Kurulu modlar",
       "pending": "Eklentiler ve modlar, sunucun kurulduğunda kullanılabilir.",
       "empty": "Henüz hiçbir şey kurulu değil – Modrinth’te bir şeyler bul.",
-      "protected": "TRS Server Rules – ücretsiz sunucu için gerekli, kaldırılamaz.",
+      "protected": "CraftCity Server Rules – ücretsiz sunucu için gerekli, kaldırılamaz.",
       "config": "Yapılandırma",
       "configTitle": "Yapılandırmasını Dosyalar’da aç",
       "remove": "Kaldır",
@@ -8127,7 +8127,7 @@
       "maintenanceTitle": "Bakım",
       "maintenance": "Barındırma bakımda – oluşturma, başlatma ve katılma şimdilik duraklatıldı.",
       "maintenanceWith": "Bakım: {message}",
-      "blockedWith": "TRS ekibi tarafından engellendi: {reason}",
+      "blockedWith": "CraftCity ekibi tarafından engellendi: {reason}",
       "createOff": "Yeni sunucu oluşturma şu anda kapalı."
     },
     "quota": {
@@ -8173,7 +8173,7 @@
     "advent": {
       "title": "Advent takvimi",
       "subtitle": "24 kapı, her gün bir ödül.",
-      "needsTrs": "Advent takvimi için TRS hizmetleri gerekir. Ayarlardan aç ve giriş yap.",
+      "needsTrs": "Advent takvimi için CraftCity hizmetleri gerekir. Ayarlardan aç ve giriş yap.",
       "noData": "Takvime şu an ulaşılamıyor. Daha sonra tekrar dene.",
       "locked": "Kapı {n}, {n} Aralık’ta açılır.",
       "opened": "Kapı {n}: {kind} “{name}”. Artık hesabında.",
@@ -8187,7 +8187,7 @@
     },
     "hunt": {
       "title": "Hediye avı",
-      "text": "12 hediye web sitesinde, başlatıcıda ve TRS Client içinde saklı. Sunucu her buluşu kontrol eder, tekrarlar sayılmaz.",
+      "text": "12 hediye web sitesinde, başlatıcıda ve CraftCity Client içinde saklı. Sunucu her buluşu kontrol eder, tekrarlar sayılmaz.",
       "count": "{n} / {total} bulundu",
       "hint": "İpucu: {text}",
       "reward": "12’sini bulana: “Hediye avcısı” rozeti ve “Yıldız taşıyıcı” pelerini.",

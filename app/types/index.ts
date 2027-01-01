@@ -550,6 +550,7 @@ export interface CommandError {
 export interface Account {
   id: string
   name: string
+  kind: 'microsoft' | 'local'
   skinUrl: string | null
   active: boolean
   addedAt: string

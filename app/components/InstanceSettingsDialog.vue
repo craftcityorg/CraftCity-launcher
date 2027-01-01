@@ -539,8 +539,8 @@ const loaderLine = computed(() => {
       >
         <ToggleSwitch v-model="boost" :label="t('instanceSettings.installation.boostTitle')" />
       </SettingRow>
-      <SettingRow title="TRS Client" :description="t('instanceSettings.installation.clientDescription')">
-        <ToggleSwitch v-model="trsClient" label="TRS Client" />
+      <SettingRow title="CraftCity Client" :description="t('instanceSettings.installation.clientDescription')">
+        <ToggleSwitch v-model="trsClient" label="CraftCity Client" />
       </SettingRow>
       <SettingRow v-if="trsClient" :title="t('instanceSettings.installation.fpsModeTitle')" :description="t('instanceSettings.installation.fpsModeDescription')">
         <select v-model="fpsMode" class="field w-44 py-1.5" :aria-label="t('instanceSettings.installation.fpsModeTitle')" @change="saveFpsMode">

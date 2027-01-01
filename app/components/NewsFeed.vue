@@ -34,7 +34,7 @@ function sourceLabel(source: NewsSource): string {
     case 'modrinth':
       return 'Modrinth'
     case 'launcher':
-      return 'TRS Launcher'
+      return 'CraftCity Client'
     case 'trs':
       return t('news.sourceTrs')
   }

@@ -888,6 +888,9 @@ impl Launcher {
                 None => demo_session()?,
             },
         };
+        if session.demo && join_request.is_some() {
+            return Err(Error::launch(crate::msg!("launcher.localOfflineOnly", "Mit dem Local Account geht nur Offline/Singleplayer – für Server brauchst du ein Microsoft-Konto.")));
+        }
         let settings = self.settings().await;
         // Für Discord zählt, was der Nutzer gewählt hat (Vanilla bleibt Vanilla,
         // auch wenn die TRS-Optimierung unter der Haube Fabric nutzt).
