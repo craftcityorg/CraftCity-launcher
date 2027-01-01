@@ -1,0 +1,24 @@
+name: tmp-renderer-fix
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: ZIP einspielen und Hilfsdateien entfernen
+        run: |
+          set -euo pipefail
+          unzip -o craftcity-renderer-fix.zip
+          rm -f craftcity-renderer-fix.zip .github/workflows/tmp-renderer-fix.yml
+          rm -rf __MACOSX
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "CraftCity Client: Vulkan für neue Versionen"
+          git push origin HEAD:main
