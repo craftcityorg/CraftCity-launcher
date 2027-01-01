@@ -1,8 +1,9 @@
 name: CraftCity Client Build
 
 # Nur manuell, nur Artefakte: kein Release, kein TRS-Updater, keine Secrets noetig.
-# PC: Windows-Installer + Linux-Pakete. Android: unsigned APK (signiert nur mit
-# eigenem Keystore-Secret). iOS: unsigned IPA (AltStore/SideStore signieren selbst).
+# PC: Windows-Installer + Linux-Pakete. Android: signierte, installierbare APK
+# (Keystore wird pro Build neu generiert; alte Version vorher deinstallieren).
+# iOS: unsigned IPA (AltStore/SideStore signieren selbst).
 on:
   workflow_dispatch:
 
@@ -53,7 +54,7 @@ jobs:
           if-no-files-found: error
 
   android:
-    name: Android APK (unsigned)
+    name: Android APK (signed)
     runs-on: ubuntu-latest
     env:
       NDK_VERSION: 28.2.13676358
@@ -66,7 +67,7 @@ jobs:
         with: { packages: 'platform-tools' }
       - name: Android NDK
         run: |
-          sdkmanager --install "ndk;$NDK_VERSION" "ndk;$ENGINE_NDK_VERSION" > /dev/null
+          sdkmanager --install "ndk;$NDK_VERSION" "ndk;$ENGINE_NDK_VERSION" "build-tools;35.0.0" > /dev/null
           echo "NDK_HOME=$ANDROID_HOME/ndk/$NDK_VERSION" >> "$GITHUB_ENV"
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
@@ -75,10 +76,36 @@ jobs:
         with: { targets: aarch64-linux-android }
       - run: pnpm install --frozen-lockfile
       - run: pnpm tauri android build --apk --ci --target aarch64
+      - name: APK signieren (installierbar machen)
+        run: |
+          set -euo pipefail
+          UNSIGNED_APK="$(find src-tauri/gen/android/app/build/outputs/apk -name '*unsigned*.apk' | head -n 1)"
+          if [ -z "$UNSIGNED_APK" ]; then
+            UNSIGNED_APK="$(find src-tauri/gen/android/app/build/outputs/apk -name '*.apk' | head -n 1)"
+          fi
+          test -n "$UNSIGNED_APK"
+          echo "Unsignierte APK: $UNSIGNED_APK"
+          BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
+          mkdir -p out
+          keytool -genkeypair -v \
+            -keystore "$RUNNER_TEMP/craftcity.keystore" \
+            -alias craftcity \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass craftcity -keypass craftcity \
+            -dname "CN=CraftCity Client, O=CraftCity, C=DE"
+          "$BUILD_TOOLS/zipalign" -f -p 4 "$UNSIGNED_APK" "$RUNNER_TEMP/CraftCity-Client-aligned.apk"
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks "$RUNNER_TEMP/craftcity.keystore" \
+            --ks-key-alias craftcity \
+            --ks-pass pass:craftcity \
+            --key-pass pass:craftcity \
+            --out out/CraftCity-Client.apk \
+            "$RUNNER_TEMP/CraftCity-Client-aligned.apk"
+          "$BUILD_TOOLS/apksigner" verify --verbose --print-certs out/CraftCity-Client.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: craftcity-client-android-unsigned-apk
-          path: src-tauri/gen/android/app/build/outputs/apk/**/*.apk
+          name: craftcity-client-android-apk
+          path: out/CraftCity-Client.apk
           if-no-files-found: error
 
   ios:
