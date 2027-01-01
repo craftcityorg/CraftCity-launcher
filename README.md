@@ -3,13 +3,13 @@ Freezy war hier
 
 [**English**](README.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
-<img src="docs/logo.png" alt="TRS Launcher" width="96" height="96" />
+<img src="docs/logo.png" alt="CraftCity Launcher" width="96" height="96" />
 
 # TRS Launcher
 
 **A fast, modern Minecraft: Java Edition launcher for Windows and Linux, with a built-in client for FPS, HUD and PvP features.**
 
-**TRS Launcher by TheRedstonee – the redstone Minecraft launcher.** Website: [trs-launcher.theredstonee.de](https://trs-launcher.theredstonee.de)
+**CraftCity Launcher by CraftCity – the redstone Minecraft launcher.** Website: coming soon
 
 [![Latest release](https://img.shields.io/github/v/release/theredstonee/TRS-Launcher?include_prereleases&sort=semver&label=release&color=e0281e)](https://github.com/theredstonee/TRS-Launcher/releases)
 [![Release build](https://img.shields.io/github/actions/workflow/status/theredstonee/TRS-Launcher/release.yml?label=build)](https://github.com/theredstonee/TRS-Launcher/actions/workflows/release.yml)
@@ -35,7 +35,7 @@ Freezy war hier
 </div>
 
 > [!NOTE]
-> TRS Launcher is in early development. Releases are published as pre-releases and update themselves automatically.
+> CraftCity Launcher is in early development. Releases are published as pre-releases and update themselves automatically.
 
 ## Features
 
