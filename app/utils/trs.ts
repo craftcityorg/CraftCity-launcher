@@ -586,6 +586,6 @@ export function trsDate(iso: string | null | undefined): string {
  * Adresse der TRS API und der Website. Die alte Adresse `api.theredstonee.de`
  * bleibt parallel erreichbar; alle Anfragen stellt ohnehin der Kern.
  */
-export const TRS_HOST = 'trs-launcher.theredstonee.de'
+export const TRS_HOST = 'api.craftcity.org'
 
 export const TRS_PRIVACY_URL ='https://github.com/theredstonee/TRS-Launcher/blob/main/PRIVACY.md#trs-services'
