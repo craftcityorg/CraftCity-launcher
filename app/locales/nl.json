@@ -7080,6 +7080,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Mojo-stijl: stick links, vegen voor camera, tikken valt aan, vasthouden breekt af.",
       "pvp": "PvP",
       "build": "Bouwen",
       "redstone": "Redstone",
@@ -7160,7 +7162,8 @@
       "hint": "Met welke indeling een instantie start op je telefoon of tablet.",
       "default": "Standaard ({name})",
       "none": "Nog geen instanties.",
-      "selectFor": "Touchindeling voor {name}"
+      "selectFor": "Touchindeling voor {name}",
+      "off": "Uit (geen touchknoppen)"
     },
     "code": {
       "title": "Code delen",

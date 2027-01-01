@@ -7080,6 +7080,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Mojo tarzı: solda çubuk, kamera için kaydır, dokun saldırır, basılı tut kırar.",
       "pvp": "PvP",
       "build": "İnşa",
       "redstone": "Redstone",
@@ -7160,7 +7162,8 @@
       "hint": "Bir örneğin telefonda veya tablette hangi düzenle başlayacağı.",
       "default": "Varsayılan ({name})",
       "none": "Henüz örnek yok.",
-      "selectFor": "{name} için dokunmatik düzen"
+      "selectFor": "{name} için dokunmatik düzen",
+      "off": "Kapalı (dokunmatik düğme yok)"
     },
     "code": {
       "title": "Kodu paylaş",

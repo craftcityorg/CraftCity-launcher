@@ -9,7 +9,7 @@ import UIKit
 struct TouchOverlayConfig {
     /// `<App-Daten>/controls` – dort liegen die Layouts.
     let controlsDir: URL
-    /// Layout-ID aus `GameLaunchSpec.touchProfile` (`nil` = PvP).
+    /// Layout-ID aus `GameLaunchSpec.touchProfile` (`nil` = CraftCity Mobile).
     let profileId: String?
     /// Feste Ränder in Punkten; `nil` = safeAreaInsets.
     var insets: TouchInsets?

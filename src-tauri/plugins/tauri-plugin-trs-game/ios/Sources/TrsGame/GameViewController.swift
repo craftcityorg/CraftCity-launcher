@@ -181,7 +181,10 @@ public final class GameViewController: UIViewController, GameInput {
       let request = session.request
       let dir = request.controlsDir.map { URL(fileURLWithPath: $0, isDirectory: true) }
         ?? FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("controls", isDirectory: true)
-      touchOverlay = TouchOverlay.shared.attach(to: view, input: self, config: TouchOverlayConfig(controlsDir: dir, profileId: request.touchProfile, insets: nil))
+      // „Aus“ in den Touch-Einstellungen: gar kein Overlay.
+      if request.touchProfile != "off" {
+        touchOverlay = TouchOverlay.shared.attach(to: view, input: self, config: TouchOverlayConfig(controlsDir: dir, profileId: request.touchProfile, insets: nil))
+      }
     }
 
     let center = NotificationCenter.default

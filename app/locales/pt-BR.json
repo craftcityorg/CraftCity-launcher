@@ -7080,6 +7080,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Estilo Mojo: analógico à esquerda, deslize para a câmera, toque para atacar, segure para quebrar.",
       "pvp": "PvP",
       "build": "Construir",
       "redstone": "Redstone",
@@ -7160,7 +7162,8 @@
       "hint": "Com qual layout uma instância inicia no seu celular ou tablet.",
       "default": "Padrão ({name})",
       "none": "Ainda não há instâncias.",
-      "selectFor": "Layout de toque para {name}"
+      "selectFor": "Layout de toque para {name}",
+      "off": "Desligado (sem botões de toque)"
     },
     "code": {
       "title": "Compartilhar código",

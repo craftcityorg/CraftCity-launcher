@@ -7288,6 +7288,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Mojo-style: stick on the left, swipe for camera, tap to attack, hold to break, jump/sneak/sprint on the right.",
       "pvp": "PvP",
       "build": "Build",
       "redstone": "Redstone",
@@ -7368,7 +7370,8 @@
       "hint": "Which layout an instance starts with on your phone or tablet.",
       "default": "Default ({name})",
       "none": "No instances yet.",
-      "selectFor": "Touch layout for {name}"
+      "selectFor": "Touch layout for {name}",
+      "off": "Off (no touch buttons)"
     },
     "code": {
       "title": "Share code",

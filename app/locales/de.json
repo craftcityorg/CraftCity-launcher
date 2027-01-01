@@ -7288,6 +7288,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Wie Mojo: Stick links, Kamera wischen, Tippen greift an, Halten baut ab, Springen/Schleichen/Sprint rechts.",
       "pvp": "PvP",
       "build": "Bauen",
       "redstone": "Redstone",
@@ -7368,7 +7370,8 @@
       "hint": "Mit welchem Layout eine Instanz auf Handy oder Tablet startet.",
       "default": "Standard ({name})",
       "none": "Noch keine Instanzen.",
-      "selectFor": "Touch-Layout für {name}"
+      "selectFor": "Touch-Layout für {name}",
+      "off": "Aus (keine Touch-Knöpfe)"
     },
     "code": {
       "title": "Code teilen",

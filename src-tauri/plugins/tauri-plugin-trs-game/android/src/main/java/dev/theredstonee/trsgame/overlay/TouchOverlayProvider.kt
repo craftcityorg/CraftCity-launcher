@@ -27,6 +27,8 @@ class TouchOverlayProvider : dev.theredstonee.trs.game.engine.OverlayProvider {
         createOverlay(activity, input, profile, null)
 
     override fun createOverlay(activity: Activity, input: GameInput, profile: String?, controlsDir: File?): View {
+        // „Aus“ in den Touch-Einstellungen: gar kein Overlay (auch kein Bearbeiten-Knopf).
+        if (profile == "off") return FrameLayout(activity)
         val root = FrameLayout(activity)
         val dir = controlsDir ?: File(activity.filesDir, "controls")
         val attached = TouchOverlay.attach(root, input, OverlayConfig(dir, profile))

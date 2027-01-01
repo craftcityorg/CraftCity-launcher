@@ -326,7 +326,7 @@ impl Launcher {
         let memory = mobile_heap_mb(configured, crate::platform::total_memory_mb());
         let mut spec = spec_from_command(&prepared, command, instance, memory, trs_client)?;
         spec.assets_dir = assets_dir;
-        // Touch-Steuerung: Layout der Instanz (fehlt es, gilt PvP) und der Ordner der Layouts.
+        // Touch-Steuerung: Layout der Instanz (fehlt es, gilt CraftCity Mobile; `off` = kein Overlay) und der Ordner der Layouts.
         spec.touch_profile = match crate::controls::resolve(&self.paths, instance.overrides.touch_profile.as_deref()).await {
             Ok(id) => Some(id),
             Err(e) => {

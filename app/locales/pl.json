@@ -7080,6 +7080,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Styl Mojo: gałka po lewej, kamera przesunięciem, stuknięcie atakuje, przytrzymanie niszczy.",
       "pvp": "PvP",
       "build": "Budowanie",
       "redstone": "Redstone",
@@ -7160,7 +7162,8 @@
       "hint": "Z jakim układem instancja startuje na telefonie lub tablecie.",
       "default": "Domyślny ({name})",
       "none": "Nie ma jeszcze instancji.",
-      "selectFor": "Układ dotykowy dla {name}"
+      "selectFor": "Układ dotykowy dla {name}",
+      "off": "Wyłączone (bez przycisków dotykowych)"
     },
     "code": {
       "title": "Udostępnij kod",

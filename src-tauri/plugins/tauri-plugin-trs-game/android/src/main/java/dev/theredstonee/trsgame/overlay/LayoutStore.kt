@@ -4,13 +4,13 @@ import java.io.File
 
 /**
  * Layout-Dateien in `<App-Daten>/controls/<id>.json`. Der Launcher legt die
- * fertigen Layouts (pvp/build/redstone) dort ab; das Overlay liest sie nur
+ * fertigen Layouts (mojo/pvp/build/redstone) dort ab; das Overlay liest sie nur
  * und schreibt beim Speichern im Editor dieselbe Datei.
  */
 class LayoutStore(private val dir: File) {
     fun file(id: String): File? = if (Layout.isValidId(id)) File(dir, "$id.json") else null
 
-    /** Layout laden; kaputt/fehlt → PvP, sonst eingebautes Notfall-Layout. */
+    /** Layout laden; kaputt/fehlt → CraftCity Mobile, sonst eingebautes Notfall-Layout. */
     fun load(id: String?): Layout {
         for (candidate in listOfNotNull(id, DEFAULT_ID).distinct()) {
             read(candidate)?.let { return it }
@@ -46,7 +46,7 @@ class LayoutStore(private val dir: File) {
     }
 
     companion object {
-        const val DEFAULT_ID = "pvp"
+        const val DEFAULT_ID = "mojo"
     }
 }
 

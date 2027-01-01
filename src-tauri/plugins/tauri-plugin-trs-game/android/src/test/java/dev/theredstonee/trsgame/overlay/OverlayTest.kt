@@ -89,7 +89,7 @@ class JsonTest {
 class LayoutTest {
     @Test
     fun builtinsParseValidateAndRoundTrip() {
-        for (id in listOf("pvp", "build", "redstone")) {
+        for (id in listOf("mojo", "pvp", "build", "redstone")) {
             val l = Layout.parse(File(builtinDir(), "$id.json").readText())
             assertEquals(id, l.id)
             assertEquals(1, l.builtinRev)
@@ -499,11 +499,11 @@ class EditorAndStoreTest {
         try {
             val store = LayoutStore(dir)
             assertEquals(Layout.fallback(), store.load("redstone"))
-            File(builtinDir(), "pvp.json").copyTo(File(dir, "pvp.json"))
-            assertEquals("pvp", store.load("custom-weg").id)
+            File(builtinDir(), "mojo.json").copyTo(File(dir, "mojo.json"))
+            assertEquals("mojo", store.load("custom-weg").id)
             File(dir, "kaputt.json").writeText("{")
-            assertEquals("pvp", store.load("kaputt").id)
-            assertEquals("pvp", store.load("../pvp").id)
+            assertEquals("mojo", store.load("kaputt").id)
+            assertEquals("mojo", store.load("../pvp").id)
 
             val edited = pvp.copy(builtinRev = null, buttons = pvp.buttons.dropLast(1))
             store.save(edited)

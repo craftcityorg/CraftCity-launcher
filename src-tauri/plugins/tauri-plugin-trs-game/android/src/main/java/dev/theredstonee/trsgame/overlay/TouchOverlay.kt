@@ -25,7 +25,7 @@ import java.util.Locale
 data class OverlayConfig(
     /** `<App-Daten>/controls` – dort liegen die Layouts. */
     val controlsDir: File,
-    /** Layout-ID aus `GameLaunchSpec.touchProfile` (`null` = PvP). */
+    /** Layout-ID aus `GameLaunchSpec.touchProfile` (`null` = CraftCity Mobile). */
     val profileId: String?,
     /** Feste Ränder in Pixeln; `null` = aus den Fenster-Insets. */
     val insets: Insets? = null,

@@ -5,7 +5,7 @@
 //! (0..1) der sicheren Bildschirmfläche, also ohne Notch/Ränder.
 //!
 //! Alle Layouts liegen in `<daten>/controls/<id>.json` – auch die drei
-//! fertigen (PvP, Bauen, Redstone). Die schreibt der Launcher mit
+//! fertigen (CraftCity Mobile, PvP, Bauen, Redstone). Die schreibt der Launcher mit
 //! `builtinRev`; wer sie ändert (Launcher oder Editor im Spiel), entfernt die
 //! Markierung, dann bleiben sie bei Updates unangetastet. „Zurücksetzen“ holt
 //! den Auslieferungsstand zurück. Das Overlay im Spiel liest nur die Datei.
@@ -39,7 +39,9 @@ pub const MAX_SENSITIVITY: f64 = 5.0;
 /// Dateien und Codes sind klein – mehr wird nicht gelesen.
 pub const MAX_IMPORT_BYTES: u64 = 64 * 1024;
 /// Layout, wenn eine Instanz keins gewählt hat (oder es weg ist).
-pub const DEFAULT_ID: &str = "pvp";
+pub const DEFAULT_ID: &str = "mojo";
+/// Instanz-Wahl „Touch-Steuerung aus“: kein Layout, natives Overlay bleibt weg.
+pub const OFF_ID: &str = "off";
 const CODE_PREFIX: &str = "TRSC1-";
 const DIR_NAME: &str = "controls";
 /// Spielraum für Rundungsfehler an den Rändern.
@@ -242,7 +244,8 @@ fn is_false(v: &bool) -> bool {
 /// (nur, wo der Nutzer nichts geändert hat).
 pub const BUILTIN_REV: u32 = 1;
 
-const BUILTINS: [(&str, &str); 3] = [
+const BUILTINS: [(&str, &str); 4] = [
+    ("mojo", include_str!("controls/mojo.json")),
     ("pvp", include_str!("controls/pvp.json")),
     ("build", include_str!("controls/build.json")),
     ("redstone", include_str!("controls/redstone.json")),
@@ -535,7 +538,7 @@ async fn read_all(paths: &Paths) -> Result<Vec<Layout>> {
     Ok(out)
 }
 
-/// Alle Layouts: erst die fertigen (PvP, Bauen, Redstone), dann die eigenen nach Name.
+/// Alle Layouts: erst die fertigen (CraftCity Mobile, PvP, Bauen, Redstone), dann die eigenen nach Name.
 pub async fn list(paths: &Paths) -> Result<Vec<StoredLayout>> {
     let _guard = WRITE_LOCK.lock().await;
     ensure_builtins(paths).await?;
@@ -683,11 +686,14 @@ pub async fn import_file(paths: &Paths, file: &Path) -> Result<StoredLayout> {
 }
 
 /// Welches Layout beim Start gilt: das der Instanz, wenn es (noch) da ist,
-/// sonst PvP. Stellt sicher, dass die Datei für das Overlay existiert.
+/// sonst CraftCity Mobile. `off` schaltet das Overlay aus. Stellt sicher, dass die Datei für das Overlay existiert.
 pub async fn resolve(paths: &Paths, wanted: Option<&str>) -> Result<String> {
     {
         let _guard = WRITE_LOCK.lock().await;
         ensure_builtins(paths).await?;
+    }
+    if wanted == Some(OFF_ID) {
+        return Ok(OFF_ID.to_owned());
     }
     if let Some(id) = wanted.filter(|id| is_valid_id(id))
         && read_layout(&layout_file(paths, id)?).await.is_some()
@@ -723,11 +729,11 @@ mod tests {
     #[test]
     fn builtins_are_valid_and_tidy() {
         let all = builtins();
-        assert_eq!(all.len(), 3);
+        assert_eq!(all.len(), 4);
         for layout in &all {
             validate(layout).unwrap();
             assert_eq!(layout.builtin_rev, Some(BUILTIN_REV), "{}", layout.id);
-            assert_eq!(profile_id(layout.profile), layout.id);
+            assert_eq!(profile_id(layout.profile), if layout.id == "mojo" { "custom" } else { &layout.id });
             // Keine Knöpfe übereinander – sonst verdeckt einer den anderen.
             for (i, a) in layout.buttons.iter().enumerate() {
                 for b in &layout.buttons[i + 1..] {
@@ -849,13 +855,13 @@ mod tests {
         let (_dir, paths) = paths();
         let listed = list(&paths).await.unwrap();
         let ids: Vec<&str> = listed.iter().map(|s| s.layout.id.as_str()).collect();
-        assert_eq!(ids, ["pvp", "build", "redstone"]);
+        assert_eq!(ids, ["mojo", "pvp", "build", "redstone"]);
         assert!(listed.iter().all(|s| s.builtin && !s.modified));
         // Dateien liegen für das Overlay bereit.
         assert!(dir(&paths).join("redstone.json").exists());
 
         // Fertiges Layout ändern → „geändert“, bleibt auch über ensure_builtins.
-        let mut pvp = listed[0].layout.clone();
+        let mut pvp = listed[1].layout.clone();
         pvp.buttons[0].x = 0.05;
         pvp.profile = Profile::Custom;
         let saved = save(&paths, pvp).await.unwrap();
@@ -875,7 +881,7 @@ mod tests {
         let mut renamed = copy.layout.clone();
         renamed.name = "Neu".into();
         assert_eq!(save(&paths, renamed).await.unwrap().layout.name, "Neu");
-        assert_eq!(list(&paths).await.unwrap().len(), 5);
+        assert_eq!(list(&paths).await.unwrap().len(), 6);
         delete(&paths, &copy.layout.id).await.unwrap();
         assert!(delete(&paths, &copy.layout.id).await.is_err());
         assert!(get(&paths, "custom-unknown").await.is_err());
@@ -897,7 +903,7 @@ mod tests {
         let mut other = builtin("pvp").unwrap();
         other.id = "falsch".into();
         std::fs::write(dir(&paths).join("anders.json"), serde_json::to_vec(&other).unwrap()).unwrap();
-        assert_eq!(list(&paths).await.unwrap().len(), 6);
+        assert_eq!(list(&paths).await.unwrap().len(), 7);
     }
 
     #[tokio::test]
@@ -914,6 +920,7 @@ mod tests {
 
         assert_eq!(resolve(&paths, None).await.unwrap(), DEFAULT_ID);
         assert_eq!(resolve(&paths, Some("redstone")).await.unwrap(), "redstone");
+        assert_eq!(resolve(&paths, Some(OFF_ID)).await.unwrap(), OFF_ID);
         assert_eq!(resolve(&paths, Some("custom-weg")).await.unwrap(), DEFAULT_ID);
         assert_eq!(resolve(&paths, Some("../../etc")).await.unwrap(), DEFAULT_ID);
     }

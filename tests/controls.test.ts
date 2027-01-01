@@ -54,7 +54,7 @@ describe('fertige Layouts', () => {
     for (const id of BUILTIN_IDS) {
       const l = builtin(id)
       expect(l.id).toBe(id)
-      expect(l.profile).toBe(id)
+      expect(l.profile).toBe(id === 'mojo' ? 'custom' : id)
       expect(l.builtinRev).toBe(1)
       for (const [i, a] of l.buttons.entries()) {
         for (const b of l.buttons.slice(i + 1)) expect(overlaps(a, b), `${id}: ${a.id}/${b.id}`).toBe(false)
@@ -77,6 +77,11 @@ describe('fertige Layouts', () => {
     const attack = pvp.buttons.find((b) => b.id === 'attack')!
     const others = pvp.buttons.filter((b) => !['attack', 'move', 'hotbar'].includes(b.id))
     expect(others.every((b) => b.w * b.h < attack.w * attack.h)).toBe(true)
+
+    const mojo = builtin('mojo')
+    expect(mojo.gestures).toMatchObject({ tapAttack: true, holdUse: false, swipeHotbar: true })
+    for (const id of ['move', 'jump', 'sneak', 'sprint', 'attack', 'use', 'inventory', 'chat', 'menu', 'hotbar'])
+      expect(mojo.buttons.some((b) => b.id === id), id).toBe(true)
 
     const build = builtin('build')
     expect(build.gestures.tapAttack || build.gestures.holdUse).toBe(false)

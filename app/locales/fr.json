@@ -7080,6 +7080,8 @@
   },
   "controls": {
     "builtin": {
+      "mojo": "CraftCity Mobile",
+      "mojoHint": "Style Mojo : stick à gauche, glisser pour la caméra, toucher pour attaquer, maintenir pour casser.",
       "pvp": "PvP",
       "build": "Construction",
       "redstone": "Redstone",
@@ -7160,7 +7162,8 @@
       "hint": "La disposition avec laquelle une instance démarre sur ton téléphone ou ta tablette.",
       "default": "Par défaut ({name})",
       "none": "Pas encore d’instances.",
-      "selectFor": "Disposition tactile pour {name}"
+      "selectFor": "Disposition tactile pour {name}",
+      "off": "Désactivé (sans boutons tactiles)"
     },
     "code": {
       "title": "Partager le code",

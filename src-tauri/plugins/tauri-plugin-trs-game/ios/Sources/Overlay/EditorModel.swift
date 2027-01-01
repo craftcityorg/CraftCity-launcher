@@ -147,7 +147,7 @@ final class TouchEditorModel {
 
 /// Layout-Dateien in `<App-Daten>/controls/<id>.json` (siehe LayoutStore.kt).
 final class TouchLayoutStore {
-    static let defaultId = "pvp"
+    static let defaultId = "mojo"
     private let dir: URL
 
     init(dir: URL) { self.dir = dir }

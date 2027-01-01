@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { ControlLayout, StoredLayout } from '~/utils/controls'
-import { CODE_PREFIX, DEFAULT_ID, builtinHints, isBuiltinId, layoutName } from '~/utils/controls'
+import { CODE_PREFIX, DEFAULT_ID, OFF_ID, builtinHints, isBuiltinId, layoutName } from '~/utils/controls'
 
 // Touch-Steuerung der mobilen App: Layouts ansehen, bearbeiten (Editor auf
 // einem Handy-Bildschirm), teilen (Code/Datei) und je Instanz wählen.
@@ -149,7 +149,7 @@ const defaultName = computed(() => {
 function profileOf(id: string): string {
   const p = instances.items.find((i) => i.id === id)?.overrides.touchProfile ?? ''
   // Gelöschtes Layout: wie im Spiel der Standard.
-  return p && list.value.some((s) => s.layout.id === p) ? p : ''
+  return p === OFF_ID || (p && list.value.some((s) => s.layout.id === p)) ? p : ''
 }
 
 async function assign(instanceId: string, profile: string) {
@@ -170,7 +170,7 @@ async function assign(instanceId: string, profile: string) {
     <p v-if="error" role="alert" class="card mb-3 border-redstone-600/50 px-4 py-2.5 text-sm text-redstone-300">{{ error }}</p>
 
     <div v-if="!loaded && !error" class="grid gap-3 sm:grid-cols-2">
-      <div v-for="i in 3" :key="i" class="skeleton h-56" />
+      <div v-for="i in 4" :key="i" class="skeleton h-56" />
     </div>
 
     <ul v-else class="grid gap-3 sm:grid-cols-2" data-testid="controls-list">
@@ -181,7 +181,7 @@ async function assign(instanceId: string, profile: string) {
         <div class="px-4 pt-3 pb-1">
           <p class="flex flex-wrap items-center gap-1.5">
             <span class="truncate font-medium text-base-50">{{ layoutName(s) }}</span>
-            <span v-if="s.builtin" class="badge bg-base-800 text-base-400">TRS</span>
+            <span v-if="s.builtin" class="badge bg-base-800 text-base-400">CraftCity</span>
             <span v-if="s.modified" class="badge bg-lamp-400/15 text-lamp-400">{{ t('controls.page.modified') }}</span>
             <span class="text-xs text-base-600">{{ t('controls.page.buttons', s.layout.buttons.length) }}</span>
           </p>
@@ -224,6 +224,7 @@ async function assign(instanceId: string, profile: string) {
             @change="assign(i.id, ($event.target as HTMLSelectElement).value)"
           >
             <option value="">{{ t('controls.instances.default', { name: defaultName }) }}</option>
+            <option :value="OFF_ID">{{ t('controls.instances.off') }}</option>
             <option v-for="s in list" :key="s.layout.id" :value="s.layout.id">{{ layoutName(s) }}</option>
           </select>
         </li>

@@ -16,10 +16,12 @@ export const MIN_SENSITIVITY = 0.1
 export const MAX_SENSITIVITY = 5
 /** Code-Präfix beim Teilen (Rust packt/entpackt). */
 export const CODE_PREFIX = 'TRSC1-'
-export const BUILTIN_IDS = ['pvp', 'build', 'redstone'] as const
+export const BUILTIN_IDS = ['mojo', 'pvp', 'build', 'redstone'] as const
 export type BuiltinId = (typeof BUILTIN_IDS)[number]
 /** Gilt, wenn eine Instanz nichts gewählt hat. */
-export const DEFAULT_ID: BuiltinId = 'pvp'
+export const DEFAULT_ID: BuiltinId = 'mojo'
+/** Instanz-Wahl „Touch-Steuerung aus“ (kein Layout, natives Overlay bleibt weg). */
+export const OFF_ID = 'off'
 const EPS = 1e-6
 
 // --- Schema -----------------------------------------------------------------------
@@ -130,12 +132,14 @@ export function layoutName(stored: Pick<StoredLayout, 'layout' | 'builtin'>): st
 }
 
 const builtinNames: Record<BuiltinId, MessageKey> = {
+  mojo: 'controls.builtin.mojo',
   pvp: 'controls.builtin.pvp',
   build: 'controls.builtin.build',
   redstone: 'controls.builtin.redstone',
 }
 
 export const builtinHints: Record<BuiltinId, MessageKey> = {
+  mojo: 'controls.builtin.mojoHint',
   pvp: 'controls.builtin.pvpHint',
   build: 'controls.builtin.buildHint',
   redstone: 'controls.builtin.redstoneHint',

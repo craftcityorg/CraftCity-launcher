@@ -14,10 +14,20 @@ mit Zusatzterms 7(b)). Diese Attribution darf nicht entfernt werden.
 - iOS: Engine + unsigned IPA im Repo vorhanden. IPA ist ohne Apple-Signing
   nicht direkt installierbar; AltStore/SideStore signieren mit eigener Apple-ID.
   JIT/Sideload-Limits bleiben.
-- Local Account: UI-Komponente in diesem Patch (`app/components/LocalAccountLogin.vue`),
-  Name lokal gespeichert, nur offline/Singleplayer. Kein Cracked-Online,
-  keine Auth-Umgehung. Echte Launch-Integration muss noch an die
-  Account-/Launch-Logik des Launchers angeschlossen werden (TODO).
+- Local Account: an die Account-/Launch-Logik angeschlossen, startet aber nur
+  im offiziellen Demo-/Offline-Modus (Singleplayer). Kein Cracked-Online,
+  keine Auth-Umgehung; Vollversion/Online-Server brauchen Microsoft-Login.
+- Mobile Touch-Steuerung: Standard-Layout „CraftCity Mobile“ (Mojo-artig:
+  WASD-Stick links, Kamera per Wischen, Tippen = Angriff, Halten = Abbau,
+  Springen/Schleichen/Sprint/Inventar/Chat/Pause rechts bzw. oben, Hotbar
+  wischen). Natives Overlay in Android (Kotlin) und iOS (Swift), Editor im
+  Launcher unter „Touch-Steuerung“ und im Spiel in Menüs; je Instanz wählbar,
+  inklusive „Aus“ (kein Overlay). Weitere Layouts: PvP, Bauen, Redstone.
+- Mobiles Spielen: Android/iOS starten Minecraft Java über die eingebettete
+  Engine (Amethyst/Pojav-Basis), Java-Runtime wird beim ersten Start geladen.
+  iOS braucht zusätzlich Sideload-Signing mit eigener Apple-ID und JIT
+  (sonst nur Interpreter/Hilfe-Bildschirm); Minecraft 26.3+ läuft auf iOS
+  noch nicht (SDL), 26.2 oder älter wählen.
 - Identifier: `dev.theredstonee.trslauncher` bleibt vorerst, weil er tief in
   Android/iOS/Tests verdrahtet ist; sichtbarer Name ist CraftCity Client.
   Umbenennung nur mit vollständigem Mobile-/Test-Umbau (TODO).
