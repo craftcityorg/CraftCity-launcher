@@ -78,12 +78,12 @@ use store::Store;
 use types::{ApiChallenge, ApiMe, ApiVerify};
 
 /// Adresse der TRS API (dort liegt auch die Website).
-pub const DEFAULT_BASE: &str = "https://trs-launcher.theredstonee.de";
+pub const DEFAULT_BASE: &str = "https://api.craftcity.org";
 /// Bisherige Adresse – bleibt parallel erreichbar. Umhang-URLs mit diesem Host
 /// (z. B. aus älteren Antworten oder Caches) gelten weiter als vertrauenswürdig.
 pub const LEGACY_BASE: &str = "https://api.theredstonee.de";
 /// Anmeldeseite der Website (Microsoft §24.1 oder TRS Launcher §29, Bestätigung in `web_login`).
-pub const WEBSITE_LOGIN_URL: &str = "https://trs-launcher.theredstonee.de/login";
+pub const WEBSITE_LOGIN_URL: &str = "https://api.craftcity.org/login";
 /// Alle Adressen, unter denen die echte TRS API läuft.
 pub const KNOWN_BASES: [&str; 2] = [DEFAULT_BASE, LEGACY_BASE];
 pub const MOJANG_SESSION: &str = "https://sessionserver.mojang.com";
@@ -633,9 +633,9 @@ impl TrsApi {
 
     pub fn new(paths: Paths) -> Result<Self> {
         // Debug-Builds dürfen gegen eine lokale API testen.
-        let base = std::env::var("TRS_API_BASE")
+        let base = std::env::var("CRAFTCITY_API_BASE").or_else(|_| std::env::var("TRS_API_BASE"))
             .ok()
-            .filter(|b| cfg!(debug_assertions) && (b.starts_with("http://127.0.0.1:") || b.starts_with("https://")))
+            .filter(|b| cfg!(debug_assertions) && (b.starts_with("http://127.0.0.1:") || b.starts_with("http://localhost:") || b.starts_with("https://")))
             .unwrap_or_else(|| DEFAULT_BASE.to_owned());
         Self::with_endpoints(paths, &base, MOJANG_SESSION, MOJANG_API)
     }
