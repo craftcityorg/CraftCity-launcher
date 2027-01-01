@@ -25,7 +25,7 @@ import java.util.Locale;
  */
 public final class OnlineConfig {
 	/** Adresse der TRS API (dort liegt auch die Website). */
-	public static final String DEFAULT_API = "https://trs-launcher.theredstonee.de";
+	public static final String DEFAULT_API = "https://api.craftcity.org";
 	/**
 	 * Bisherige Adresse – bleibt parallel erreichbar. Umhang-URLs mit diesem Host (ältere Antworten,
 	 * {@code .url}-Dateien im Umhang-Cache) gelten weiter als TRS-API-Adressen.
