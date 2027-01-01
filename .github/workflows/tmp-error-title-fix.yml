@@ -1,0 +1,24 @@
+name: tmp-error-title-fix
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply zip and commit
+        run: |
+          set -euo pipefail
+          unzip -l craftcity-error-title-fix.zip
+          unzip -o craftcity-error-title-fix.zip -d .
+          rm -f craftcity-error-title-fix.zip .github/workflows/tmp-error-title-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "CraftCity Client: Fehlerdialog-Name" -m "[skip ci]"
+          git push origin HEAD:main
