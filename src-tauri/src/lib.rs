@@ -54,8 +54,8 @@ static LOG_DIR: std::sync::OnceLock<std::path::PathBuf> = std::sync::OnceLock::n
 #[cfg(desktop)]
 fn startup_failed(error: tauri::Error) -> ! {
     log::error!("Start fehlgeschlagen: {error}");
-    let mut text = format!("TRS Launcher konnte nicht gestartet werden.
-TRS Launcher could not start.
+    let mut text = format!("CraftCity Client konnte nicht gestartet werden.
+CraftCity Client could not start.
 
 {error}");
     if let Some(dir) = LOG_DIR.get() {
@@ -65,7 +65,7 @@ Logs: {}", dir.display()));
     }
     rfd::MessageDialog::new()
         .set_level(rfd::MessageLevel::Error)
-        .set_title("TRS Launcher")
+        .set_title("CraftCity Client")
         .set_description(text)
         .set_buttons(rfd::MessageButtons::Ok)
         .show();
@@ -74,7 +74,7 @@ Logs: {}", dir.display()));
 
 #[cfg(mobile)]
 fn startup_failed(error: tauri::Error) -> ! {
-    panic!("TRS Launcher konnte nicht gestartet werden: {error}");
+    panic!("CraftCity Client konnte nicht gestartet werden: {error}");
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
