@@ -6,10 +6,10 @@ import org.junit.Test
 
 class McOptionsTest {
     @Test
-    fun defaultBecomesVulkanButPlayerChoiceStays() {
+    fun openglIsOverwrittenWithVulkan() {
         assertEquals(listOf("a:1", "preferredGraphicsBackend:\"vulkan\""), McOptions.withVulkan(listOf("a:1", "preferredGraphicsBackend:\"default\"")))
         assertEquals(listOf("preferredGraphicsBackend:\"vulkan\""), McOptions.withVulkan(emptyList()))
-        assertNull(McOptions.withVulkan(listOf("preferredGraphicsBackend:\"opengl\"")))
+        assertEquals(listOf("preferredGraphicsBackend:\"vulkan\""), McOptions.withVulkan(listOf("preferredGraphicsBackend:\"opengl\"")))
         assertNull(McOptions.withVulkan(listOf("preferredGraphicsBackend:\"vulkan\"")))
     }
 }

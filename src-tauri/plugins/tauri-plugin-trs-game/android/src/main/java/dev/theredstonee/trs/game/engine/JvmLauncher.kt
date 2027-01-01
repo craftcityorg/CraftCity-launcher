@@ -74,7 +74,7 @@ internal object JvmLauncher {
                 env["SDL_OPENGL_FORCE_SRGB_FRAMEBUFFER"] = "0"
             }
             env["SDL_RETURN_KEY_HIDES_IME"] = "1"
-            McOptions.preferVulkan(File(config.gameDir, "options.txt"))
+            McOptions.forceVulkan(File(config.gameDir, "options.txt"))
         }
         env["AWTSTUB_WIDTH"] = window.width.toString()
         env["AWTSTUB_HEIGHT"] = window.height.toString()
