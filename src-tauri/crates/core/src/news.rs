@@ -19,7 +19,7 @@ use crate::paths::Paths;
 use crate::{Error, Launcher, Result, fsutil};
 
 const LAUNCHER_CONTENT: &str = "https://launchercontent.mojang.com";
-const GITHUB_RELEASES: &str = "https://api.github.com/repos/theredstonee/TRS-Launcher/releases?per_page=10";
+const GITHUB_RELEASES: &str = "https://api.github.com/repos/craftcityorg/CraftCity-launcher/releases?per_page=10";
 pub const RELEASES_PAGE: &str = "https://github.com/theredstonee/TRS-Launcher/releases";
 
 /// So lange gilt ein Cache-Eintrag als frisch.
