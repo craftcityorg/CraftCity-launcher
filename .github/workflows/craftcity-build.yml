@@ -123,9 +123,28 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm generate
       - run: bash scripts/ios-project.sh
-      - run: bash scripts/ios-unsigned-ipa.sh release "out/CraftCity-Client-unsigned.ipa"
+      - run: bash scripts/ios-unsigned-ipa.sh release "out/CraftCity-Client-no-engine.ipa"
+      # Spiel-Engine (libtrsengine.dylib) bauen und in die App legen – ohne diesen
+      # Schritt meldet die App "Diese Version enthält die Spiel-Engine nicht".
+      - uses: actions/setup-java@v4
+        id: java8
+        with:
+          distribution: zulu
+          java-version: '8'
+      - name: Engine-Werkzeuge
+        run: brew install ldid cmake
+      - name: iOS-Spiel-Engine bauen
+        env:
+          JAVA8_HOME: ${{ steps.java8.outputs.path }}
+        run: bash scripts/ios/build-engine.sh "$RUNNER_TEMP/engine-ios"
+      - name: Engine in IPA verpacken
+        run: |
+          set -euo pipefail
+          bash scripts/ios/package-ipa.sh "out/CraftCity-Client-no-engine.ipa" "$RUNNER_TEMP/engine-ios" "out/CraftCity-Client.ipa"
+          unzip -l "out/CraftCity-Client.ipa" | grep -q 'Frameworks/libtrsengine.dylib'
+          rm "out/CraftCity-Client-no-engine.ipa"
       - uses: actions/upload-artifact@v4
         with:
           name: craftcity-client-ios-unsigned-ipa
-          path: out/*.ipa
+          path: out/CraftCity-Client.ipa
           if-no-files-found: error
