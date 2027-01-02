@@ -169,7 +169,16 @@ pub async fn ensure(
     };
     tokio::fs::create_dir_all(root).await?;
     let download = root.join(format!(".jre-{}-{}.tar.xz.part", archive.java_major, archive.arch));
-    let result = fetch(http, archive, &download, &report).await;
+    // Bis zu drei Versuche: Mobilfunk/WLAN bricht große Downloads gern einmal ab.
+    let mut result = fetch(http, archive, &download, &report).await;
+    for attempt in 1..3 {
+        if result.is_ok() {
+            break;
+        }
+        log::warn!("Java-Download Versuch {attempt} fehlgeschlagen: {:?}", result.as_ref().err());
+        tokio::time::sleep(Duration::from_secs(attempt * 2)).await;
+        result = fetch(http, archive, &download, &report).await;
+    }
     if let Err(e) = result {
         let _ = tokio::fs::remove_file(&download).await;
         return Err(e);
@@ -214,6 +223,9 @@ async fn fetch(
     report(RuntimePhase::Download, 0.0, 0, archive.size);
     let mut response = http
         .get(archive.url)
+        // Rohbytes: sonst entpackt reqwest ein gzip-kodiertes Archiv und Größe/SHA-256
+        // der festgenagelten Datei stimmen nicht mehr.
+        .header(reqwest::header::ACCEPT_ENCODING, "identity")
         .timeout(Duration::from_secs(15 * 60))
         .send()
         .await
